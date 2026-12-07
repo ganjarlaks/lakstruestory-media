@@ -1,0 +1,4 @@
+Arafat long v1 - 1920x1080, 9:24.
+Footage ledger: tools/build_ara.py in work_ara. Real-sound: R2 Clinton (Frontline), R4 Suha (Al Jazeera), R5 Erekat (Al Jazeera), RB Suha (BBC).
+Verify before publish: A33 date; "after a meal"; "Jordanian military helicopter"; R2 wording "principled compromise" (ASR heard "principle to compromise").
+Thumbnail: owner HD photos missing.
