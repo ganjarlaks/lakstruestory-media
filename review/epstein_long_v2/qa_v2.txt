@@ -1,0 +1,15 @@
+EPSTEIN LONG v2 + SHORTS v2 QA (10 Dec 2026)
+Long: 1920x1080 h264, 17828 frames, 594.27 s (9:54), 87.1 MB. PASS
+Loudness: -19.2 LUFS, LRA 4.2, sample peak -2.6 dBFS (v1 -19.3). PASS
+1 Shorts location: pushed to review/shorts_v16, raw URLs HTTP 200 (see push log). 
+2 WABC watermark: SD3 windows moved to clean 110-180 s source; frames 100/112/150/215-310 s checked, no WABC. PASS
+3 Florida courtroom label: removed from podium shot (h3 now NBD 228.5-234.5, unlabelled); frame 36 s checked. PASS
+4 Acosta presser reuse: ch1 reduced 11 -> ~7 uses, NBD video and two OPR page stills added. IMPROVED (single static source shot, 480p)
+5 References card: 7.5 s (freezedetect hold 4.9 s of static text after fade). PASS
+6 Shorts loudness: A -19.3, B -19.2 LUFS (was -17.8). PASS
+7 Claims: A01 age 14 (OPR: PBPD investigation began 2005 after parents of a 14-year-old complained; OIG also "as young as 14"); B10 OPR conclusion (poor judgment, no professional misconduct, Nov 2020). Narration unchanged. PASS
+Black/freeze: black only at chapter cards (58.4, 206.8, 363.1) and closing cards (577-587); no unexpected freezes. PASS
+Shorts: A 1080x1920 28.27 s, B 22.10 s, opening card 2 s, closing hold 3.3 s, no black gaps. PASS
+OPR pages used: 1 and 37 only (clean); explicit pages 38-41 never used.
+Not verified by tool: exact stills share (estimated <10%), real-sound clip edges by ear.
+Open: no owner HD photos of Epstein so no thumbnail; footage 480p; no 2005-2009 moving footage; fair use is owner's call.
