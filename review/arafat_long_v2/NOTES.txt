@@ -1,0 +1,4 @@
+Arafat long v2 (fix pass of 10 Dec). 1920x1080, 9:21, -17.6 LUFS, TP -1.2 dBTP. Re-encoded to 85 MB for GitHub (audio untouched).
+Fixed: chart Time label, lower-thirds moved to top clear of Al Jazeera subs, 1-frame glitch removed, Shorts close card 3.0 s static, Short B black gap removed + real footage from 10.8 s, Short A delogo removed (crop shifted).
+Narration softened: A11, A14, A33 (no 5 Nov date), A32; "after a meal" and "Jordanian military helicopter" removed; Erekat caption uses verbatim quotes only.
+Description carries source links. Thumbnail not made (owner photos missing).
