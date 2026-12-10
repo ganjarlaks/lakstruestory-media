@@ -1,0 +1,35 @@
+== probe
+width=1920
+height=1080
+r_frame_rate=30/1
+duration=591.766667
+nb_frames=17753
+codec_name=aac
+sample_rate=48000
+duration=591.766000
+== blackdetect (>=0.1s)
+[blackdetect @ 0x7fe7140023c0] black_start:58.3667 black_end:63.4 black_duration:5.03333
+[blackdetect @ 0x7fe7140023c0] black_start:206.8 black_end:211.833 black_duration:5.03333
+[blackdetect @ 0x7fe7140023c0] black_start:363.133 black_end:368.167 black_duration:5.03333
+[blackdetect @ 0x7fe7140023c0] black_start:577.167 black_end:586.833 black_duration:9.66667
+== freezedetect (>=2s)
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 0.4
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 4.46667
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 58.8667
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 63
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 203.367
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 205.367
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 207.267
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 211.433
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 363.667
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 367.767
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 577.667
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 586.267
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_start: 588.767
+[freezedetect @ 0x564a8b95a700] lavfi.freezedetect.freeze_end: 591.333
+== loudness
+    I:         -17.7 LUFS
+    LRA:         4.1 LU
+    Peak:       -1.3 dBFS
+
+Final re-encode for 100 MB GitHub limit: 1050k video, 128k audio; master -19.3 LUFS, peak -1.2 dBFS.
