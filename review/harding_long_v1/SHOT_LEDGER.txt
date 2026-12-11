@@ -1,0 +1,86 @@
+TONYA HARDING long v1 - unique footage ledger (each source second used once; overlaps checked)
+  0:00.0   7.0s  card                 open   
+  0:07.0   6.8s  moving               S01    CaptureA_5299.mp4 716.0-722.8
+  0:13.8   5.8s  STILL/document       S01    CaptureA_5299.mp4 744.0-749.8
+  0:19.5   6.8s  moving               S01    o92_c.mp4 0.0-6.8
+  0:26.3   6.8s  moving               S01    o92_d.mp4 40.0-46.8
+  0:33.0   5.8s  moving               S01    o92_c.mp4 300.0-305.8
+  0:38.5   2.6s  card                 ch1    
+  0:41.1   7.0s  moving               S02    CaptureA_5315.mp4 930.0-937.0
+  0:48.1   4.0s  STILL/document       S02    CaptureA_5315.mp4 962.0-966.0
+  0:52.0   8.4s  moving               S02    CaptureA_5315.mp4 990.0-998.4
+  1:00.5   7.0s  moving               S02    o92_d.mp4 100.0-107.0
+  1:07.4   6.0s  moving               S02    o92_d.mp4 130.0-136.0
+  1:13.1   4.9s  moving               S02b   o92_d.mp4 150.0-154.9
+  1:18.0   5.4s  moving               S02b   o92_c.mp4 60.0-65.4
+  1:23.4   5.4s  moving               S02b   o92_d.mp4 170.0-175.4
+  1:28.9   6.9s  moving (real sound)  M01    o92_b.mp4 50.9-57.9
+  1:36.3   6.2s  moving               S03    o92_c.mp4 100.0-106.2
+  1:42.5   5.7s  moving               S03    o92_d.mp4 200.0-205.7
+  1:48.2  15.6s  moving (real sound)  M02    CaptureA_5315.mp4 945.3-960.9
+  2:04.2   2.6s  card                 ch2    
+  2:06.8   6.7s  moving               S04    CaptureA_5315.mp4 1065.0-1071.7
+  2:13.5   7.7s  moving               S04    CaptureA_5315.mp4 1140.0-1147.7
+  2:21.2   3.8s  STILL/document       S04    CaptureA_5315.mp4 1110.0-1113.8
+  2:25.0   7.7s  moving               S04    CaptureA_5315.mp4 1155.0-1162.7
+  2:32.8  13.5s  moving (real sound)  M08    CaptureA_5315.mp4 1017.2-1030.7
+  2:46.7   6.7s  moving               S05    o92_c.mp4 285.0-291.7
+  2:53.4   6.7s  moving               S05    o92_c.mp4 308.0-314.7
+  3:00.1   5.8s  moving               S05    o92_d.mp4 270.0-275.8
+  3:05.9   5.8s  moving               S05    o92_d.mp4 296.0-301.8
+  3:11.3   5.7s  moving               S06    CaptureA_5299.mp4 734.0-739.8
+  3:17.1   7.7s  moving               S06    CaptureA_5315.mp4 1085.0-1092.7
+  3:24.7   5.8s  moving               S06    CaptureA_5315.mp4 1168.0-1173.8
+  3:30.2   4.6s  STILL/document       S06b   CaptureA_5299.mp4 752.0-756.6
+  3:34.8   7.4s  moving               S06b   CaptureA_5299.mp4 724.0-731.4
+  3:42.2   5.6s  moving               S06b   CaptureA_5299.mp4 816.0-821.6
+  3:47.9   6.3s  moving (real sound)  M03    CaptureA_5299.mp4 764.3-770.7
+  3:54.6   5.7s  moving               S07    o92_c.mp4 320.0-325.7
+  4:00.3   5.7s  moving               S07    o92_d.mp4 320.0-325.7
+  4:06.1  17.9s  moving (real sound)  M04    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 41.7-59.6
+  4:24.3   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 7.0-12.4
+  4:29.8   5.4s  moving               S08    o92_d.mp4 215.0-220.4
+  4:35.3  18.3s  moving (real sound)  M05    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 13.0-31.3
+  4:54.0   2.6s  card                 ch3    
+  4:56.6   6.0s  moving               S09    CaptureA_5896.mp4 174.0-180.0
+  5:02.6   7.0s  moving               S09    CaptureA_5896.mp4 180.0-187.0
+  5:09.6   8.0s  moving               S09    CaptureA_5896.mp4 192.0-200.0
+  5:17.2   4.4s  moving               S09b   CaptureA_5896.mp4 201.0-205.4
+  5:21.6   4.4s  moving               S09b   CaptureA_5896.mp4 213.0-217.4
+  5:26.1  16.2s  moving (real sound)  M06    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 4.9-21.1
+  5:43.1  15.0s  moving (real sound)  M09    CaptureA_5315.mp4 1180.4-1195.5
+  5:58.5   6.0s  moving               S10    CaptureA_5896.mp4 267.0-273.0
+  6:04.5   5.5s  moving               S10    CaptureA_5896.mp4 222.0-227.5
+  6:10.0   5.5s  moving               S10    CaptureA_5896.mp4 229.0-234.5
+  6:15.2   6.3s  moving               S11    CaptureA_5896.mp4 246.0-252.3
+  6:21.5   6.3s  moving               S11    CaptureA_5896.mp4 258.0-264.3
+  6:27.5   2.6s  card                 ch4    
+  6:30.1   6.5s  moving               S12    CaptureA_5565.mp4 46.5-53.0
+  6:36.6   5.0s  moving               S12    CaptureA_5565.mp4 128.0-133.0
+  6:41.5   6.0s  STILL/document       S12    CaptureA_5565.mp4 138.0-144.0
+  6:47.5   4.5s  moving               S12    o92_d.mp4 245.0-249.5
+  6:51.6   5.9s  moving               S13    CaptureA_5565.mp4 172.0-177.9
+  6:57.5   5.9s  moving               S13    o92_d.mp4 337.0-342.9
+  7:03.4   7.4s  moving               S13    o92_c.mp4 330.0-337.4
+  7:10.4   4.1s  moving               S13b   o92_d.mp4 60.0-64.1
+  7:14.6   4.1s  moving               S13b   o92_d.mp4 225.0-229.1
+  7:18.7   4.1s  moving               S13b   o92_d.mp4 236.0-240.1
+  7:22.5   5.7s  moving               S14    o92_c.mp4 250.0-255.7
+  7:28.2   4.7s  moving               S14    o92_c.mp4 162.0-166.7
+  7:32.9   4.7s  moving               S14    o92_d.mp4 160.0-164.7
+  7:37.7  15.9s  moving (real sound)  M10    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 71.5-87.4
+  7:54.4  16.1s  moving (real sound)  M07    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 166.2-182.3
+  8:11.0   4.5s  card                 close1 
+  8:15.5   6.0s  card                 refs   
+
+TOTAL 8:21.5  cards 27.9s  footage 473.6s
+moving real footage 447.3s = 94.5% of footage time (89.2% of runtime)
+stills/documents 24.2s = 4.8% of runtime (5.1% of footage time)
+real-sound moments: 10, 141.8s
+
+NOTES
+- 1992 CBS Albertville broadcast (4:3, 352x480 source) supplies Kerrigan/Harding skating B-roll in chapters 1-4; it is archive footage of the same skaters, not Lillehammer or 1994 event footage. No footage of the Detroit attack was available from clean sources.
+- 1994 NBC/KIRO/Portland captures are 240p VHS recordings; they are shown 4:3 over a blurred fill. Share of runtime from these captures: about 45% (including four real-sound clips M02, M03, M08, M09). Flagged as poor-footage risk.
+- Hearing-room and timeline-board shots (Portland capture, in the plea block, about 6:30 in the film) are unlabeled in the broadcast.
+- Real-sound moments: M01 CBS 1992 commentary (Scott Hamilton), M02/M08/M09 Harding 1992 and 1994 NBC interviews, M03 NBC reporter 17 Jan 1994, M04/M06/M07/M10 Kerrigan on MSNBC 2014, M05 Harding on ABC 2018 (as aired on Fox).
+- Shorts: A = Detroit 1994, narration S01 sentences 1, 3 and 5 over 1992 CBS footage (C 12-18, 70-76, D 70-76, C 180-186); B = Portland 1994, narration S12 (1, 3), S13 (1), S14 (2) over 1992 CBS footage (D 10-16.5, 80-86.5, 120-126.5, 185-191.5). No footage repeats inside either Short.
