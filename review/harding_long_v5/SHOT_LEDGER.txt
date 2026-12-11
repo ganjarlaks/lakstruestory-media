@@ -33,63 +33,67 @@ TONYA HARDING long v4 - unique footage ledger (each source second used once; ove
   3:04.5   4.3s  moving               S06    scandal.mp4 3268.0-3272.3
   3:08.7   4.9s  moving               S06    scandal.mp4 2705.0-2709.9
   3:13.6   4.7s  moving               S06    scandal.mp4 3232.0-3236.7
-  3:17.9   9.5s  moving               S06b   scandal.mp4 3214.0-3223.5
-  3:27.5   5.8s  moving               S06b   wpvi.mp4 1145.0-1150.8
-  3:33.4   6.3s  moving (real sound)  M03    CaptureA_5299.mp4 764.3-770.7
-  3:40.1  11.4s  moving               S07    scandal.mp4 3304.0-3315.4
-  3:51.6  15.7s  moving (real sound)  M04    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 41.5-57.2
-  4:07.7   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 7.0-12.4
-  4:13.1   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 51.0-56.4
-  4:18.6  18.3s  moving (real sound)  M05    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 13.0-31.3
-  4:37.3   2.6s  card                 ch3    
-  4:39.9  10.8s  moving               S09    wcco.mp4 3738.0-3748.8
-  4:50.8   5.4s  moving               S09    l23.mp4 3520.0-3525.4
-  4:56.2   5.4s  moving               S09    l23.mp4 3530.0-3535.4
-  5:01.3   4.9s  moving               S09b   l23.mp4 9935.0-9939.9
-  5:06.1   3.9s  moving               S09b   wcco.mp4 4040.0-4043.9
-  5:10.1  16.2s  moving (real sound)  M06    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 4.9-21.1
-  5:27.1  10.2s  moving (real sound)  M09    CaptureA_5315.mp4 1185.7-1195.9
-  5:37.7   1.7s  moving               S10a   l23.mp4 9940.0-9941.7
-  5:39.4   2.1s  moving               S10a   l23.mp4 10039.8-10041.9
-  5:41.5   2.1s  moving               S10a   l23.mp4 10047.0-10049.1
-  5:43.7  12.1s  moving (real sound)  M11    l23.mp4 9834.2-9846.3
-  5:56.3   3.7s  moving               S10b   wcco.mp4 3775.0-3778.7
-  6:00.0   2.5s  moving               S10b   wcco.mp4 3888.0-3890.5
-  6:02.6  12.3s  moving (real sound)  M12    wcco.mp4 3795.9-3808.2
-  6:15.3   3.5s  moving               S10c   wcco.mp4 3940.0-3943.5
-  6:18.8   3.1s  moving               S10c   wcco.mp4 4000.0-4003.1
-  6:21.8   2.6s  moving               S10c   wcco.mp4 4062.0-4064.6
-  6:24.5  15.4s  moving (real sound)  M13    wcco.mp4 3856.8-3872.2
-  6:40.3   2.3s  moving               S11    l23.mp4 9876.0-9878.3
-  6:42.6   2.8s  moving               S11    l23.mp4 9996.0-9998.8
-  6:45.4   2.8s  moving               S11    l23.mp4 10012.0-10014.8
-  6:47.9   2.6s  card                 ch4    
-  6:50.5   6.1s  STILL/document       S12    plea.mp4 0.0-6.1
-  6:56.6   4.3s  moving               S12    wcco.mp4 3910.0-3914.3
-  7:00.9   6.8s  STILL/document       S12    sentence.mp4 0.0-6.8
-  7:07.7   6.0s  moving               S12    wcco.mp4 3950.0-3956.0
-  7:13.4   4.4s  STILL/document       S13    ban.mp4 0.0-4.4
-  7:17.8   4.1s  moving               S13    wcco.mp4 3962.0-3966.1
-  7:21.9   6.5s  STILL/document       S13    codef.mp4 0.0-6.5
-  7:28.4   4.2s  moving               S13    scandal.mp4 2792.0-2796.2
-  7:32.2   4.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 57.0-61.9
-  7:37.1   3.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 36.0-39.9
-  7:41.0   3.6s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 40.0-43.6
-  7:44.3   5.2s  moving               S14    l23.mp4 9852.0-9857.2
-  7:49.5   5.2s  moving               S14    l23.mp4 9866.0-9871.2
-  7:54.7   5.2s  moving               S14    wcco.mp4 4033.0-4038.2
-  7:59.9   7.5s  moving (real sound)  M10    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 79.6-87.1
-  8:07.9   4.5s  card                 close1 
-  8:12.4  11.0s  card                 refs   
+  3:17.9   8.7s  moving               S06b   scandal.mp4 3214.0-3222.7
+  3:26.6   3.9s  moving               S06b   wpvi.mp4 1145.0-1148.9
+  3:30.6   6.3s  moving (real sound)  M03    CaptureA_5299.mp4 764.3-770.7
+  3:37.4  11.4s  moving               S07    scandal.mp4 3304.0-3315.4
+  3:48.8  15.7s  moving (real sound)  M04    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 41.5-57.2
+  4:05.0   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 7.0-12.4
+  4:10.4   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 51.0-56.4
+  4:15.9  18.3s  moving (real sound)  M05    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 13.0-31.3
+  4:34.6   2.6s  card                 ch3    
+  4:37.2  10.8s  moving               S09    wcco.mp4 3738.0-3748.8
+  4:48.0   5.4s  moving               S09    l23.mp4 3520.0-3525.4
+  4:53.5   5.4s  moving               S09    l23.mp4 3530.0-3535.4
+  4:58.5   4.9s  moving               S09b   l23.mp4 9935.0-9939.9
+  5:03.4   3.9s  moving               S09b   wcco.mp4 4040.0-4043.9
+  5:07.4  16.2s  moving (real sound)  M06    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 4.9-21.1
+  5:24.4  10.2s  moving (real sound)  M09    CaptureA_5315.mp4 1185.7-1195.9
+  5:35.0   1.7s  moving               S10a   l23.mp4 9940.0-9941.7
+  5:36.7   2.1s  moving               S10a   l23.mp4 10039.8-10041.9
+  5:38.8   2.1s  moving               S10a   l23.mp4 10047.0-10049.1
+  5:41.0  12.1s  moving (real sound)  M11    l23.mp4 9834.2-9846.3
+  5:53.5   3.7s  moving               S10b   wcco.mp4 3775.0-3778.7
+  5:57.3   2.5s  moving               S10b   wcco.mp4 3888.0-3890.5
+  5:59.8  12.3s  moving (real sound)  M12    wcco.mp4 3795.9-3808.2
+  6:12.5   3.5s  moving               S10c   wcco.mp4 3940.0-3943.5
+  6:16.0   3.1s  moving               S10c   wcco.mp4 4000.0-4003.1
+  6:19.1   2.6s  moving               S10c   wcco.mp4 4062.0-4064.6
+  6:21.8  15.4s  moving (real sound)  M13    wcco.mp4 3856.8-3872.2
+  6:37.6   2.3s  moving               S11    l23.mp4 9876.0-9878.3
+  6:39.9   2.8s  moving               S11    l23.mp4 9996.0-9998.8
+  6:42.7   2.8s  moving               S11    l23.mp4 10012.0-10014.8
+  6:45.1   2.6s  card                 ch4    
+  6:47.7   6.1s  STILL/document       S12    plea.mp4 0.0-6.1
+  6:53.9   4.6s  moving               S12    wcco.mp4 3910.0-3914.6
+  6:58.4   7.3s  STILL/document       S12    sentence.mp4 0.0-7.3
+  7:05.7   5.3s  moving               S12    wcco.mp4 3950.0-3955.3
+  7:10.7   8.3s  STILL/document       S13    ban.mp4 0.0-8.3
+  7:19.0   6.5s  STILL/document       S13    codef.mp4 0.0-6.5
+  7:25.4   4.4s  moving               S13    scandal.mp4 2792.0-2796.4
+  7:29.5   4.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 57.0-61.9
+  7:34.4   3.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 36.0-39.9
+  7:38.3   3.6s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 40.0-43.6
+  7:41.5   5.2s  moving               S14    l23.mp4 9852.0-9857.2
+  7:46.7   5.2s  moving               S14    l23.mp4 9866.0-9871.2
+  7:51.9   5.2s  moving               S14    wcco.mp4 4033.0-4038.2
+  7:57.2   7.5s  moving (real sound)  M10    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 79.6-87.1
+  8:05.1   4.5s  card                 close1 
+  8:09.6  11.0s  card                 refs   
 
-TOTAL 8:23.4  cards 32.9s  footage 470.5s
-moving real footage 440.6s = 93.6% of footage time (87.5% of runtime)
-stills/documents 27.7s = 5.5% of runtime (5.9% of footage time)
+TOTAL 8:20.6  cards 32.9s  footage 467.7s
+moving real footage 433.5s = 92.7% of footage time (86.6% of runtime)
+stills/documents 32.1s = 6.4% of runtime (6.9% of footage time)
 real-sound moments: 11, 138.9s
 
-NOTES (v5)
-- Wazee Digital watermark: the three watermarked NewzReels segments (two in Chapter 1 bio, one Eckardt shot in S06) are removed. Replacements are unwatermarked NewzReels shots (Harding practice, Harding skating, courtroom with Gillooly) with only the small source "NewzReels" text cropped out. NewzReels share 83.5 s = 16.6% of runtime. Credit: "News footage via the NewzReels compilation on the Internet Archive (original broadcasters not identified in the source)".
-- S06b line 2 reworded to "Kerrigan returned to practice the same day." and laid over the WPVI "Skater Attacked" graphic (Kerrigan stand-in shot removed).
-- S12 last line reworded to "The agreement also required her to resign from the U.S. Figure Skating Association." (voice regenerated).
-- M04 (Kerrigan, Morning Joe 24 Feb 2014) verified as real speech by transcription after +14 dB boost: "I truly wanted to believe that she had nothing to do with it at all... we were friendly". Trimmed from 17.9 s to 15.7 s to end on "friendly" instead of mid-sentence.
-- Unchanged: 240p share (M02, M03, M08, M09 only), Shorts (v27), thumbnail, references card.
+NOTES (v5.1)
+- S06b: the sentence "Kerrigan returned to practice the same day." is dropped. The WPVI "Skater Attacked" graphic now runs under "Neither Gillooly nor Harding had been charged with a crime."
+- Chapter 4 retimed to the narration: sentence card now starts with "Her sentence was three years..." and holds through the fine; ban card holds across the whole ban line ("In June... stripped her... banned for life") instead of cutting to skating before "banned".
+- Chapters in the description follow the new cut: 4:35 / 6:45 / 8:05.
+- Short B unaffected (uses S12/S13 lines 0, 2 and 0, which are unchanged).
+
+NOTES (v5, carried)
+- Wazee Digital watermarked NewzReels segments removed; replacements are unwatermarked NewzReels shots (source "NewzReels" corner text cropped). Credit: "News footage via the NewzReels compilation on the Internet Archive (original broadcasters not identified in the source)". NewzReels share ~16.6% of runtime.
+- S12 last line: "The agreement also required her to resign from the U.S. Figure Skating Association."
+- M04 (Kerrigan, Morning Joe 24 Feb 2014) verified as real speech by transcription; trimmed to end on "friendly".
+- 240p share unchanged (M02, M03, M08, M09 sole-source speech only, 8.2% of the earlier runtime). Text cards (plea, sentence, ban, co-defendants) count as stills.
