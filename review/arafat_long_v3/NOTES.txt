@@ -1,0 +1,7 @@
+Arafat long v3 (11 Dec). 1920x1080, 8:18 (498.2 s), -18.0 LUFS, TP -1.2 dBTP, 80 MB.
+Owner feedback: (1) no date-stamped motion graphics; (2) length 8-9 min.
+Removed: rolling date ticker (baked into Al Jazeera source; hidden by zoom-crops/clean re-cuts at Percy hospital, Paris, Ramallah coffin, Nanterre, Suha shots), dated event boxes (3 Nov 2004, 11 Nov 2004, Nov 2004 no autopsy), 1988-1996 timeline graphic.
+Kept: static location/date source lower-thirds, polonium chart, three-teams boxes.
+Cut 9 sentences (63 s): A02, A07a, A09a, A14b, A16a, A26b, A28a, A38a, A41a. Audio otherwise identical to v2 (0.25 s crossfades at cuts).
+Chapters: 0:00 / 0:21 / 1:45 / 2:50 / 4:39 / 5:52 / 6:59 / 8:12.
+Shorts v17 (A 29.87 s, B 29.38 s) unchanged: 9:16 centre-crop shows no ticker or date boxes.
