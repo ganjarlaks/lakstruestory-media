@@ -1,0 +1,103 @@
+TONYA HARDING long v3 - unique footage ledger (each source second used once; overlaps checked)
+  0:00.0   7.0s  card                 open   
+  0:07.0   5.9s  moving               S01    wpvi.mp4 1130.0-1135.9
+  0:12.9   6.4s  moving               S01    wpvi.mp4 1163.0-1169.4
+  0:19.2   4.9s  moving               S01    wpvi.mp4 1157.0-1161.9
+  0:24.1   4.1s  moving               S01    scandal.mp4 3263.0-3267.1
+  0:28.2   4.9s  moving               S01    l23.mp4 3640.0-3644.9
+  0:33.1   4.4s  moving               S01    l23.mp4 9929.0-9933.4
+  0:37.2   2.6s  card                 ch1    
+  0:39.8   6.0s  moving               S02    scandal.mp4 74.0-80.0
+  0:45.7   5.5s  moving               S02    o92_d.mp4 100.0-105.5
+  0:51.2   7.0s  moving               S02    scandal.mp4 60.0-67.0
+  0:58.2   7.0s  moving               S02    o92_d.mp4 130.0-137.0
+  1:05.1   7.0s  moving               S02    o92_c.mp4 0.0-7.0
+  1:11.7   5.1s  moving               S02b   o92_c.mp4 60.0-65.1
+  1:16.8   7.0s  moving               S02b   kprom.mp4 0.0-7.0
+  1:23.8   3.7s  moving               S02b   o92_c.mp4 12.0-15.7
+  1:27.2   6.2s  moving               S03    o92_c.mp4 100.0-106.2
+  1:33.4   5.7s  moving               S03    o92_d.mp4 200.0-205.7
+  1:39.2  11.3s  moving (real sound)  M02    CaptureA_5315.mp4 949.7-961.0
+  1:50.9   2.6s  card                 ch2    
+  1:53.5   3.9s  STILL/document       S04    scandal.mp4 3280.0-3283.9
+  1:57.4   4.9s  moving               S04    scandal.mp4 3286.0-3290.9
+  2:02.3   3.9s  moving               S04    scandal.mp4 3244.0-3247.9
+  2:06.2   5.4s  moving               S04    wpvi.mp4 1151.0-1156.4
+  2:11.5   7.8s  moving               S04    wpvi.mp4 1181.0-1188.8
+  2:19.4  13.5s  moving (real sound)  M08    CaptureA_5315.mp4 1017.2-1030.7
+  2:33.3   8.7s  moving               S05    wpvi.mp4 1170.0-1178.7
+  2:42.0   7.7s  moving               S05    wpvi.mp4 1137.0-1144.7
+  2:49.8   4.8s  moving               S05    l23.mp4 3560.0-3564.8
+  2:54.6   4.8s  moving               S05    l23.mp4 3570.0-3574.8
+  2:59.1   5.4s  moving               S06    scandal.mp4 195.0-200.4
+  3:04.5   4.3s  moving               S06    scandal.mp4 3268.0-3272.3
+  3:08.7   4.9s  moving               S06    scandal.mp4 2705.0-2709.9
+  3:13.6   4.7s  moving               S06    scandal.mp4 3232.0-3236.7
+  3:17.9   6.2s  moving               S06b   scandal.mp4 3214.0-3220.2
+  3:24.2   6.4s  moving               S06b   scandal.mp4 3366.0-3372.4
+  3:30.6   5.0s  moving               S06b   wpvi.mp4 1145.0-1150.0
+  3:35.6   6.3s  moving (real sound)  M03    CaptureA_5299.mp4 764.3-770.7
+  3:42.4  11.4s  moving               S07    scandal.mp4 3304.0-3315.4
+  3:53.8  17.9s  moving (real sound)  M04    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 41.7-59.6
+  4:12.1   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 7.0-12.4
+  4:17.5   5.4s  moving               S08    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 51.0-56.4
+  4:23.0  18.3s  moving (real sound)  M05    FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 13.0-31.3
+  4:41.7   2.6s  card                 ch3    
+  4:44.3  10.8s  moving               S09    wcco.mp4 3738.0-3748.8
+  4:55.2   5.4s  moving               S09    l23.mp4 3520.0-3525.4
+  5:00.6   5.4s  moving               S09    l23.mp4 3530.0-3535.4
+  5:05.7   4.9s  moving               S09b   l23.mp4 9935.0-9939.9
+  5:10.5   3.9s  moving               S09b   wcco.mp4 4040.0-4043.9
+  5:14.5  16.2s  moving (real sound)  M06    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 4.9-21.1
+  5:31.5  10.2s  moving (real sound)  M09    CaptureA_5315.mp4 1185.7-1195.9
+  5:42.1   1.7s  moving               S10a   l23.mp4 9940.0-9941.7
+  5:43.8   2.1s  moving               S10a   l23.mp4 10039.8-10041.9
+  5:45.9   2.1s  moving               S10a   l23.mp4 10047.0-10049.1
+  5:48.1  12.1s  moving (real sound)  M11    l23.mp4 9834.2-9846.3
+  6:00.7   3.7s  moving               S10b   wcco.mp4 3775.0-3778.7
+  6:04.4   2.5s  moving               S10b   wcco.mp4 3888.0-3890.5
+  6:07.0  12.3s  moving (real sound)  M12    wcco.mp4 3795.9-3808.2
+  6:19.7   3.5s  moving               S10c   wcco.mp4 3940.0-3943.5
+  6:23.2   3.1s  moving               S10c   wcco.mp4 4000.0-4003.1
+  6:26.2   2.6s  moving               S10c   wcco.mp4 4062.0-4064.6
+  6:28.9  15.4s  moving (real sound)  M13    wcco.mp4 3856.8-3872.2
+  6:44.7   2.3s  moving               S11    l23.mp4 9876.0-9878.3
+  6:47.0   2.8s  moving               S11    l23.mp4 9996.0-9998.8
+  6:49.8   2.8s  moving               S11    l23.mp4 10012.0-10014.8
+  6:52.3   2.6s  card                 ch4    
+  6:54.9   4.3s  moving               S12    scandal.mp4 2672.0-2676.3
+  6:59.2   4.3s  moving               S12    scandal.mp4 2690.0-2694.3
+  7:03.5   4.5s  moving               S12    scandal.mp4 2713.0-2717.5
+  7:08.0   4.5s  moving               S12    scandal.mp4 2792.0-2796.5
+  7:12.4   4.3s  moving               S12    scandal.mp4 2860.0-2864.3
+  7:16.4   4.7s  moving               S13    scandal.mp4 2920.0-2924.7
+  7:21.1   4.7s  moving               S13    scandal.mp4 3060.0-3064.7
+  7:25.7   5.1s  moving               S13    wcco.mp4 4156.0-4161.1
+  7:30.9   4.7s  moving               S13    wcco.mp4 4174.0-4178.7
+  7:35.2   4.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 57.0-61.9
+  7:40.1   3.9s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 36.0-39.9
+  7:44.0   3.6s  moving               S13b   FOXNEWSW_20180113_000000_The_Story_With_Martha_MacCallum_2860.mp4 40.0-43.6
+  7:47.3   5.2s  moving               S14    l23.mp4 9852.0-9857.2
+  7:52.5   5.2s  moving               S14    l23.mp4 9866.0-9871.2
+  7:57.7   5.2s  moving               S14    wcco.mp4 4033.0-4038.2
+  8:02.9   7.5s  moving (real sound)  M10    MSNBCW_20140224_110000_Morning_Joe_2200.mp4 79.6-87.1
+  8:10.9   4.5s  card                 close1 
+  8:15.4  11.0s  card                 refs   
+
+TOTAL 8:26.4  cards 32.9s  footage 473.5s
+moving real footage 467.4s = 98.7% of footage time (92.3% of runtime)
+stills/documents 3.9s = 0.8% of runtime (0.8% of footage time)
+real-sound moments: 11, 141.1s
+
+NOTES (v3)
+- 240p share: CaptureA_5315 (M02, M08, M09: Harding interviews) and CaptureA_5299 (M03: NBC reporter) = 41.3 s = 8.2% of runtime, sole-source speech only. All 240p B-roll removed (CaptureA_5565 Portland footage no longer used).
+- Source quality: CBS Lillehammer (WCCO 640x480, WTVF 800x600), WPVI 480x360, CBS promo 1440x1080, Albertville 1992 CBS recordings ~480p, NewzReels compilation (scandal.mp4) 640x360 with a faint Wazee watermark (source overlays/date text cropped out), Morning Joe and Fox/ABC clips 640x360.
+- NewzReels compilation "Nancy Kerrigan & Tonya Harding - Scandal (1994)" (archive.org nancy-kerrigan-tonya-harding-scandal-1994) is credited as CBS News/ABC News/local coverage Jan-Mar 1994; the individual newscast of each segment is not labelled in the file.
+- Chapter 2 (attack/investigation) footage: WPVI "Skater Attacked" (6 Jan 1994), NewzReels segments (Eckardt, Gillooly's lawyer Ronald Hoevet, night scenes, Harding statement 27 Jan), no Lillehammer shots between S04 and S07.
+- S12 (plea, sentence) and S13 (title stripped, ban): five and two NewzReels Oregon courtroom/press-conference cuts. These show Gillooly's court appearance and his lawyer's press conference, not Harding's own 16 March 1994 hearing, which was not found on video.
+- S10a: CBS short-program standings graphics (Kerrigan 1st, Harding 10th) and Kerrigan skating replace the dark Lillehammer night shots.
+- Narration regenerated in the same AI voice (Chatterbox Turbo clone): "U.S. Figure Skating Association" (S05, S09, S13), "No court ever ruled on whether she planned it." (S14).
+- Trims: M02 11.3 s, M09 10.2 s, M10 7.5 s ends on "I don't". M13 (CBS commentary, wcco 3856-3872) restored.
+- Real-sound moments: M02, M03, M04, M05, M06, M08, M09, M10, M11, M12, M13 (11).
+- Shorts: both use 1994 footage only; Short B ending "No court ever ruled on whether she planned it."; Short B 29.97 s.
+- Stills: only the Oregonian "Harding dumps ex-husband" front page (3.9 s, 0.8%).
