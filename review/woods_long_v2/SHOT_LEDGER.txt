@@ -24,9 +24,12 @@
 2:04.6     7.8s  moving               S04    CNN_20091128_190000_CNN_Newsroom_330.mp4 42.0-49.8
 2:12.4     5.9s  moving               S04    CNN_20091128_190000_CNN_Newsroom_330.mp4 34.0-39.9
 2:17.9     2.6s  card                 ch2    
-2:20.5    16.1s  moving               S05    CNN_20091213_230000_CNN_Newsroom_50.mp4 16.0-32.1
-2:36.6     8.0s  STILL                S05    CNN_20091213_230000_CNN_Newsroom_50.mp4 48.0-56.0
-2:44.6     4.8s  STILL                S05    MSNBC_20091214_190000_MSNBC_News_Live_260.mp4 36.0-40.8
+2:20.5    10.3s  moving               S05    MSNBC_20091214_190000_MSNBC_News_Live_260.mp4 0.0-10.3
+2:30.8     5.0s  moving               S05    MSNBC_20091214_190000_MSNBC_News_Live_260.mp4 12.0-17.0
+2:35.8     2.6s  moving               S05    CNN_20091213_230000_CNN_Newsroom_50.mp4 16.0-18.6
+2:38.4     3.2s  moving               S05    CNN_20091213_230000_CNN_Newsroom_50.mp4 48.5-51.7
+2:41.5     4.4s  moving               S05    MSNBC_20091214_190000_MSNBC_News_Live_260.mp4 18.0-22.4
+2:46.0     3.4s  moving               S05    CNN_20091213_230000_CNN_Newsroom_50.mp4 40.0-43.4
 2:49.1     7.9s  moving               S06    CNN_20100219_160000_CNN_Newsroom_0.mp4 117.4-125.3
 2:57.0     3.6s  moving               S06    CNN_20100219_160000_CNN_Newsroom_0.mp4 130.0-133.6
 3:00.6     4.3s  moving               S06    CNN_20100219_160000_CNN_Newsroom_0.mp4 139.0-143.3
@@ -39,7 +42,9 @@
 3:58.5     4.1s  moving               S07b   CNN_20100219_160000_CNN_Newsroom_300.mp4 249.0-253.1
 4:02.3     6.9s  moving               S08    CNN_20100408_130000_CNN_Newsroom_3050.mp4 64.0-70.8
 4:09.1     6.9s  moving               S08    CNN_20100408_150000_CNN_Newsroom_4850.mp4 16.0-22.9
-4:15.6    12.8s  moving               S09    MSNBC_20100824_000000_Countdown_With_Keith_Olbermann_2840.mp4 60.0-72.8
+4:15.6     4.1s  moving               S09    MSNBC_20100824_000000_Countdown_With_Keith_Olbermann_2840.mp4 58.0-62.1
+4:19.8     4.7s  moving               S09    CNN_20100408_150000_CNN_Newsroom_4850.mp4 24.0-28.7
+4:24.4     4.0s  moving               S09    CNNW_20180923_220000_CNN_Newsroom_With_Ana_Cabrera_2500.mp4 72.0-76.0
 4:28.1     2.6s  card                 ch3    
 4:30.7     9.7s  moving               S10    CNNW_20180923_220000_CNN_Newsroom_With_Ana_Cabrera_2500.mp4 16.0-25.7
 4:40.4     9.7s  moving               S10    CNNW_20180923_220000_CNN_Newsroom_With_Ana_Cabrera_2500.mp4 56.0-65.7
@@ -58,25 +63,44 @@
 5:59.9     5.2s  moving               S13    CNNW_20190415_060000_CNN_Newsroom_Live_135.mp4 28.0-33.2
 6:04.8     6.1s  moving               S14a   CSPAN2_20190506_234100_President_Trump_Awards_Presidential_Medal_of_Freedom_to_Tiger_Woods_0.mp4 19.5-25.6
 6:10.5    11.8s  moving (real sound)  R5     CSPAN2_20190506_234100_President_Trump_Awards_Presidential_Medal_of_Freedom_to_Tiger_Woods_0.mp4 60.3-71.3
-6:22.3     7.6s  moving               S14b   MSNBCW_20190414_180000_MSNBC_Live_with_Kendis_Gibson_1900.mp4 24.0-31.6
-6:29.6    10.6s  moving               S15    CNNW_20210223_190000_CNN_Newsroom_With_Brianna_Keilar_3590.mp4 0.0-10.6
-6:40.2    12.3s  moving               S15    CNNW_20210223_200000_CNN_Newsroom_With_Brooke_Baldwin_955.mp4 0.0-12.3
-6:52.5     7.2s  moving               S15    CNNW_20210223_200000_CNN_Newsroom_With_Brooke_Baldwin_1255.mp4 32.0-39.2
-6:59.8     4.7s  moving               S15    CNNW_20211219_100000_CNN_Newsroom_Live_3095.mp4 16.0-20.7
-7:04.4     4.1s  moving               S15    CNNW_20220408_030000_Don_Lemon_Tonight_3075.mp4 16.0-20.1
-7:08.2     2.6s  card                 ch4    
-7:10.8     8.2s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 12.0-20.2
-7:19.0     5.5s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_3330.mp4 24.0-29.5
-7:24.5     3.3s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 21.0-24.3
-7:27.8     6.9s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 60.0-66.9
-7:34.3    15.3s  moving (real sound)  R10    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 75.4-89.9
-7:49.6     4.2s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 1.0-5.2
-7:53.8     2.2s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 17.0-19.2
-7:55.9     5.0s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 84.0-89.0
-8:00.9     6.7s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 36.0-42.7
-8:07.6     5.1s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 92.0-97.1
-8:12.4     3.2s  moving               S16    CNN_20091201_210000_The_Situation_Room_With_Wolf_Blitzer_9880.mp4 50.5-53.7
-8:15.6     2.2s  moving               S16    CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.5-24.7
-8:17.8     4.0s  moving               S16    CNNW_20260902_170000_CNN_News_Central_2515.mp4 120.0-124.0
-8:21.4     4.5s  card                 close1 
-8:25.9     8.0s  card                 refs   
+6:22.3    10.6s  moving               S15    CNNW_20210223_190000_CNN_Newsroom_With_Brianna_Keilar_3590.mp4 0.0-10.6
+6:32.9    12.3s  moving               S15    CNNW_20210223_200000_CNN_Newsroom_With_Brooke_Baldwin_955.mp4 0.0-12.3
+6:45.2     7.2s  moving               S15    CNNW_20210223_200000_CNN_Newsroom_With_Brooke_Baldwin_1255.mp4 32.0-39.2
+6:52.5     4.7s  moving               S15    CNNW_20211219_100000_CNN_Newsroom_Live_3095.mp4 16.0-20.7
+6:57.1     4.1s  moving               S15    CNNW_20220408_030000_Don_Lemon_Tonight_3075.mp4 16.0-20.1
+7:00.9     2.6s  card                 ch4    
+7:03.5     8.2s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 12.0-20.2
+7:11.7     5.5s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_3330.mp4 24.0-29.5
+7:17.2     3.3s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 21.0-24.3
+7:20.5     6.9s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 60.0-66.9
+7:27.0    15.3s  moving (real sound)  R10    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 75.4-89.9
+7:42.3     4.5s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 1.0-5.5
+7:46.8     2.2s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 17.0-19.2
+7:49.0     5.0s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 84.0-89.0
+7:54.0     6.7s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 36.0-42.7
+8:00.7     5.1s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 92.0-97.1
+8:05.5     3.2s  moving               S16    CNN_20091201_210000_The_Situation_Room_With_Wolf_Blitzer_9880.mp4 50.5-53.7
+8:08.6     2.2s  moving               S16    CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.5-24.7
+8:10.8     4.0s  moving               S16    CNNW_20260902_170000_CNN_News_Central_2515.mp4 120.0-124.0
+8:14.5     4.5s  card                 close1 
+8:19.0     8.0s  card                 refs   
+
+
+SHORT A (woods_SHORT_A_v2_1080x1920.mp4, 25.7 s) - source clips
+CNN_20091128_000000_CNN_Tonight_0.mp4 71.0-75.2
+CNN_20091128_000000_CNN_Tonight_0.mp4 80.0-83.8
+CNN_20091201_210000_The_Situation_Room_With_Wolf_Blitzer_9880.mp4 50.2-54.3
+CNN_20100408_130000_CNN_Newsroom_3050.mp4 26.0-31.0
+CNN_20091127_210000_The_Situation_Room_With_Wolf_Blitzer_8450.mp4 25.5-29.5
+Narration: S01 sentences #1,#2,#3,#6 (1-based) (AI voice). Cards: open_A (Florida · 2009), closing card.
+
+SHORT B (woods_SHORT_B_v2_1080x1920.mp4, 26.3 s) - source clips
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 16.0-18.0
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 19.0-22.6
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.0-25.0
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 25.5-28.0
+CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 85.0-88.5
+CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 88.5-92.0
+CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 95.0-98.1
+Narration: S13 sentences #1,#3,#4 and S16 sentences #1,#2 (1-based) (AI voice). Cards: open_B (Georgia · 2019), closing card.
+Footage: Internet Archive TV News Archive (CNN). Short B fredricka clip cropped to remove network inset/logo.
