@@ -1,0 +1,73 @@
+0:00.0    7.0s  card                 open   
+0:07.0    3.3s  moving               S01    FOXNEWSW_20190811_160000_Americas_News_HQ_780.mp4 16.0-19.3
+0:10.3    3.8s  moving               S01    FOXNEWSW_20190811_160000_Americas_News_HQ_780.mp4 20.0-23.8
+0:14.1    3.9s  moving               S01    FOXNEWSW_20190811_160000_Americas_News_HQ_780.mp4 24.3-28.2
+0:18.0    3.8s  moving               S01    FOXNEWSW_20190811_160000_Americas_News_HQ_780.mp4 29.9-33.7
+0:21.7    5.2s  moving               S01    FOXNEWSW_20190810_140000_Cavuto_Live_4090.mp4 4.0-9.2
+0:27.0    7.8s  moving               S01    FOXNEWSW_20190811_160000_Americas_News_HQ_780.mp4 36.0-43.8
+0:34.8    7.0s  moving               S01    FOXNEWSW_20190810_140000_Cavuto_Live_4090.mp4 12.0-19.0
+0:41.5    2.6s  card                 ch1    
+0:44.1    7.9s  moving               S02    CNNW_20190709_200000_The_Lead_With_Jake_Tapper_300.mp4 40.0-47.9
+0:51.9    4.9s  STILL                S02    doc_npa2.mp4 0.0-4.9
+0:56.8    7.9s  moving               S02    res_0.mp4 22.0-29.9
+1:04.7    4.9s  STILL                S02    doc_npa3.mp4 0.0-4.9
+1:09.6   15.2s  moving               S02    acosta_0.mp4 100.0-115.2
+1:24.5    9.4s  moving (real sound)  M05    acrep_100.mp4 119.9
+1:33.8   14.3s  moving               S03    acrep_100.mp4 139.6-153.9
+1:48.2    5.0s  STILL                S03    doc_npa6.mp4 0.0-5.0
+1:53.1    7.9s  moving               S03    CNNW_20190709_200000_The_Lead_With_Jake_Tapper_300.mp4 56.3-64.2
+2:01.0    4.0s  moving               S03    CNNW_20190709_200000_The_Lead_With_Jake_Tapper_300.mp4 64.2-68.2
+2:05.0    4.0s  moving               S03    CNNW_20190709_200000_The_Lead_With_Jake_Tapper_300.mp4 80.0-84.0
+2:08.6    3.7s  moving               S04    FOXNEWSW_20190810_140000_Cavuto_Live_4090.mp4 20.0-23.7
+2:12.3    7.9s  moving               S04    MSNBCW_20190709_040000_The_Rachel_Maddow_Show_520.mp4 4.0-11.9
+2:20.2    5.0s  STILL                S04    CNNW_20190709_200000_The_Lead_With_Jake_Tapper_380.mp4 52.0-57.0
+2:25.2    7.9s  moving               S04    MSNBCW_20190709_040000_The_Rachel_Maddow_Show_520.mp4 60.0-67.9
+2:33.1    7.9s  moving               S04    MSNBCW_20190709_040000_The_Rachel_Maddow_Show_520.mp4 80.0-87.9
+2:40.7   12.1s  moving (real sound)  M10    MSNBCW_20190709_040000_The_Rachel_Maddow_Show_520.mp4 37.5
+2:52.8    2.6s  card                 ch2    
+2:55.4    7.8s  moving               S05    FOXNEWSW_20190708_190000_Shepard_Smith_Reporting_140.mp4 28.9-36.7
+3:03.2    4.3s  STILL                S05    doc_ind1.mp4 0.0-4.3
+3:07.5    8.6s  moving               S05    cnn_480.mp4 24.0-32.6
+3:16.2    8.6s  moving               S05    cnn_480.mp4 36.0-44.6
+3:24.8    4.3s  moving               S05    cnn_480.mp4 118.0-122.3
+3:28.8    5.3s  moving (real sound)  M01    cnn_240.mp4 180.0
+3:34.1   11.4s  moving               S06    cnn_480.mp4 46.0-57.4
+3:45.2    6.9s  moving (real sound)  M03    m03.mp4 6.3
+3:52.0    6.7s  moving               S07    cnn_480.mp4 60.0-66.7
+3:58.4    4.8s  moving               S07b   cnn_480.mp4 150.0-154.8
+4:02.8   11.2s  moving (real sound)  M02    cnn_720.mp4 73.6
+4:14.0    6.3s  moving               S08    CNNW_20190718_120000_New_Day_With_Alisyn_Camerota_and_John_Berman_2610.mp4 56.0-62.3
+4:20.3    5.9s  moving               S08    CNNW_20190718_120000_New_Day_With_Alisyn_Camerota_and_John_Berman_2610.mp4 84.0-89.9
+4:26.2    4.2s  moving               S08    acosta_0.mp4 150.0-154.2
+4:30.4    6.7s  moving               S08    res_0.mp4 56.0-62.7
+4:36.8    8.6s  moving (real sound)  M06    res_0.mp4 172.8
+4:45.3    5.0s  moving               S09    res_0.mp4 104.0-109.0
+4:50.3    5.0s  moving               S09    res_0.mp4 130.0-134.9
+4:54.9    2.6s  card                 ch3    
+4:57.5    5.4s  moving               S10    FOXNEWSW_20230628_000000_Fox_News_Tonight_2130.mp4 60.0-65.4
+5:02.9    7.1s  moving               S10    CNNW_20190812_160000_Inside_Politics_90.mp4 78.0-85.1
+5:10.0    8.0s  moving               S10    bop_640.mp4 100.0-108.0
+5:18.0    6.2s  moving               S10    bop_640.mp4 62.0-68.2
+5:24.3    8.0s  moving               S10    bop_6500.mp4 30.0-38.0
+5:32.0    4.3s  STILL                S11    doc_oig5.mp4 0.0-4.3
+5:36.3    7.0s  moving               S11    bop_6500.mp4 90.0-97.0
+5:43.3    5.5s  moving               S11    CNNW_20190812_160000_Inside_Politics_90.mp4 88.0-93.5
+5:48.7    7.0s  moving               S11    bop_6740.mp4 110.0-117.0
+5:55.8    3.9s  moving               S11    bop_6740.mp4 70.0-73.9
+5:59.3   11.9s  moving (real sound)  M07    bop_6740.mp4 157.6
+6:11.2    5.7s  moving               S11b   CNNW_20190812_160000_Inside_Politics_90.mp4 98.0-103.7
+6:16.9    6.6s  moving               S11b   bop_6740.mp4 150.0-156.6
+6:23.5    5.7s  moving               S11b   bop_640.mp4 190.0-195.7
+6:28.9   14.5s  moving (real sound)  M09    CNNW_20190812_170000_CNN_Right_Now_With_Brianna_Keilar_90.mp4 13.7
+6:43.3   11.6s  moving               S13    baden_7224.mp4 24.0-35.6
+6:54.9   12.5s  moving               S13    baden_7224.mp4 72.0-84.5
+7:07.5    7.1s  moving               S13    baden_7224.mp4 88.0-95.1
+7:14.3   12.6s  moving (real sound)  M08    bop_640.mp4 23.6
+7:26.9   24.0s  moving               S14    FOXNEWSW_20230628_000000_Fox_News_Tonight_2130.mp4 35.0-59.0
+7:50.6    1.4s  moving               S15    CNNW_20190811_000000_CNN_Newsroom_With_Ana_Cabrera_30.mp4 24.0-25.4
+7:51.9    5.7s  moving               S15    CNNW_20190811_000000_CNN_Newsroom_With_Ana_Cabrera_30.mp4 34.0-39.7
+7:57.7    3.8s  moving               S15    CNNW_20190811_000000_CNN_Newsroom_With_Ana_Cabrera_30.mp4 41.0-44.8
+8:01.5    2.5s  STILL                S15    CNNW_20211229_220000_The_Lead_With_Jake_Tapper_960.mp4 33.8-36.3
+8:03.9    6.9s  moving               S15    FOXNEWSW_20230628_000000_Fox_News_Tonight_2130.mp4 70.0-76.9
+8:10.5    4.5s  card                 close1 
+8:15.0    8.0s  card                 refs   
