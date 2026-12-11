@@ -69,21 +69,21 @@
 6:52.5     4.7s  moving               S15    CNNW_20211219_100000_CNN_Newsroom_Live_3095.mp4 16.0-20.7
 6:57.1     4.1s  moving               S15    CNNW_20220408_030000_Don_Lemon_Tonight_3075.mp4 16.0-20.1
 7:00.9     2.6s  card                 ch4    
-7:03.5     8.2s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 12.0-20.2
-7:11.7     5.5s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_3330.mp4 24.0-29.5
-7:17.2     3.3s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 21.0-24.3
-7:20.5     6.9s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 60.0-66.9
-7:27.0    15.3s  moving (real sound)  R10    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 75.4-89.9
-7:42.3     4.5s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 1.0-5.5
-7:46.8     2.2s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 17.0-19.2
-7:49.0     5.0s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 84.0-89.0
-7:54.0     6.7s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 36.0-42.7
-8:00.7     5.1s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 92.0-97.1
-8:05.5     3.2s  moving               S16    CNN_20091201_210000_The_Situation_Room_With_Wolf_Blitzer_9880.mp4 50.5-53.7
-8:08.6     2.2s  moving               S16    CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.5-24.7
-8:10.8     4.0s  moving               S16    CNNW_20260902_170000_CNN_News_Central_2515.mp4 120.0-124.0
-8:14.5     4.5s  card                 close1 
-8:19.0     8.0s  card                 refs   
+7:03.5     7.0s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 12.0-19.0
+7:10.5     5.5s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_3330.mp4 24.0-29.5
+7:16.0     3.3s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 21.0-24.3
+7:19.3     6.9s  moving               S17    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 60.0-66.9
+7:25.9    15.3s  moving (real sound)  R10    CNNW_20260327_210000_The_Lead_With_Jake_Tapper_860.mp4 75.4-89.9
+7:41.1     3.7s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 1.0-4.7
+7:44.8     2.2s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 17.0-19.2
+7:47.0     5.0s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 84.0-89.0
+7:52.0     6.7s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 36.0-42.7
+7:58.7     5.1s  moving               S18    CNNW_20260902_170000_CNN_News_Central_2515.mp4 92.0-97.1
+8:03.5     3.2s  moving               S16    CNN_20091201_210000_The_Situation_Room_With_Wolf_Blitzer_9880.mp4 50.5-53.7
+8:06.6     2.2s  moving               S16    CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.5-24.7
+8:08.8     4.0s  moving               S16    CNNW_20260902_170000_CNN_News_Central_2515.mp4 120.0-124.0
+8:12.5     4.5s  card                 close1 
+8:17.0     8.0s  card                 refs   
 
 
 SHORT A (woods_SHORT_A_v2_1080x1920.mp4, 25.7 s) - source clips
@@ -97,8 +97,8 @@ Narration: S01 sentences #1,#2,#3,#6 (1-based) (AI voice). Cards: open_A (Florid
 SHORT B (woods_SHORT_B_v2_1080x1920.mp4, 26.3 s) - source clips
 CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 16.0-18.0
 CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 19.0-22.6
-CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.0-25.0
-CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 25.5-28.0
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 22.6-25.4
+CNNW_20190415_060000_CNN_Newsroom_Live_5.mp4 25.5-28.2
 CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 85.0-88.5
 CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 88.5-92.0
 CNNW_20190414_190000_CNN_Newsroom_With_Fredricka_Whitfield_15.mp4 95.0-98.1
