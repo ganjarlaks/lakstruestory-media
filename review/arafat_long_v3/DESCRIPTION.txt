@@ -10,7 +10,7 @@ CHAPTERS
 4:39 Three Labs, Three Answers
 5:52 The Reactions
 6:59 The Case Closes
-8:12 Sources
+8:00 Closing and Sources
 
 SOURCES
 Swiss Institute of Radiation Physics (CHUV), Arafat polonium report, key findings and FAQ: https://www.chuv.ch/fileadmin/sites/ira/documents/ira-arafat-faq.pdf
