@@ -1,0 +1,11 @@
+TYSON LONG V1 - disclosed flaws / QA items
+- Thumbnail NOT made: no owner HD photos of Tyson supplied. Needed before scheduling.
+- Length 8:14 (494.07 s). 1920x1080 30 fps, I -16.0 LUFS, LRA 4.1, true-peak < -1.9 dBFS (limiter), file 93 MB (two-pass 1300k video; bitrate-limited, soft in fast motion).
+- Plan check: real moving 83.8%, stills 2.1% (one: 2-lawyer courtroom sketch 9.5 s), graphics ~66 s (8 motion graphics), cards 31.4 s. Real-sound clips: 8 (need >=4).
+- Ch2 (The Verdict) has little footage of the trial itself: WMAR jail-arrival and corridor items (1992) plus the lawyers sketch. Accuser sketch (blacked-out face) deliberately not used.
+- Sources are SD: WMAR 640x480; Lewis fight 640x360 (lower-res); Holyfield II 854x480 with a 562-px crop upscaled to 1080p (soft); Berbick 720p crop.
+- WMAR Spinks item is mislabelled 1986 in the archive; it is the June 1988 fight.
+- Ear check for QA: "Berbick" (ASR heard "Berwick"), "Gaithersburg" (heard "Geithersburg"). Everything else matched.
+- Facts that rest on one source or on the narration wording: "heavy underdog" Holyfield in 1996 (narrated), "a piece of his ear was later found on the ring floor", Tyson's "butted" claim (framed as his account), debts "more than twenty million dollars" (reported), jail time "about three and a half months". Douglas 42-1: Las Vegas Sun; round 10, Tokyo: ESPN. Lewis KO round 8, Memphis, 8 June 2002: ESPN.
+- Closing card 1: voiced punch line (4.96 s) inside a 6.0 s card, text wrapped on two lines. Opening warning at Woods size (26 px, y=919/959).
+- Music: Cylinder One, K -19.1 / A -23.2 span, absolute gain -16.1 dB, bed 19.3 dB (A) / 18.9 LU (K) under voice; muted under real-sound windows.
