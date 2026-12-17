@@ -1,0 +1,67 @@
+SHOT LEDGER  Mike Tyson long v3   (start  dur  kind  block  source-key  offset-in-window-file(s))
+Source keys: A=Holyfield II (Showtime, archive.org miketysonbitesevanderholyfield...), B=Berbick HD, DG*=Douglas (HBO, tyson-vs-douglas; window starts 1990/2322/2550 s), HF*=Holyfield I (1996-11-09), LW*=Lewis (MikeTysonVsLennoxLewisFullFight; windows 2128/2414 s), BR*=Bruno (Showtime 16 Mar 1996), SPK/GRN/JAIL/SKT=WMAR-TV Baltimore items (windows from 3082/3548/6578/1524 s)
+
+ 0:00.0   7.0s card    open
+ 0:07.0  13.2s moving  S01 A +164
+ 0:20.2   2.6s card    ch1
+ 0:22.8   8.8s moving  S02 B +214
+ 0:31.6   8.0s moving  S02 B +250
+ 0:39.6   8.8s moving  S02 B +300
+ 0:48.3   6.9s moving  S03 B +544
+ 0:55.2   6.9s moving  S03 B +620
+ 1:02.1   8.0s graphic S03 G g1
+ 1:10.1  15.0s REAL-SOUND R2 B @660.8 14.2s
+ 1:25.1   2.6s moving  S04 SPK +4
+ 1:27.7  10.5s moving  S04 SPK +12
+ 1:38.2  12.8s REAL-SOUND R7 SPK @31.0 12.0s
+ 1:51.0   5.0s moving  S05 GRN +21
+ 1:56.0   5.0s moving  S05 GRN +31
+ 2:01.1   8.0s graphic S06 G g2
+ 2:09.1   6.9s moving  S06 DG1 +4
+ 2:16.0   7.6s moving  S06 DG2 +8
+ 2:23.6   5.5s moving  S06 DG2 +28
+ 2:29.2  28.3s REAL-SOUND R4 DG3 @14.3 27.5s
+ 2:57.5   2.6s card    ch2
+ 3:00.1   5.4s moving  S07 JAIL +93.3
+ 3:05.5   3.6s moving  S07 JAIL +106.0
+ 3:09.1   2.7s moving  S07 JAIL +115.0
+ 3:11.8   9.5s still-type sketch (video of courtroom artwork) S08 SKT +21.8
+ 3:21.3   8.5s graphic S09 G g3
+ 3:29.8   1.6s moving  S09 JAIL +90.5
+ 3:31.4   4.3s still-type sketch (video of courtroom artwork) S09 JAIL +98.8
+ 3:35.7  10.1s graphic S10 G g8
+ 3:45.8   3.3s moving  S10 JAIL +118.3
+ 3:49.1   2.6s card    ch3
+ 3:51.7   4.4s moving  S11 BR1 +0
+ 3:56.1   4.4s moving  S11 BR2 +2
+ 4:00.4   4.4s moving  S11 HF0 +10
+ 4:04.8   3.8s moving  S11 HF0 +25
+ 4:08.6   6.3s moving  S11 HF1 +30
+ 4:14.9  27.6s REAL-SOUND R8 HF1 @0.4 26.8s
+ 4:42.5   8.0s graphic S12 G g4
+ 4:50.5   2.8s moving  S12 A +100
+ 4:53.3   2.4s moving  S12 A +130
+ 4:55.7   2.4s moving  S12 A +200
+ 4:58.1   2.4s moving  S12 A +470
+ 5:00.5   1.6s moving  S12 A +480
+ 5:02.1  20.8s REAL-SOUND R1 A @416.0 20.0s
+ 5:22.9   4.6s moving  S13 A +438
+ 5:27.5   4.0s moving  S13 A +450
+ 5:31.6   4.0s moving  S13 A +458
+ 5:35.6  23.8s REAL-SOUND R3 A @582.4 23.0s
+ 5:59.4   8.0s graphic S14 G g5
+ 6:07.4   5.1s moving  S14 A +508
+ 6:12.5   5.1s moving  S14 A +522
+ 6:17.7   2.6s card    ch4
+ 6:20.3   9.0s graphic S15 G g6
+ 6:29.3   4.9s moving  S15 LW1 +0
+ 6:34.1   4.9s moving  S15 LW1 +58
+ 6:39.0   3.4s moving  S16 LW1 +8
+ 6:42.4   3.4s moving  S16 LW1 +18
+ 6:45.9   4.4s moving  S16 LW1 +30
+ 6:50.3  17.8s REAL-SOUND R5 LW1 @39.8 17.0s
+ 7:08.1  27.2s REAL-SOUND R6 LW2 @7.0 26.4s
+ 7:35.3   9.0s graphic S17 G g7
+ 7:44.3  13.9s moving  S17 LW2 +34
+ 7:58.3   6.0s card    close1
+ 8:04.3   8.0s card    refs

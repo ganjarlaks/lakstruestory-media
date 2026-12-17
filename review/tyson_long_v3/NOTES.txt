@@ -1,0 +1,22 @@
+TYSON LONG V3 - disclosed flaws / QA items (fixes to the v2 close-FAIL)
+Fixed from v2: (1) The blacked-out witness sketch no longer appears. Root cause: the courtroom-sketch shot in S08 opened on the witness drawing (source window SKT +20.4 to +21.3, the film's 3:12.4-3:12.8). S08 now starts at SKT +21.8 (lawyers sketch). S07 shot 3 (JAIL +115.0) is also trimmed to 2.7 s so it ends before the corridor shot that precedes the witness item (JAIL +117.8). Frames at the S07/S08 join and the S08 start were checked: Tyson in the corridor, then the lawyers. (2) Every claim the producer flagged was checked against a fetched page; all were supported, so the lines were reworded to the sourced wording rather than cut:
+ - Sentence and fine: Deseret News 26 Mar 1992 - ten years per count with four suspended, six to serve, fine $10,000 per count = $30,000, four years probation, and Tyson said in court he was not guilty. (The producer's "$30,000 / four years" doubt was wrong: both are in the article.) The line "He has maintained that position since" was removed; the narration now says only what he said in court that day.
+ - Nevada licence: Deseret News / AP 9 Jul 1997 - unanimous vote, $3 million fine, "discredit to boxing", and Tyson's apology on television the week before ("I only ask that this not be a lifetime ban"). The lines now say the commission declared him a discredit to boxing, and that he apologised and asked only that it not be a lifetime ban. Licence restored October 1998 stays.
+ - Release: CBS News 24 May 1999 - served about three and a half months (Wikipedia says about four). Kept "about three and a half months".
+ - Bankruptcy: CBC rap sheet - Chapter 11, 3 Aug 2003, about $38 million owed to the IRS. Al Jazeera gives no figure, so it is no longer cited for that claim.
+ - McBride: Spokesman-Review / AP 12 Jun 2005 - quit on his stool after round six and said "I most likely won't fight anymore". Narration and description now say "said he would most likely not fight again" instead of "left boxing".
+ - Holyfield I: ESPN - Holyfield was a 25-1 underdog; stopped in round 11 on 9 Nov 1996.
+ - Spinks 91 s: SI Vault 4 Jul 1988 and Deseret 28 Jun 1988 (titles checked, 91 seconds in the headline).
+ - Islam: sources say only that he converted, so the film says "He later converted to Islam" (no "in prison"); the prison-years graphic reads "Faith: Converted to Islam".
+ - Lewis brawl: ESPN timeline 29 Jan 2002 (22 Jan 2002 press-conference brawl).
+ Re-voiced with the Fraser clone: S09, S10, S14, S15, S17. Narration levels re-matched to -16 LUFS per line.
+(3) Sources: description and the on-screen references card carry the sourced list, with the SportBible entry replaced by ESPN. The description no longer says Tyson "has always said" he did not commit the crime; it says what he said at sentencing.
+Numbers: 8:12.3 (492.3 s), 1920x1080 30 fps, I -16.1 LUFS, LRA 4.1, true peak -4.6 dBTP (final file), file ~93 MB (two-pass 1300k).
+Music bed (SOP v2): Cylinder One, absolute gain -16.6 dB, muted under real-sound windows; A-gap 19.9 LU, K-gap 19.5 LU under voice.
+Plan check: real moving 76.9% of total runtime incl. cards (82.2% excl. cards), still-type courtroom sketches 13.8 s = 2.8%, motion graphics 8 (68.6 s), cards 31.4 s, real-sound clips 8 (need >=4).
+OPEN ITEMS for the owner:
+- Thumbnail NOT made: no owner HD photos of Tyson supplied.
+- SD-footage disclosure (owner waiver needed): WMAR-TV Baltimore 640x480; Berbick 720p crop; Holyfield I, Bruno, Douglas 480-class; Holyfield II 854x480 (562-px crop, soft); Lewis fight 640x360 (6:33-7:58, about 85 s incl. two real-sound clips) is the softest. No sharper copy of the Lewis fight exists on the Internet Archive. Recommendation: waive all.
+- Berbick / "June twenty-eighth" pronunciation: needs an ear check (ASR hears Berbick correctly; "June twenty-eighth" read as 29th/20th once in v2).
+- Ch2 has little trial footage: the TYSON SENTENCE anchor, court exit, jail corridor, two sketches. The accuser is not named or shown.
+- Closing card 1: voiced punch line (4.96 s) inside a 6.0 s card. Opening warning at Woods size (26 px, y=919/959).
