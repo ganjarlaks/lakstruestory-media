@@ -1,0 +1,127 @@
+SHOT LEDGER v6 (v4 ledger text; v5 changes listed at the end; v6 = title-only change, shots unchanged; ledger is OCR-reconstructed from the finished file, NOT a true per-shot source ledger) - Maria Sharapova : The Tennis Doping Scandal (ledger of the v4 render; v5 and v6 keep these shots, v6 only changes the title text; sharapova_long_v6_1080p.mp4, 501.8 s)
+Method (honest): the original build workspace no longer exists, so this ledger is rebuilt FROM THE FINISHED FILE. 108 shots were found by scene detection on the v4 render (cuts <0.8 s merged); a mid-shot frame of each was OCR'd (tesseract) for the on-screen credit caption; captions were mapped to Internet Archive item ids (tournament + year -> item). Where several items share one caption (e.g. Roland Garros, 2013 = Bouchard R2, Zheng R3, Jankovic QF) the shot is mapped to the group, not to one item. OCR is noisy; long blank rows are chapter cards, graphics and interview shots with the caption outside the OCR strip.
+Sources evidenced on screen: 44 Internet Archive items + 4 Wikimedia Commons CC BY 2.0 stills = 48. Two items listed in v3 (2020-maria-sharapova-v.-donna-vekic-2020-ao-r-1-highlights, l.-davenport-m.-sharapova.-tokyo-2005.-final.-hdtv.-720.-eng) show no caption anywhere in the final and were REMOVED from the description. Types: match footage (44 items, ~70% of the picture), interview/press (Charlie Rose / Bloomberg, maria-sharapova-1..4), news broadcast (NOS 26 Feb 2020; LA press conference via a Deadspin report), 4 stills, 8 motion graphics (5 existing: THE PRODIGY, GRAND SLAM SINGLES TITLES, THE TEST, SPONSORS MARCH 2016, THE RULING; 3 new in v4: AGE BY AGE at 1:41, OFF THE COURT at 3:05, BAN LENGTH at 6:37), 4 chapter cards.
+Not obtainable (logged, not circumvented): Wikimedia API HTTP 429 (no new stills); archive.org TV-news items (WPVI, WABC, WFTS, KQED, CNNW...) access-restricted; NOS bulletins 2016-03..06 are 608x342 (below the SD waiver); NOS 2016-10-04 downloaded and transcribed: no Sharapova item in it; A63_* items are audio-only podcasts.
+
+PATCH LOG v3 -> v4 (video only, audio untouched, duration unchanged):
+ 26.3-26.87 s  dissolve ghost (Wimbledon 2015 / press-conference captions overlapping) replaced by a hold of the first clean press-conference frame
+ 29.57-33.57 s Indian Wells SF 2012: our caption removed from the ESPN ticker (delogo) and re-drawn top-left
+ 101.0-108.5 s graphic AGE BY AGE (new)
+ 185.0-192.0 s graphic OFF THE COURT (new)
+ 271.4-275.4 s Qatar 2013: TENNISTV.COM mark removed (delogo)
+ 397.0-403.5 s graphic BAN LENGTH 24 vs 15 months (new)
+ 443.8-447.4 s Stuttgart 2013: Al Jazeera HD2 bug removed (delogo)
+ NOT done: half-cropped 'Tennis Live' mark on Roland Garros 2013 shots (not located precisely); Deadspin crop 0:13-0:27 kept (no sharper presser picture exists in the sources; credited); Refs card still says 'Tokyo' (baked into the card).
+
+SHOT LIST (start-end s : mapped caption group)
+   0.00-  12.17  (no readable caption: see notes)
+  12.17-  15.50  LA press conference (Deadspin crop + Rose-item picture)
+  15.50-  19.30  Beijing 2012
+  19.30-  23.07  (no readable caption: see notes)
+  23.07-  26.30  (no readable caption: see notes)
+  26.30-  29.57  LA press conference (Deadspin crop + Rose-item picture)
+  29.57-  33.57  (no readable caption: see notes)
+  33.57-  38.53  (no readable caption: see notes)
+  38.53-  56.80  (no readable caption: see notes)
+  56.80-  60.03  Trans World Sport (age 14)
+  60.03-  61.87  Trans World Sport (age 14)
+  61.87-  62.77  Trans World Sport (age 14)
+  62.77-  64.00  (no readable caption: see notes)
+  64.00-  66.67  Trans World Sport (age 14)
+  66.67-  74.90  (no readable caption: see notes)
+  74.90-  78.90  RG 2013
+  78.90-  82.90  (no readable caption: see notes)
+  82.90-  90.90  Charlie Rose interview
+  90.90-  95.17  (no readable caption: see notes)
+  95.17- 100.30  (no readable caption: see notes)
+ 100.30- 109.37  (no readable caption: see notes)
+ 109.37- 114.43  Trans World Sport (age 14)
+ 114.43- 120.40  Wimbledon final 2004
+ 120.40- 131.80  Wimbledon final 2004
+ 131.80- 147.03  (no readable caption: see notes)
+ 147.03- 155.23  US Open final 2006
+ 155.23- 158.53  Wimbledon R4 2007
+ 158.53- 161.83  Wimbledon R4 2007
+ 161.83- 165.20  US Open final 2006
+ 165.20- 168.77  RG 2012; RG 2013
+ 168.77- 172.73  RG SF 2012
+ 172.73- 175.47  RG 2013
+ 175.47- 179.87  (no readable caption: see notes)
+ 179.87- 192.23  (no readable caption: see notes)
+ 192.23- 207.13  (no readable caption: see notes)
+ 207.13- 218.30  (no readable caption: see notes)
+ 218.30- 227.40  IW 2011
+ 227.40- 232.00  (no readable caption: see notes)
+ 232.00- 236.57  (no readable caption: see notes)
+ 236.57- 238.90  US Open 2011
+ 238.90- 241.17  (no readable caption: see notes)
+ 241.17- 244.67  Beijing 2012
+ 244.67- 246.57  (no readable caption: see notes)
+ 246.57- 248.43  RG 2014
+ 248.43- 252.27  RG 2013
+ 252.27- 256.03  Cincinnati 2011
+ 256.03- 263.43  Charlie Rose interview
+ 263.43- 267.43  Zurich 2006
+ 267.43- 271.43  Linz 2006
+ 271.43- 275.37  Qatar 2013
+ 275.37- 278.03  RG 2013; RG 2014
+ 278.03- 279.43  (no readable caption: see notes)
+ 279.43- 282.80  IW final 2013
+ 282.80- 287.33  Cincinnati 2014
+ 287.33- 295.97  Charlie Rose interview
+ 295.97- 296.80  Charlie Rose interview
+ 296.80- 300.37  Interviews / press (maria-sharapova-1..4)
+ 300.37- 305.50  RG SF 2012; AO SF 2012
+ 305.50- 310.60  Cincinnati SF 2014
+ 310.60- 313.03  Interviews / press (maria-sharapova-1..4)
+ 313.03- 316.63  (no readable caption: see notes)
+ 316.63- 318.57  Charlie Rose interview
+ 318.57- 322.03  IW 2014
+ 322.03- 328.67  Wimbledon 2015
+ 328.67- 333.47  Charlie Rose interview
+ 333.47- 336.37  RG 2014
+ 336.37- 350.33  (no readable caption: see notes)
+ 350.33- 354.13  (no readable caption: see notes)
+ 354.13- 356.80  Wimbledon 2015
+ 356.80- 359.77  Charlie Rose interview
+ 359.77- 363.33  (no readable caption: see notes)
+ 363.33- 368.83  (no readable caption: see notes)
+ 368.83- 370.80  (no readable caption: see notes)
+ 370.80- 373.07  (no readable caption: see notes)
+ 373.07- 375.43  Cincinnati 2011
+ 375.43- 377.30  Cincinnati 2011
+ 377.30- 379.47  (no readable caption: see notes)
+ 379.47- 380.73  (no readable caption: see notes)
+ 380.73- 382.30  (no readable caption: see notes)
+ 382.30- 395.03  (no readable caption: see notes)
+ 395.03- 403.70  (no readable caption: see notes)
+ 403.70- 405.07  US Open 2018
+ 405.07- 408.33  Cincinnati SF 2014
+ 408.33- 412.00  Cincinnati 2014
+ 412.00- 415.63  (no readable caption: see notes)
+ 415.63- 418.70  Charlie Rose interview
+ 418.70- 422.07  IW 2013
+ 422.07- 426.10  US Open 2018
+ 426.10- 430.10  Beijing 2012
+ 430.10- 436.10  Charlie Rose interview
+ 436.10- 439.97  Madrid 2013
+ 439.97- 443.83  (no readable caption: see notes)
+ 443.83- 447.43  Stuttgart 2013
+ 447.43- 451.97  (no readable caption: see notes)
+ 451.97- 452.83  AO 2019
+ 452.83- 454.67  (no readable caption: see notes)
+ 454.67- 457.93  (no readable caption: see notes)
+ 457.93- 462.00  (no readable caption: see notes)
+ 462.00- 462.87  RG 2013; RG 2018
+ 462.87- 463.67  (no readable caption: see notes)
+ 463.67- 464.47  RG 2013; RG 2018
+ 464.47- 465.47  RG 2013; RG 2018
+ 465.47- 471.60  (no readable caption: see notes)
+ 471.60- 472.63  NOS Journaal 2020
+ 472.63- 476.03  NOS Journaal 2020
+ 476.03- 480.47  NOS Journaal 2020
+ 480.47- 481.33  (no readable caption: see notes)
+ 481.33- 501.77  (no readable caption: see notes)
+
+
+v5 CHANGES (times unchanged): TENNIS LIVE mark delogo'd on RG 2013 shots 74.9-78.9, 172.7-175.5, 248.4-252.3 s; wimbledon.com mark delogo'd on Wimbledon presser 227.4-236.6 and 310.6-316.6 s; caption 'Press conference, Los Angeles' at 12.2-15.5 s unified to 'News conference'; 3 article-headline document shots (NPR screenshots of headline/date/byline, no photos) overlaid at 209.0-212.6 (NPR 7 Mar 2016), 351.0-354.6 (NPR 8 Mar 2016), 405.2-408.8 (NPR 4 Oct 2016); references card (493.4-501.8 s) re-rendered (Tokyo removed, Doha added, TennisNow/WTA synced).

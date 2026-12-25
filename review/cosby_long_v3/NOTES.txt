@@ -1,0 +1,31 @@
+COSBY LONG v3 : small fix pass on v2 (20d18da), 25 Dec 2026. Title for owner approval: Bill Cosby : America's Dad On Trial
+
+MEASURED (final file)
+- Runtime 8:08.4 (488.43 s), 1920x1080, 30 fps, H.264 + AAC. Decodes clean, 91.7 MB.
+- Loudness -16.3 LUFS integrated, true peak -4.9 dBFS measured on the encoded file (mix before encode -16.3 LUFS, -2.1 dBFS). Target -16.0 +/-0.5, TP <= -1.5: met.
+- Real moving footage (strict, plan-based, same method as v2): about 362 s = 74.2% of runtime (v2: 74.0%). The producer's stricter count was 74.6% (71.3% if the slow-zoom stills are excluded): margin is thin, no footage was cut or replaced in v3 except a re-crop of three shots (below). Court-record graphics about 81 s, two stills about 7 s, cards 32.8 s.
+- Cards: opening 7.0 s; chapter cards 2.6 s at 0:32, 2:34, 4:29, 5:57 (match DESCRIPTION chapters; 4:28 became 4:29 after the re-takes); closing line 7.4 s; references 8.0 s. Both closing cards >= 3 s.
+- Black/freeze scan: only cards, black-background table graphics and the two stills.
+
+SOURCES, HONEST COUNT (D1)
+- 24 distinct third-party recordings or documents on screen, from 17 outlets/productions, plus 2 of our own court-record graphics (not counted as third-party). The six "reference outlets" (PBS, NBC, CBS, AP, Salon; Wikipedia removed) are NOT on screen: they are listed on the card as fact-check sources only and are not counted.
+- On screen: MSNBC x4 uploads; Newsweek/Reuters; WTVR CBS 6 x2; Law&Crime Network x3 (Elura Nanos reports); Democracy Now! (1 Jul 2021); "The Leading Question"; "Bill Cosby, Himself"; "Hollywood's Private Home Movies" (1983); "Kids Say the Darndest Things"; "The Arsenio Hall Show"; "Bill Cosby's Picture Pages"; "Fat Albert and the Cosby Kids" (1985); "The Roseanne Show"; "Bill Cosby on Prejudice"; "The Cosby Show" titles x2; New Coke ad; Broadcasting magazine page (print); Constand v. Cosby memorandum page (court document).
+- Types: news broadcast, interview, concert film, talk shows, TV series titles, TV special, cartoon, commercial, print page, court document. No newspaper front page or photo/map was reachable: archive.org TV-News items returned 401 and Wikimedia, Wikipedia and CourtListener are blocked; none was circumvented.
+- Tried and dropped: VICE (wide-strip graphics layout), Fat Albert 1969 camera-of-TV capture, Fat Albert Easter Special (472x360, below 480p), Del Monte ad (no Cosby on screen), commercials compilation.
+- All sources 480p-class or better. Source quirks: the Arsenio Hall, Kids Say and Fat Albert (TV-PG) marks are now patched out (see item 6); the Fat Albert copy still carries a small "Equinox" bug.
+- Credits fixed: Wikipedia removed from the card and description; artist URL chriszabriskie.com added; music noted as Reappear 06.
+
+FIXES IN v3 (producer QA of v2)
+- Item 1, Constand: the 3:12 line ("Constand then sued Cosby in civil court.") and the two 4:39 to 4:45 lines ("...attacked Constand's credibility." / "Constand testified.") re-taken under the lock (Fraser clone, ref_fraser_LOCKED, default seed 7; the 3:12 sentence needed a seed re-roll to 34 with the respelling "Konstand"; the 4:39 lines are seed 7 with "Konstand"). Checked on the final mix with two models (faster-whisper small.en and medium, audio passed as arrays): all three read Constand/"Konstan" as one word, no split. small.en writes "Konstan" in places; that is a spelling difference, not a split. Pitch of re-takes (median f0): about 103 to 117 Hz. No clicks at joins (same 0.45 s gap method as v2). Loudness re-mixed to the same target, see MEASURED.
+- Item 9: "By the summer of two thousand fifteen, more than forty women had publicly accused him of sexual misconduct." Re-taken under the lock (seed 7). It is 0.56 s longer than the old line, so every later card moved by about 0.4 s in total (chapters in DESCRIPTION updated: 4:28 became 4:29; others unchanged).
+- Item 4: opening card now reads "It does not identify any accuser on screen and has no graphic imagery." (accuser names do appear in third-party chyrons and in our court-record graphics, so the card no longer claims that no names are shown).
+- Item 6, watermarks: the Arsenio Hall "mytalkshowheroes" mark (about 2:02 to 2:06), the Nick at Nite logo on the Kids Say clip (about 3:32 to 3:35) and the TV-PG bug on Fat Albert (about 1:18 to 1:20) are removed with a local delogo (edge-interpolated patch), applied to those three shots only. Check the three shots by eye: the patch is small but not invisible on the Fat Albert sky. The "Equinox" bug on the Fat Albert copy (noted in v2) is NOT removed.
+- Shorts: see cosby_shorts_v3/NOTES.txt (music credit, black picture before the closing card, label lag).
+- Unchanged from v2: Benadryl line framing, Judy Huth ("Hooth" respelling) is ASR-verified only (please listen once at about 7:30), no footage cut, thumbnail cosby_thumb_v1.
+
+FOR OWNER EYE-CHECK (unidentified bystanders; public coverage of sentencing day and verdict, nobody named on screen, but I cannot confirm each person is a public figure): MSNBC courthouse-corridor and sidewalk shots at roughly 0:07 to 0:30, 2:50 to 3:10, 4:30 to 4:45, 5:50 to 5:55 and 8:07 to 8:15. Two crowd shots the producer flagged are added to this list and were NOT replaced: 4:36 to 4:40 (a woman with braids in the crowd) and 6:00 to 6:03 (a group outside Cosby's home). Replace them if you want zero identifiable bystanders.
+
+OTHER
+- Title awaits owner approval. Not uploaded, not scheduled, owner not contacted.
+- Schedule when approved (calendar slot Fri 1 Jan 2027): Short A 08:00 JKT YouTube + TikTok, Short B 23:00 JKT YouTube only, long 08:00 YouTube.
+- Thumbnail unchanged: see review/cosby_thumb_v1.

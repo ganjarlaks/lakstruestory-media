@@ -1,0 +1,112 @@
+SHOT LEDGER v3 (charles_long_v3). Times are on the v2/v3 timeline (unchanged in v3) (v1 minus 2.95 s after the trimmed Panorama clip).
+V3 CHANGES vs v2: (1) S09 re-voiced: Morton-book sentence first, tabloid phone-call sentence second, then new lead-in "In nineteen ninety-five, she spoke about the book on Panorama." so the Panorama clip R2 (Diana on the book) follows a line about the book; "It described an unhappy marriage..." sentence dropped; timeline length unchanged. (2) S18 picture (5:58.23-6:09.0): ITV mourners window, A&E lectern window and LoC lobby still (sl3) removed; replaced by three A&E Biography windows of Camilla (tape 3670.0 s photo of Camilla 3.77 s; tape 3345.0 s Charles Benson, friend of Camilla, interview 4.07 s; tape 4568.0 s photo of Camilla 2.9 s), each labelled "A&E Biography, Camilla". The pictures illustrate Camilla; they do NOT show the 1999 Ritz photograph (no open source found). The "The Marriages" card dissolves from the new last picture.
+V2 CHANGES vs v1: (1) R2 Panorama clip trimmed: now opens on Diana's answer; 2.95 s removed. (2) S01 closing sentence and S12b re-voiced (locked Fraser ref, md5 b8a925d6, seed 7). (3) Document plates added: Morton book cover, Hansard 9 Dec 1992, PBS NewsHour/AP 21 May 2021, 5 Feb 2022, 9 Sep 2022. (4) S17b/S18 pictures replaced with ITV News funeral footage 6 Sep 1997 (procession + mourners). (5) On-screen labels made specific (LoC stills, 1985 Pope clip).
+
+0:00.00  CARD  open  (8.0s)
+0:08.00  REAL-SOUND CLIP R1  PANO @ 1353.5s +10.5s  [BBC Panorama, 1995]
+0:19.30  S01  PANO @ 1384s (5.2s) [BBC Panorama, 1995]
+0:19.30  S01  PANO @ 1470s (5.2s) [BBC Panorama, 1995]
+0:19.30  S01  PANO @ 1910s (5.2s) [BBC Panorama, 1995]
+0:34.57  S01b  ACC @ 3s (2.8s) [Proclamation of the King, 2022]
+0:34.57  S01b  CORB @ 6s (2.8s) [BBC coronation broadcast, 2023]
+0:34.57  S01b  ACC @ 40s (2.8s) [Proclamation of the King, 2022]
+0:42.77  CARD  ch1  (3.0s)
+0:45.77  S02  GRAPHIC/STILL g1 (5.5s)
+0:45.77  S02  FD8 @ 54s (4.4s) [Archive footage, 1980s]
+0:45.77  S02  MJ @ 226s (4.4s) [News footage, 1988]
+0:45.77  S02  FD0 @ 16s (3.3s) [Archive footage, 1980s]
+1:03.07  REAL-SOUND CLIP R3  W57 @ 129.0s +18.2s  [CBS News, 1989]
+1:22.07  S02b  AEC @ 192s (1.8s) [A&E Biography, Camilla]
+1:22.07  S02b  AEC @ 364s (1.8s) [A&E Biography, Camilla]
+1:22.07  S02b  REM1 @ 44s (2.3s) [Documentary, 1998]
+1:27.73  S03  AEC @ 756s (3.3s) [A&E Biography, Camilla]
+1:27.73  S03  AEC @ 812s (3.3s) [A&E Biography, Camilla]
+1:27.73  S03  FD0 @ 40s (2.5s) [Archive footage, 1980s]
+1:36.47  S04  FD2 @ 0s (3.1s) [Engagement interview, 1981]
+1:36.47  S04  FD2 @ 24s (3.1s) [Engagement interview, 1981]
+1:36.47  S04  FD2 @ 114s (3.1s) [Engagement interview, 1981]
+1:45.33  S05  FD2 @ 36s (4.8s) [Engagement interview, 1981]
+1:45.33  S05  FD2 @ 54s (4.8s) [Engagement interview, 1981]
+1:45.33  S05  FD2 @ 90s (4.8s) [Engagement interview, 1981]
+1:59.43  REAL-SOUND CLIP RE  FD2 @ 18.4s +12.3s  [Engagement interview, 1981]
+2:12.53  S06  RW @ 0s (2.7s) [Royal wedding broadcast, 1981]
+2:12.53  S06  RW @ 45s (2.4s) [Royal wedding broadcast, 1981]
+2:12.53  S06  RW @ 430s (2.7s) [Royal wedding broadcast, 1981]
+2:12.53  S06  FD3 @ 45s (2.4s) [Wedding day, 1981]
+2:12.53  S06  FD3 @ 250s (2.7s) [Wedding day, 1981]
+2:25.07  S07  GRAPHIC/STILL g2 (5.5s)
+2:25.07  S07  FD4 @ 12s (1.4s) [News footage, 1982 and 1983]
+2:25.07  S07  FD4 @ 32s (1.4s) [News footage, 1982 and 1983]
+2:25.07  S07  FD7 @ 36s (1.2s) [Archive footage, 1980s]
+2:25.07  S07  WILL @ 36s (1.4s) [Archive footage, 1980s]
+2:35.63  S07b  FD4 @ 60s (2.6s) [News footage, 1982 and 1983]
+2:35.63  S07b  FD5 @ 72s (2.6s) [Royal tour of Australia, 1983]
+2:35.63  S07b  HARD @ 2s (2.3s) [Archive footage, 1980s]
+2:35.63  S07b  JOKE @ 10s (2.6s) [Archive footage, 1980s]
+2:45.33  CARD  ch2  (3.0s)
+2:48.33  S08  GRAPHIC/STILL sl1 (3.2s)  [Charles and Diana, US visit, 1985 (Library of Congress)]
+2:48.33  S08  FD6 @ 32s (3.4s) [Archive footage, 1980s]
+2:48.33  S08  GRAPHIC/STILL sl2 (3.2s)  [Charles and Diana, US visit, 1985 (Library of Congress)]
+2:48.33  S08  FD6 @ 58s (3.4s) [Archive footage, 1980s]
+3:01.30  S09  R92 @ 50s (6.3s) [RTE, 1992]
+3:01.30  S09  PANO @ 1453s (6.3s) [BBC Panorama, 1995]
+3:01.30  S09  PANO @ 1816s (5.6s) [BBC Panorama, 1995]
+3:19.13  REAL-SOUND CLIP R2  PANO @ 2160.0s +15.0s  [BBC Panorama, 1995]  [trimmed: starts at Diana's answer, first 2.95 s removed]
+3:31.98  S10  R92 @ 22s (3.5s) [RTE, 1992]
+3:31.98  S10  GRAPHIC/STILL g3 (5.5s)
+3:31.98  S10  R92 @ 58s (2.8s) [RTE, 1992]
+3:31.98  S10  R92 @ 72s (2.8s) [RTE, 1992]
+3:46.18  REAL-SOUND CLIP RQ  R92 @ 80.6s +11.5s  [RTE, 1992]
+3:58.48  S11  GRAPHIC/STILL g3b (6.0s)
+3:58.48  S11  AEC @ 28s (8.5s) [A&E Biography, Camilla]
+3:58.48  S11  AEC @ 252s (8.5s) [A&E Biography, Camilla]
+4:21.08  CARD  ch3  (3.0s)
+4:24.08  S12  W57 @ 150s (8.1s) [CBS News, 1989]
+4:24.08  S12  JOKE @ 2s (6.5s) [Archive footage, 1980s]
+4:24.08  S12  W57 @ 165s (6.5s) [CBS News, 1989]
+4:44.72  S12b  AEC @ 224s (3.3s) [A&E Biography, Camilla]
+4:44.72  S12b  AEC @ 280s (3.3s) [A&E Biography, Camilla]
+4:50.92  S13  AEC @ 672s (2.6s) [A&E Biography, Camilla]
+4:50.92  S13  AEC @ 724s (2.6s) [A&E Biography, Camilla]
+4:55.78  S14  PANO @ 2100s (4.7s) [BBC Panorama, 1995]
+4:55.78  S14  PANO @ 2200s (4.7s) [BBC Panorama, 1995]
+4:55.78  S14  PANO @ 2370s (4.7s) [BBC Panorama, 1995]
+5:09.68  S15  GRAPHIC/STILL g4 (6.0s)
+5:09.68  S15  PANO @ 1958s (3.9s) [BBC Panorama, 1995]
+5:09.68  S15  PANO @ 1983s (3.9s) [BBC Panorama, 1995]
+5:23.18  CARD  ch4  (3.0s)
+5:26.18  S16  REM2 @ 72s (3.4s) [Documentary, 1998]
+5:26.18  S16  REM2 @ 114s (3.4s) [Documentary, 1998]
+5:26.18  S16  REM2 @ 130s (3.4s) [Documentary, 1998]
+5:36.18  S17  ABC @ 144s (3.5s) [ABC News, 1997]
+5:36.18  S17  ABC @ 156s (3.5s) [ABC News, 1997]
+5:36.18  S17  REM2 @ 138s (3.5s) [Documentary, 1998]
+5:58.23  S18  AEC tape 3670.0s (3.77s) [A&E Biography, Camilla] (photo of Camilla)  (v3; replaces ITV mourners window)
+5:58.23  S18  AEC tape 3345.0s (4.07s) [A&E Biography, Camilla] (Charles Benson interview)  (v3; replaces AEC @300s)
+5:58.23  S18  AEC tape 4568.0s (2.9s) [A&E Biography, Camilla] (photo of Camilla)  (v3; replaces LoC still sl3)
+6:09.28  S19  GRAPHIC/STILL g5 (6.0s)
+6:09.28  S19  FD9 @ 22s (3.3s) [Charles and Diana meet Pope John Paul II, 1985]
+6:09.28  S19  FD9 @ 48s (3.3s) [Charles and Diana meet Pope John Paul II, 1985]
+6:21.55  S20  ITV @ 66s (3.1s) [ITV News, 2005]
+6:21.55  S20  ITV @ 99s (3.1s) [ITV News, 2005]
+6:21.55  S20  ITV @ 187s (3.1s) [ITV News, 2005]
+6:21.55  S20  PRAY @ 264s (3.1s) [Service of Prayer and Dedication, 2005]
+6:21.55  S20  ITV @ 242s (3.1s) [ITV News, 2005]
+6:36.75  REAL-SOUND CLIP R5  PRAY @ 1098.3s +20.5s  [Service of Prayer and Dedication, 2005]
+6:58.05  S21  PRAY @ 429s (2.6s) [Service of Prayer and Dedication, 2005]
+6:58.05  S21  DOCUMENT PBS NewsHour/AP 5 Feb 2022 "Queen backs plan to one day call son's wife Queen Camilla" (3.2s, replaces still sd1)
+6:58.05  S21  GRAPHIC/STILL sd2 (3.2s)
+7:06.72  S22  ACC @ 9s (4.1s) [Proclamation of the King, 2022]
+7:06.72  S22  CORK @ 28s (5.1s) [BBC coronation broadcast, 2023]
+7:06.72  S22  CORC @ 0s (5.1s) [BBC coronation broadcast, 2023]
+7:20.68  REAL-SOUND CLIP RC  CORC @ 37.0s +26.8s  [BBC coronation broadcast, 2023]
+7:48.28  CARD  close1  (9.5s)
+7:57.82  CARD  refs  (10.0s)
+
+ADDED IN V2 (v2 timeline):
+3:01.60  S09  DOCUMENT cover of Andrew Morton, "Diana: Her True Story" (1992), Internet Archive/Open Library scan (4.0s)
+3:39.25  S10  DOCUMENT Hansard, House of Commons, 9 Dec 1992, vol 215 cc845-7, Major statement on separation (4.0s)
+5:10.25  S15  DOCUMENT PBS NewsHour/AP 21 May 2021 "BBC criticized after journalist used deceitful behavior to interview Princess Diana" (4.0s)
+7:07.45  S22  DOCUMENT PBS NewsHour/AP 9 Sep 2022 "King Charles III takes the throne after a lifetime of preparation" (3.5s)
+5:46.35  S17b FOOTAGE ITV News "The Funeral of Princess Diana, 6 September 1997" Part 3 @347s +11.9s [Funeral procession, ITV News, 6 Sep 1997] (replaces ABC windows)
+5:58.25  S17c (REMOVED in v3) ITV mourners window; its slot now shows the S18 A&E windows above

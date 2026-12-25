@@ -1,0 +1,9 @@
+Smith long v3 (23 Dec 2026). Nothing posted or scheduled.
+Title: Will Smith : The Slap Ruined Him. Length 8:05 (485.97 s). -16.0 LUFS, true peak -4.5 dBFS. 1920x1080.
+Voice: raw Fraser-clone TTS from the locked reference, seed 7, loudness-normalised only (same method as the owner-approved Ledger voice); F0 about 130-140 Hz, centroid about 820 Hz (Ledger 127-140 Hz, 823-845 Hz). The pitch-shift/EQ chain of v2 is gone.
+Footage: 27 distinct moving-picture sources + 4 stills = 31 sources (ledger in SHOT_LEDGER.txt), all >= 480p under the SD waiver. Every clip window used once; stills 1 use each; motion graphics 1 per chapter (5). Real-sound moments: R1, R2 (slap broadcast), R3, R6 (2007 interview), R4 (news report on the ban). THS clip tag "Clip Courtesy A.M.P.A.S." cropped out.
+Chapter cards (standard template, 2.6 s each) at 0:26 The Star, 2:44 The Night, 5:14 The Fallout, 7:25 The Record; also in the description. Opening card (warning) and two closing cards updated to the new title/sources.
+Music: Cylinder Eight, one fixed gain -17.4 dB.
+Caveats: Boom! Shake the Room video carries VH1 on-screen graphics; the 2007 interview is on screen for about 80 s of the first 2:45 (two real-sound clips); Bright-sequel and Daily Show narration lines have no matching footage so they run over film material.
+
+Age restriction: the slap and ban-report audio is uncensored (profanity); expect YouTube to age-restrict the long and limit Shorts A/B in the Shorts feed. Do not appeal; owner accepted copyright/age risk.

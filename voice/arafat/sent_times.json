@@ -1,0 +1,520 @@
+[
+ {
+  "n": "A01",
+  "text": "Yasser Arafat led the Palestine Liberation Organization from 1969 until the year of his death.",
+  "start": 0.0,
+  "end": 5.471,
+  "words": 15
+ },
+ {
+  "n": "A01a",
+  "text": "He was born in 1929, and for more than three decades he was the best-known face of the Palestinian national movement.",
+  "start": 5.921,
+  "end": 12.456,
+  "words": 21
+ },
+ {
+  "n": "A02",
+  "text": "On 13 November 1974 he addressed the United Nations General Assembly, an unusual invitation for the head of a liberation movement.",
+  "start": 12.906,
+  "end": 21.952,
+  "words": 21
+ },
+ {
+  "n": "A03",
+  "text": "In 1988 he publicly renounced terrorism and accepted Israel's right to exist, which opened the way to talks with the United States.",
+  "start": 22.402,
+  "end": 29.958,
+  "words": 22
+ },
+ {
+  "n": "A04",
+  "text": "In September 1993 he shook hands with Israeli prime minister Yitzhak Rabin on the White House lawn, with President Clinton between them.",
+  "start": 30.408,
+  "end": 38.235,
+  "words": 22
+ },
+ {
+  "n": "A05",
+  "text": "Hear the moment.",
+  "start": 38.685,
+  "end": 39.433,
+  "words": 3
+ },
+ {
+  "n": "A05a",
+  "text": "The 1993 agreement rested on mutual recognition: the PLO recognized Israel, and Israel recognized the PLO as the representative of the Palestinian people.",
+  "start": 39.883,
+  "end": 49.665,
+  "words": 23
+ },
+ {
+  "n": "A06",
+  "text": "In 1994 Arafat, Rabin and Shimon Peres shared the Nobel Peace Prize.",
+  "start": 50.115,
+  "end": 55.665,
+  "words": 12
+ },
+ {
+  "n": "A07",
+  "text": "He arrived in Gaza in July 1994, after decades in exile.",
+  "start": 56.115,
+  "end": 60.462,
+  "words": 11
+ },
+ {
+  "n": "A07a",
+  "text": "He was elected president of the Palestinian Authority in 1996.",
+  "start": 60.912,
+  "end": 64.985,
+  "words": 10
+ },
+ {
+  "n": "A08",
+  "text": "Peace talks at Camp David in July 2000 ended without an agreement, and the second intifada followed.",
+  "start": 65.435,
+  "end": 71.395,
+  "words": 17
+ },
+ {
+  "n": "A08a",
+  "text": "Hear the three leaders at Camp David.",
+  "start": 71.845,
+  "end": 73.83,
+  "words": 7
+ },
+ {
+  "n": "A09",
+  "text": "From 2002, Israeli forces surrounded his compound in Ramallah, the Muqata'a, and he spent most of his last years there.",
+  "start": 74.28,
+  "end": 82.158,
+  "words": 20
+ },
+ {
+  "n": "A09a",
+  "text": "Israeli forces destroyed most of the compound in 2002, and he was largely confined there until his illness.",
+  "start": 82.608,
+  "end": 89.574,
+  "words": 18
+ },
+ {
+  "n": "A10",
+  "text": "By 2004 he was seventy-five years old.",
+  "start": 90.024,
+  "end": 92.738,
+  "words": 7
+ },
+ {
+  "n": "A11",
+  "text": "On 12 October 2004, Arafat fell ill after a meal at his compound.",
+  "start": 93.188,
+  "end": 98.642,
+  "words": 13
+ },
+ {
+  "n": "A11a",
+  "text": "Aides said he had flu-like symptoms.",
+  "start": 99.092,
+  "end": 101.327,
+  "words": 6
+ },
+ {
+  "n": "A12",
+  "text": "Reports at the time described vomiting and stomach pain.",
+  "start": 101.777,
+  "end": 104.356,
+  "words": 9
+ },
+ {
+  "n": "A13",
+  "text": "Doctors who examined him in Ramallah did not announce a cause.",
+  "start": 104.806,
+  "end": 108.191,
+  "words": 11
+ },
+ {
+  "n": "A13a",
+  "text": "Doctors from several countries examined him, and French doctors said tests for several illnesses did not reveal the cause.",
+  "start": 108.641,
+  "end": 114.598,
+  "words": 19
+ },
+ {
+  "n": "A14",
+  "text": "On 29 October 2004, Arafat left Ramallah on a Jordanian military helicopter and landed in Amman.",
+  "start": 115.048,
+  "end": 122.473,
+  "words": 16
+ },
+ {
+  "n": "A14a",
+  "text": "From there a French jet flew him to Paris, and he was admitted to the Percy military hospital.",
+  "start": 122.923,
+  "end": 127.734,
+  "words": 18
+ },
+ {
+  "n": "A14b",
+  "text": "It was his first time outside the Palestinian territories in about three years.",
+  "start": 128.184,
+  "end": 132.437,
+  "words": 13
+ },
+ {
+  "n": "A15",
+  "text": "On 3 November he fell into a coma.",
+  "start": 132.887,
+  "end": 135.25,
+  "words": 8
+ },
+ {
+  "n": "A16",
+  "text": "On 11 November 2004, Arafat died at the age of seventy-five.",
+  "start": 135.7,
+  "end": 140.571,
+  "words": 11
+ },
+ {
+  "n": "A16a",
+  "text": "The White House issued a statement saying that Arafat's death was a significant moment in Palestinian history.",
+  "start": 141.021,
+  "end": 146.779,
+  "words": 17
+ },
+ {
+  "n": "A17",
+  "text": "The hospital reported a blood-clotting disorder and a stroke, but the cause of the illness behind them was not announced.",
+  "start": 147.229,
+  "end": 153.343,
+  "words": 20
+ },
+ {
+  "n": "A18",
+  "text": "No autopsy was performed.",
+  "start": 153.793,
+  "end": 155.657,
+  "words": 4
+ },
+ {
+  "n": "A19",
+  "text": "His widow, Suha Arafat, received his medical file, which was not made public.",
+  "start": 156.107,
+  "end": 160.719,
+  "words": 13
+ },
+ {
+  "n": "A20",
+  "text": "His coffin was flown from Cairo to Ramallah, where thousands of mourners surged around it, and he was buried at the compound on 12 November, earlier than planned.",
+  "start": 161.169,
+  "end": 170.939,
+  "words": 28
+ },
+ {
+  "n": "A21",
+  "text": "For eight years, the cause of his death stayed an open question.",
+  "start": 171.389,
+  "end": 174.804,
+  "words": 12
+ },
+ {
+  "n": "A22",
+  "text": "In 2012, Suha Arafat gave some of his belongings to a laboratory in Lausanne, Switzerland, for testing.",
+  "start": 175.254,
+  "end": 181.924,
+  "words": 17
+ },
+ {
+  "n": "A22a",
+  "text": "The Swiss institute says Al Jazeera did not fund the work.",
+  "start": 182.374,
+  "end": 185.847,
+  "words": 11
+ },
+ {
+  "n": "A23",
+  "text": "The lab reported polonium-210 on some of the items.",
+  "start": 186.297,
+  "end": 189.451,
+  "words": 9
+ },
+ {
+  "n": "A24",
+  "text": "Al Jazeera broadcast its investigation in July 2012.",
+  "start": 189.901,
+  "end": 193.449,
+  "words": 8
+ },
+ {
+  "n": "A25",
+  "text": "Polonium-210 is a rare radioactive element, and it decays quickly, with a half-life of about 138 days.",
+  "start": 193.899,
+  "end": 201.417,
+  "words": 17
+ },
+ {
+  "n": "A25a",
+  "text": "Polonium was discovered in 1898 by Marie and Pierre Curie, and she named it after Poland, her homeland.",
+  "start": 201.867,
+  "end": 208.331,
+  "words": 18
+ },
+ {
+  "n": "A26a",
+  "text": "It gives off alpha radiation, which a sheet of paper can stop, so it is hard to detect from outside a body.",
+  "start": 208.781,
+  "end": 214.917,
+  "words": 22
+ },
+ {
+  "n": "A26b",
+  "text": "Finding it years later takes specialised measurements, of the polonium itself and of what it decays into.",
+  "start": 215.367,
+  "end": 221.071,
+  "words": 17
+ },
+ {
+  "n": "A26",
+  "text": "That is why old traces are hard to interpret.",
+  "start": 221.521,
+  "end": 224.321,
+  "words": 9
+ },
+ {
+  "n": "A27",
+  "text": "Suha Arafat called for her husband's body to be exhumed.",
+  "start": 224.771,
+  "end": 228.08,
+  "words": 10
+ },
+ {
+  "n": "A28",
+  "text": "French prosecutors opened a murder investigation, against persons unknown.",
+  "start": 228.53,
+  "end": 232.63,
+  "words": 9
+ },
+ {
+  "n": "A28a",
+  "text": "In October 2012, the Palestinian Authority gave the Swiss institute a second mandate, this time for the exhumed remains.",
+  "start": 233.08,
+  "end": 240.828,
+  "words": 19
+ },
+ {
+  "n": "A29",
+  "text": "On 27 November 2012, his grave in Ramallah was opened, and samples were taken.",
+  "start": 241.278,
+  "end": 246.835,
+  "words": 14
+ },
+ {
+  "n": "A29a",
+  "text": "The remains were returned to the tomb the same morning, and a planned military funeral was cancelled.",
+  "start": 247.285,
+  "end": 252.014,
+  "words": 17
+ },
+ {
+  "n": "A29b",
+  "text": "About twenty samples were taken over roughly ten hours.",
+  "start": 252.464,
+  "end": 255.602,
+  "words": 9
+ },
+ {
+  "n": "A30",
+  "text": "Scientists from France, Switzerland and Russia took part.",
+  "start": 256.052,
+  "end": 259.491,
+  "words": 8
+ },
+ {
+  "n": "A31",
+  "text": "Saeb Erekat, a long-time Palestinian negotiator, says in the Al Jazeera film that he suspected poisoning.",
+  "start": 259.941,
+  "end": 267.576,
+  "words": 16
+ },
+ {
+  "n": "A32",
+  "text": "He says he asked the US Consul General in Jerusalem for help getting an antidote.",
+  "start": 268.026,
+  "end": 272.156,
+  "words": 15
+ },
+ {
+  "n": "A33",
+  "text": "The Swiss team handed its results to the Palestinian Authority on 5 November 2013.",
+  "start": 272.606,
+  "end": 277.648,
+  "words": 14
+ },
+ {
+  "n": "A34",
+  "text": "Its conclusion, in its own words, was that the results moderately support the proposition that the death was the result of polonium-210 poisoning.",
+  "start": 278.098,
+  "end": 286.479,
+  "words": 23
+ },
+ {
+  "n": "A35",
+  "text": "The institute added that its results do not define a probability.",
+  "start": 286.929,
+  "end": 290.255,
+  "words": 11
+ },
+ {
+  "n": "A36",
+  "text": "It also listed limits: no autopsy had been done, and the samples were analyzed eight years after the death.",
+  "start": 290.705,
+  "end": 296.589,
+  "words": 19
+ },
+ {
+  "n": "A37",
+  "text": "In December 2013, French experts reported that they found no proof of poisoning.",
+  "start": 297.039,
+  "end": 302.03,
+  "words": 13
+ },
+ {
+  "n": "A38",
+  "text": "They said their findings fit a natural death, and that the polonium traces came from the environment.",
+  "start": 302.48,
+  "end": 307.482,
+  "words": 17
+ },
+ {
+  "n": "A38a",
+  "text": "Polonium also occurs naturally in small amounts, in soil and in the human body, which is part of why measuring it is difficult.",
+  "start": 307.932,
+  "end": 314.811,
+  "words": 23
+ },
+ {
+  "n": "A39",
+  "text": "On 26 December 2013, Russia's Federal Medical-Biological Agency said Arafat's death was not caused by radiation.",
+  "start": 315.261,
+  "end": 323.869,
+  "words": 16
+ },
+ {
+  "n": "A40",
+  "text": "Russia's full report was not made public.",
+  "start": 324.319,
+  "end": 326.734,
+  "words": 7
+ },
+ {
+  "n": "A41",
+  "text": "So the same exhumation produced three conclusions: the Swiss said moderate support for poisoning, the French said no poisoning, and the Russian agency said not radiation.",
+  "start": 327.184,
+  "end": 337.534,
+  "words": 26
+ },
+ {
+  "n": "A41a",
+  "text": "Those who see poisoning point to the Swiss result, and those who see a natural death point to the French and Russian findings and to the missing autopsy.",
+  "start": 337.984,
+  "end": 346.754,
+  "words": 28
+ },
+ {
+  "n": "A42",
+  "text": "As reported, none of the three reports named a suspect.",
+  "start": 347.204,
+  "end": 350.975,
+  "words": 10
+ },
+ {
+  "n": "A43",
+  "text": "Each team worked with different samples and methods, and the Swiss report lists limits on what its results can show.",
+  "start": 351.425,
+  "end": 357.722,
+  "words": 20
+ },
+ {
+  "n": "A44",
+  "text": "In July 2015, a French prosecutor asked for the investigation to be dropped.",
+  "start": 358.172,
+  "end": 362.945,
+  "words": 13
+ },
+ {
+  "n": "A45",
+  "text": "In September 2015, French judges closed it.",
+  "start": 363.395,
+  "end": 366.384,
+  "words": 7
+ },
+ {
+  "n": "A46",
+  "text": "The Swiss institute's full report is dated 15 December 2015, and a corrected version was issued in February 2016.",
+  "start": 366.834,
+  "end": 376.186,
+  "words": 19
+ },
+ {
+  "n": "A48",
+  "text": "There is no autopsy, no named suspect, and no court ruling on the cause of death.",
+  "start": 376.636,
+  "end": 381.135,
+  "words": 16
+ },
+ {
+  "n": "A49",
+  "text": "There is no single laboratory answer that all three teams accept.",
+  "start": 381.585,
+  "end": 384.942,
+  "words": 11
+ },
+ {
+  "n": "A50",
+  "text": "The medical file shows an illness that doctors did not publicly explain.",
+  "start": 385.392,
+  "end": 389.409,
+  "words": 12
+ },
+ {
+  "n": "A52",
+  "text": "What remains disputed is not whether a polonium trace was measured, but what it means, and whether it was the cause.",
+  "start": 389.859,
+  "end": 396.503,
+  "words": 21
+ },
+ {
+  "n": "A52a",
+  "text": "The Swiss institute itself lists the missing autopsy and the eight years between the death and the tests as limits on what its results can show.",
+  "start": 396.953,
+  "end": 405.688,
+  "words": 26
+ },
+ {
+  "n": "A52b",
+  "text": "The case ends where it began in 2004, with a medical file the public has not seen.",
+  "start": 406.138,
+  "end": 411.243,
+  "words": 17
+ },
+ {
+  "n": "A52c",
+  "text": "Any new answer would need new evidence, and the remains were returned to the tomb after sampling.",
+  "start": 411.693,
+  "end": 417.733,
+  "words": 17
+ },
+ {
+  "n": "A53",
+  "text": "Three laboratories examined the same case and gave three different answers, and no autopsy was done when it mattered most.",
+  "start": 418.183,
+  "end": 424.967,
+  "words": 20
+ },
+ {
+  "n": "A54",
+  "text": "If the one examination that could have settled it never happened, can the question ever really be closed?",
+  "start": 425.417,
+  "end": 431.163,
+  "words": 18
+ }
+]

@@ -1,0 +1,136 @@
+0:00.0   7.0s  CARD open
+0:07.0   5.0s  kcra69 @ 10.3s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+0:12.0   5.0s  kcra69 @ 28.5s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+0:17.0   5.0s  kcra69 @ 57.5s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+0:21.7   3.0s  CARD ch1
+0:24.7   4.4s  MS @ 45.0s  [NBC, The Tomorrow Show with Tom Snyder, 13 June 1981 (as compiled by 60 Minutes Australia), via Internet Archive; copyright NBC; claim risk accepted by owner]
+0:29.1   4.4s  STILL manson1968  [Wikimedia Commons Manson1968.jpg (booking photograph, 22 April 1968)]
+0:33.2  11.5s  REAL-SOUND CLIP R6  src MS (Snyder 1981) @ 82.5s; voice continues over 1 cutaway(s)
+      cutaway  3.4s  sq71 @ 263.0s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+0:44.7   4.2s  manson73 @ 126.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+0:48.5  17.2s  REAL-SOUND CLIP R1  src MS (Snyder 1981) @ 780.0s; voice continues over 2 cutaway(s)
+      cutaway  3.6s  manson73 @ 690.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+      cutaway  3.2s  sq71 @ 276.0s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+1:05.7   5.9s  sq71 @ 9.5s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+1:11.6   5.9s  letters75 @ 106.0s  [KCRA-TV 1975-76 Manson letters film (Vacaville), Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+1:17.5   5.9s  manson73 @ 191.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+1:23.1   9.0s  GRAPHIC g1
+1:32.1   3.7s  spahn_23 @ 130.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+1:35.8   3.7s  spahn_13 @ 0.2s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+1:39.2   4.7s  kcra69 @ 64.5s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+1:43.9   4.7s  kcra69 @ 74.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+1:48.6   4.7s  manson73 @ 1302.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+1:53.3   4.7s  spahn_28 @ 69.3s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+1:58.0   4.7s  MS @ 410.0s  [NBC, The Tomorrow Show with Tom Snyder, 13 June 1981 (as compiled by 60 Minutes Australia), via Internet Archive; copyright NBC; claim risk accepted by owner]
+2:02.3   3.7s  REAL-SOUND CLIP R2  src MS (Snyder 1981) @ 341.6s; voice continues over 0 cutaway(s)
+2:06.0   3.0s  CARD ch2
+2:09.0   9.0s  GRAPHIC g2
+2:18.0   4.2s  STILL cielo  [Wikimedia Commons "10050 Cielo Drive, main house.jpg"]
+2:22.2   4.2s  kcra69 @ 133.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+2:26.0  11.0s  GRAPHIC g3
+2:37.0   4.0s  playboy68 @ 612.0s  [Playboy After Dark (TV talk show; Sharon Tate and Roman Polanski interviewed), Internet Archive item playboy-after-dark-s01e02-1968-07-24 (episode date as labelled by the uploader, not independently verified); copyright Playboy; claim risk accepted]
+2:41.0   4.0s  playboy68 @ 1501.0s  [Playboy After Dark (TV talk show; Sharon Tate and Roman Polanski interviewed), Internet Archive item playboy-after-dark-s01e02-1968-07-24 (episode date as labelled by the uploader, not independently verified); copyright Playboy; claim risk accepted]
+2:44.7   4.5s  STILL waverly  [Wikimedia Commons "3301 Waverly Drive.jpg"]
+2:49.3   4.5s  manson73 @ 1383.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+2:53.8   4.5s  kcra69 @ 152.5s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+2:58.3   4.5s  manson73 @ 1332.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+3:02.5   3.0s  atkins78 @ 72.3s  [KCRA-TV, Susan Atkins interview 1978 (reporter Stan Atkinson), Internet Archive item ia-screener-susan-atkins-interview-1978; rights Center for Sacramento History; native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+3:05.6   3.0s  kcra69 @ 160.3s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+3:08.3   3.0s  CARD ch3
+3:11.3   4.2s  spahn_18 @ 88.5s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:15.5   4.2s  manson73 @ 1422.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+3:19.7   4.2s  spahn_8 @ 46.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:23.9   4.2s  spahn_23 @ 96.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:28.1   4.2s  spahn_20 @ 0.1s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:32.3   4.2s  atkins78 @ 120.0s  [KCRA-TV, Susan Atkins interview 1978 (reporter Stan Atkinson), Internet Archive item ia-screener-susan-atkins-interview-1978; rights Center for Sacramento History; native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+3:36.5   4.2s  kcra69 @ 97.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+3:40.7   4.2s  spahn_11 @ 32.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:44.6   4.8s  manson73 @ 4609.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+3:49.4   4.8s  spahn_24 @ 5.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+3:54.1   4.8s  manson73 @ 520.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+3:58.6  11.0s  REAL-SOUND CLIP R3  src MS (Snyder 1981) @ 396.0s; voice continues over 1 cutaway(s)
+      cutaway  3.2s  manson73 @ 2920.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+4:09.6   5.1s  spahn_16 @ 0.3s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+4:14.7   5.1s  spahn_12 @ 2.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+4:19.7   5.1s  spahn_28 @ 100.4s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+4:24.8   5.1s  manson73 @ 363.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+4:29.9   5.1s  kcra69 @ 782.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+4:34.6   4.7s  manson73 @ 4366.2s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+4:39.2   4.7s  MS @ 415.0s  [NBC, The Tomorrow Show with Tom Snyder, 13 June 1981 (as compiled by 60 Minutes Australia), via Internet Archive; copyright NBC; claim risk accepted by owner]
+4:43.6   9.0s  REAL-SOUND CLIP R9  src MS (Snyder 1981) @ 429.0s; voice continues over 1 cutaway(s)
+      cutaway  2.8s  manson73 @ 4601.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+4:52.6   9.0s  GRAPHIC g4
+5:01.6   3.3s  spahn_29 @ 0.1s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+5:04.9   3.8s  sq71 @ 237.0s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+5:08.6   3.8s  kcra69 @ 826.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+5:12.4   3.8s  letters75 @ 201.0s  [KCRA-TV 1975-76 Manson letters film (Vacaville), Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+5:15.9   2.9s  kcra69 @ 846.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+5:18.7   2.9s  MS @ 812.0s  [NBC, The Tomorrow Show with Tom Snyder, 13 June 1981 (as compiled by 60 Minutes Australia), via Internet Archive; copyright NBC; claim risk accepted by owner]
+5:21.6   2.9s  manson73 @ 2800.0s  [Manson (1973), dir. Robert Hendrickson and Laurence Merrick, Internet Archive item manson-documentary-1973-manson-hendrickson-merrick-remaster; claim risk accepted]
+5:24.1   6.0s  REAL-SOUND CLIP R4  src MS (Snyder 1981) @ 506.5s; voice continues over 0 cutaway(s)
+5:30.1   3.3s  kcra69 @ 905.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+5:33.1   9.0s  REAL-SOUND CLIP R10  src MS (Snyder 1981) @ 580.2s; voice continues over 1 cutaway(s)
+      cutaway  2.6s  kcra69 @ 926.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+5:42.1   3.4s  spahn_21 @ 0.2s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+5:45.5   3.4s  spahn_27 @ 1.0s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+5:48.6   3.0s  CARD ch4
+5:51.6   9.0s  GRAPHIC g5
+6:00.6   3.4s  atkins78 @ 255.0s  [KCRA-TV, Susan Atkins interview 1978 (reporter Stan Atkinson), Internet Archive item ia-screener-susan-atkins-interview-1978; rights Center for Sacramento History; native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+6:04.1   3.4s  letters75 @ 83.0s  [KCRA-TV 1975-76 Manson letters film (Vacaville), Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+6:07.5   3.4s  fromme_kovr @ 2030.0s  [KOVR-TV 1975-76 Fromme film, Internet Archive item ia-screener-lynette-squeaky-fromme; rights Center for Sacramento History; native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+6:11.0   3.4s  ford75 @ 95.0s  [U.S. National Archives footage of the 5 Sept 1975 Ford attempt, Internet Archive item PresidentFordSqueakyFromme (public domain mark)]
+6:14.4   3.4s  ford75b @ 10.4s  [KOVR-TV 1975, Internet Archive item casacsh_000611; rights Center for Sacramento History; native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+6:17.9   3.4s  spahn_22 @ 0.2s  [Internet Archive uploader item of 1969-70 era film (title and provenance not verified; captions describe only what the picture shows); claim risk accepted]
+6:21.0   4.1s  parole @ 17.8s  [Manson parole hearing footage, Internet Archive item mp_Charles_Manson_Parole_Hearing_Goldberf_Mosel_O_Neill_Spots; provenance not stated; claim risk accepted]
+6:25.0   4.1s  STILL manson2011  [Wikimedia Commons "Manson-June-2011.jpg" (California Dept. of Corrections photo)]
+6:29.1   4.1s  sq71 @ 320.0s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+6:32.8  19.2s  REAL-SOUND CLIP R5  src MS (Snyder 1981) @ 881.0s; voice continues over 2 cutaway(s)
+      cutaway  3.6s  parole @ 22.5s  [Manson parole hearing footage, Internet Archive item mp_Charles_Manson_Parole_Hearing_Goldberf_Mosel_O_Neill_Spots; provenance not stated; claim risk accepted]
+      cutaway  3.4s  parole @ 27.0s  [Manson parole hearing footage, Internet Archive item mp_Charles_Manson_Parole_Hearing_Goldberf_Mosel_O_Neill_Spots; provenance not stated; claim risk accepted]
+6:52.0   4.4s  kcra69 @ 1006.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+6:56.1   7.7s  REAL-SOUND CLIP R8  src MS (Snyder 1981) @ 239.0s; voice continues over 0 cutaway(s)
+7:03.8   3.8s  sq71 @ 343.0s  [KCRA-TV San Quentin 1971 film, Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+7:07.6   3.8s  STILL folsom  [Wikimedia Commons "FolsomStatePrison.jpg"]
+7:11.4   3.8s  letters75 @ 140.0s  [KCRA-TV 1975-76 Manson letters film (Vacaville), Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+7:15.1   3.8s  letters75 @ 101.0s  [KCRA-TV 1975-76 Manson letters film (Vacaville), Internet Archive (Center for Sacramento History screener); native 480p screener, watermark cropped, timecode retouched; claim risk accepted]
+7:18.9   3.8s  kcra69 @ 988.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+7:22.3  33.8s  GRAPHIC g6 (victims list) over dimmed picture:
+       5.7s  playboy68 @ 1424.0s  [Playboy After Dark (TV talk show; Sharon Tate and Roman Polanski interviewed), Internet Archive item playboy-after-dark-s01e02-1968-07-24 (episode date as labelled by the uploader, not independently verified); copyright Playboy; claim risk accepted]
+       9.5s  cielo (still)  [Wikimedia Commons "10050 Cielo Drive, main house.jpg"]
+       6.5s  playboy68 @ 1560.0s  [Playboy After Dark (TV talk show; Sharon Tate and Roman Polanski interviewed), Internet Archive item playboy-after-dark-s01e02-1968-07-24 (episode date as labelled by the uploader, not independently verified); copyright Playboy; claim risk accepted]
+       4.7s  kcra69 @ 18.0s  [KCRA-TV 1969-72 film via Internet Archive item VAM020; rights owned by Center for Sacramento History; native 480p screener (the item's 1080p file is the same picture upscaled), watermark cropped, timecode retouched; claim risk accepted]
+       8.5s  waverly (still)  [Wikimedia Commons "3301 Waverly Drive.jpg"]
+7:56.1   6.0s  CARD close1
+8:02.1   8.0s  CARD refs
+
+DISTINCT SOURCES: 30
+  MS: 85.1s
+  kcra69: 70.9s
+  manson73: 59.8s
+  sq71: 24.1s
+  letters75: 20.6s
+  playboy68: 20.3s
+  cielo: 13.7s
+  waverly: 13.0s
+  parole: 11.1s
+  atkins78: 10.7s
+  spahn_28: 9.7s
+  spahn_23: 7.9s
+  spahn_16: 5.1s
+  spahn_12: 5.1s
+  spahn_24: 4.8s
+  manson1968: 4.4s
+  spahn_18: 4.2s
+  spahn_8: 4.2s
+  spahn_20: 4.2s
+  spahn_11: 4.2s
+  manson2011: 4.1s
+  folsom: 3.8s
+  spahn_13: 3.7s
+  fromme_kovr: 3.4s
+  ford75: 3.4s
+  ford75b: 3.4s
+  spahn_22: 3.4s
+  spahn_21: 3.4s
+  spahn_27: 3.4s
+  spahn_29: 3.3s

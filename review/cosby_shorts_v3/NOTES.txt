@@ -1,0 +1,14 @@
+COSBY SHORTS v3 (25 Dec 2026), small fix pass on v2 (20d18da)
+MEASURED (final files)
+- A: 26.14 s, hook Troiani "The feeling in that room was electric." on frame 0. B: 22.58 s, hook Wyatt (Cosby spokesperson, WTVR CBS 6) on frame 0. Both decode clean, both <= 30 s. Loudness A -16.2 LUFS, B -16.3 LUFS; true peak -4.7 dBFS both.
+- Closing: 3.0 s card, voiced "Watch the full video at our channel" 0.5 s into the card, flat level. Same title as the long.
+
+FIXES IN v3
+- DESCRIPTION now carries the music credit (Chris Zabriskie, "Chance, Luck, Errors in Nature, Fate, Destruction As a Finale", Reappear 06, CC BY 3.0 with link, artist URL https://chriszabriskie.com), the AI-narration credit, and footage credits limited to what is on screen in the Shorts: MSNBC, WTVR CBS 6, "The Leading Question". "Democracy Now!" removed (not used in either Short).
+- Black picture before the closing card: the hook segment was one gap (0.35 s) short in the picture track, so everything ran 0.35 s early against the audio and the picture ended 0.37 s before the card (Short A). The hook shot now covers its own gap. Short A: no black. Short B had a further 0.57 s black because its last shot ran past the end of the source; that shot now starts at 104.0 s instead of 106.0 s (same aerial shot of Cosby arriving home). Black/freeze scan: only the closing card is static.
+- Short A source label lag: the same 0.35 s offset; the "MSNBC" label at about 20.4 s now sits on the MSNBC shot (checked on a frame).
+- Narration, voice, music level and loudness recipe unchanged from v2.
+
+UNCHANGED, OWNER DECISIONS
+- No 2.0 s opening card (owner 17 Dec: hook on frame 0); locked Shorts template v5 still lists one. Blur-fit framing instead of crop-to-fill (crop would cut the speakers and labels).
+- Not uploaded, not scheduled, owner not contacted.

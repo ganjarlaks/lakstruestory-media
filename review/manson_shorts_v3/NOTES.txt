@@ -1,0 +1,16 @@
+Manson Shorts v3 (23 Dec 2026) - rebuilt with the varied footage of long v4/v5; v2 (Snyder-only) removed.
+A (08:00 slot): 26.9 s, -16.1 LUFS, TP -4.5 dBFS. Hook R2 (Snyder 1981 interview, real sound) on frame 0 -> Hinman / Cielo Drive / "killed five people" / Sharon Tate's unborn son over 7 sources: Snyder interview, Spahn Ranch film (sing, dinner, vigil, court walk - 4 clips of one IA item), stills Cielo Drive + 3301 Waverly (Wikimedia Commons).
+B (23:00 slot): 28.3 s, -16.1 LUFS, TP -4.5 dBFS. Hook R4 ("Did you do that? Did I kill anyone? No.") -> LaBianca question / seven counts + conspiracy / 12 parole denials / "The record keeps their names." Sources: Snyder, Spahn Ranch film (dinner, court, sing), parole hearing video (IA), 2011 CDCR photo, Cielo + Waverly stills (8).
+Layout as v2: 1080x1920, no opening card, hook on frame 0, footer A TRUE STORY + title (taken from the v2 render, unchanged), 3.0 s closing card with voiced "Watch the full video at our channel".
+Audio: Cylinder Three bed (fixed -19.0 dB, taken from 60 s into the track), K gap 18.7 LU, A gap 18.3-18.6 LU, muted around real-sound hooks.
+Footage rules: no KCRA/KOVR/Atkins/letters/ford75 screeners (below 480p when cropped). Pictures are >=480p-class: HD crops (Snyder, dinner, sing, vigil) or full-width fit with blurred fill for 640x480 court/parole footage (no crop-zoom). Starts checked: no leader/slate/counter frames.
+Listen: hook A says "Heinemann" (interview) while narration says Hinman; caption shows what is heard. Spahn Ranch IA uploader provenance not stated; claim risk accepted by owner. Source line on screen per segment.
+
+v3b fix (23 Dec): Short A hook caption now reads "Did you cut Hinman's ear off? Hell, yes." (was Heinemann). Shot at 22.7-23.9 s replaced with a sharper Spahn Ranch HD crop. Audio untouched.
+
+v3c RE-VOICE (23 Dec): narration re-generated with the locked host reference (md5 b8a925d628c3c8de6a227f5c3d6e030b; same recipe as long v5c, F0 110.0 Hz = Ledger). Real-sound hooks (A: Snyder R2, B: Snyder R4), bed (Cylinder Three, -19.0 dB), footer and 3.0 s closing card unchanged. Method: previous Short picture and burned-in captions piecewise time-warped between sentence anchors (ratios 0.93-1.34, largest on B's short closing line) so each caption stays on its sentence; audio rebuilt from the new per-sentence takes.
+A: 27.7 s, -16.0 LUFS, TP -4.7 dBFS. B: 28.76 s, -16.1 LUFS, TP -4.8 dBFS. Both under 30 s, 1080x1920.
+Closing line 'Watch the full video at our channel' is the template asset vo_fraser_flat_closing.wav (shorts_v5 template voice, NOT re-generated; template unchanged per owner rule). Listen once to compare with the new narration voice.
+Short A hook interview audio still says Heinemann; caption reads Hinman.
+
+[23 Dec fix] Closing line "Watch the full video at our channel." re-voiced with the locked host voice (assets/shorts_v5/vo_locked_closing.wav); picture/timing unchanged (A 27.70 s, B 28.756 s); A -16.1 LUFS TP -3.7, B -16.2 LUFS TP -3.7.

@@ -1,0 +1,40 @@
+SHOT LEDGER, Will Smith long v3. Total 486.0 s (8:05). Title: Will Smith : The Slap Ruined Him
+Source keys and archive.org items: SL=SL.mkv; THS=THS.mov; BAN=BAN.mkv; IAM=IAM.mp4; EMA=EMA.mkv; BOOM=BOOM.mp4; FP02=FP02.mp4; FP03=FP03.mp4; ID4=ID4.mp4; MIBt=MIBt.mp4; MIB2t=MIB2t.mp4; HITCHt=HITCHt.mp4; IALt=IALt.mp4; KR1=KR1.mp4; KR2=KR2.mp4; BBL=BBL.mp4; THitch=THitch.mp4; TBB=TBB.mp4; TBB2=TBB2.mp4; TMIB=TMIB.mp4; TMIB2=TMIB2.mp4; TMIB3a=TMIB3a.mp4; TMIB3b=TMIB3b.mp4; TPur=TPur.mp4; THan1=THan1.mp4; THan3=THan3.mp4; TAli1=TAli1.mp4; TAli2=TAli2.mp4; TSev1=TSev1.mp4; s1/s2/s4/s5 = CD/album artwork stills (Big Willie Style booklet, Men in Black CD single, Big Willie Style CD, Willennium CD); g1-g5 = motion graphics made for this film.
+Resolution: all video sources >= 480p (SD waiver: 640x480, 854x480 and up). THS cropped at top to remove broadcaster clip tag.
+
+start dur kind name | pieces (source:start)
+    0.0   7.0 card open   | CARD
+    7.0  14.5 nar  S01    | THS:5.0; SL:36.0
+   21.5   4.6 nar  S01b   | IAM:46.0
+   26.0   2.6 card ch1    | CARD
+   28.6  12.3 nar  S02    | s1; BOOM:14.0; s4; BOOM:29.0
+   40.9  52.8 clip R6     | REAL SOUND IAM:231.0-283.0
+   93.7  19.9 nar  S03    | g1; FP02:5.0; FP03:1.0; ID4:30.0; MIBt:30.0; s2
+  113.6   3.1 nar  S04b   | IAM:36.0
+  116.7  26.8 clip R3     | REAL SOUND IAM:132.0-158.0
+  143.5  20.5 nar  S05    | g2; TAli1:8.0; TPur:10.0; KR1:8.0; TSev1:10.0
+  164.0   2.6 card ch2    | CARD
+  166.6  16.5 nar  S07    | g3; SL:0.0
+  183.1   7.3 nar  S08    | SL:11.0
+  190.3   8.8 nar  S09    | SL:19.0
+  199.1  29.8 clip R1     | REAL SOUND SL:42.0-71.0
+  228.9   6.6 nar  S10    | SL:27.8
+  235.5  43.8 clip R2     | REAL SOUND SL:79.0-122.0
+  279.3  13.5 nar  S12    | SL:122.0
+  292.9   4.0 nar  S12b   | SL:136.2
+  296.8  17.3 nar  S13    | THS:24.0; KR2:36.0; TAli2:8.0; KR1:12.9
+  314.1   2.6 card ch3    | CARD
+  316.7  12.9 nar  S14    | g4; EMA:21.0
+  329.7  48.8 clip R4     | REAL SOUND BAN:0.0-48.0
+  378.5  14.6 nar  S16    | EMA:29.5; THitch:2.0; THan1:8.0; TMIB3a:38.0
+  393.1  17.8 nar  S16b   | TBB2:8.0; BBL:12.0; HITCHt:8.0; TMIB2:20.0
+  410.9  10.7 nar  S17    | EMA:46.4; IAM:317.0; s5
+  421.6   8.8 nar  S17b   | IAM:120.0; THan3:2.0
+  430.4  15.0 nar  S18    | EMA:55.2; EMA:61.5; TBB:112.0
+  445.4   2.6 card ch4    | CARD
+  448.0  10.9 nar  S19    | THS:0.0; THS:15.0; IAM:60.0
+  458.9  11.1 nar  S20    | g5; IALt:46.0; MIB2t:18.0
+  470.0   7.0 card close1 | CARD
+  477.0   9.0 card refs   | CARD
+
+Distinct sources: 27 video + 4 stills = 31

@@ -1,0 +1,12 @@
+Smith Shorts v4 (23 Dec 2026). Nothing posted or scheduled.
+Owner feedback 23 Dec: the slap must be precise in the opening scene (walk onto the stage, the slap, the walk down).
+A (28.36 s, -16.0 LUFS, TP -4.2): frame 0 = real Channel 7 broadcast (archive.org oscars-slap, 1080p) of Will Smith leaving his seat and walking to the stage (80.4 s), the slap (zoomed 1.4x for 2.4 s so it is visible in vertical), and him walking back down, with the real broadcast audio kept to the end of Chris Rock's "Wow, Will Smith just smacked the s*** out of me" (uncensored; may be age-restricted). Then narration S01, then the 3.3 s closing card with the voiced "Watch the full video at our channel".
+B (25.34 s, -16.2 LUFS, TP -4.1): v3 opened on Rock's joke and never showed the slap. v4 frame 0 = the strongest real-sound moment: Smith shouting from his seat ("Keep my wife's name out your f***ing mouth", uncensored). Then narration S12 over Rock reaction shots, then the closing card.
+Voice: unprocessed Chatterbox Turbo, locked reference ref_fraser_LOCKED_2026-12-23.wav (md5 b8a925d6...), per-line loudness only. Bed: Cylinder Eight (SOP v2), muted under real-sound windows.
+Footer A TRUE STORY + title on every frame; closing card title + icon + "Full video at our channel".
+Listen items: the cut at the end of Chris Rock's line in A (ends on "of me"); confirm the voiced closing line says "at"; A frame 0 is a wide stage shot (Channel 7 logo visible).
+Source windows used: A SL 80.4-91.2 (+8, +26 for narration); B SL 99.8-108.5, 91.3, 110.8. No overlap between A and B hooks.
+
+
+2026-12-23 fix: removed the 2-frame Rock close-up flash at the start of Short A (producer QA). Frame 0 is now Smith walking toward the stage (Channel 7 live broadcast, bug visible); slap at ~3.3-4 s in the 1.4x zoom; he walks back down ~5-11 s. Short B: first ~2 s are Rock's real audio ('It was a G.I. Jane joke') over Smith seated beside Lupita Nyong'o, then Smith's shout at ~2.1 s (not frame 0).
+Credits to add to the post descriptions: footage = 2022 Oscars broadcast (Channel 7 / ABC feed, archive.org item id above); music bed Cylinder Eight (Chris Zabriskie, CC BY 4.0 - use the licence line from the long's DESCRIPTION).

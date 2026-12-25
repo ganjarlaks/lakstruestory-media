@@ -1,0 +1,129 @@
+SHOT LEDGER, Berlusconi long v8. Times are timeline m:ss.s of the picture block start (cards, narration) and of the audible start (real-sound clips, = block start + 0.4 s pad). Sources are Internet Archive item ids. Stills: White House photos (public domain), see credits. No Kremlin.ru photos in v8.
+
+0:00.0  CARD open (7.0s)
+0:07.0  REAL-SOUND R2h: Pupia-BerlusconiVivr120Anni160411845 src 6.4-26.0s (19.6s) captions on, bed muted
+0:27.4  NARRATION H1: That is Silvio Berlusconi, in April twenty eleven, describing his own court reco
+      b-roll MYWAYSilvioBerlusconi src 127.0-130.8s
+      b-roll MYWAYSilvioBerlusconi src 3258.0-3261.8s
+      b-roll MYWAYSilvioBerlusconi src 3248.0-3251.8s
+      b-roll MYWAYSilvioBerlusconi src 3262.0-3265.8s
+0:42.2  NARRATION S01: In June twenty twenty-three, Italy held a state funeral for Silvio Berlusconi. H
+      b-roll nos-news-2023-06-14 src 1080.0-1084.2s
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 42.0-46.2s
+      b-roll nos-news-2023-06-14 src 1110.0-1114.2s
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 222.0-226.2s
+      b-roll nos-news-2023-06-14 src 1084.4-1088.5s
+1:02.7  CARD ch1 (2.6s)
+1:05.3  NARRATION S02: Silvio Berlusconi was born in Milan on September twenty-ninth, nineteen thirty-s
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 281.0-284.7s
+      b-roll berlusconi-la-genesi_202306 src 3435.4-3439.1s
+      b-roll MYWAYSilvioBerlusconi src 862.0-865.7s
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 284.9-288.6s
+1:19.7  NARRATION S03: In nineteen seventy-five, he founded the holding company Fininvest. Through it, 
+      graphic g5 (9.0s)
+      b-roll berlusconi-la-genesi_202306 src 3064.0-3067.6s
+      b-roll altra-storia-anni-80-la-tv-commerciale-22-ottobre-2005 src 1080.0-1083.6s
+1:35.6  NARRATION S04: In nineteen eighty-six, he bought the football club AC Milan. He owned it until 
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 492.0-498.6s
+1:41.9  NARRATION S04c: In two thousand seven, Forbes estimated his fortune at eleven point eight billio
+      graphic g8 (5.5s)
+1:47.0  NARRATION S04b: In November twenty ten, newspapers reported that he had been met with protests a
+      b-roll Pupia-BerlusconiLappelloPerNapoli230511575 src 2.0-6.4s
+      b-roll citizen-berlusconi src 480.0-484.4s
+1:55.5  REAL-SOUND R4: Pupia-BerlusconiNessunaContestazioneSoloBugieDeiGiornali101110569 src 85.9-103.9s (18.0s) captions on, bed muted
+2:14.3  CARD ch2 (2.6s)
+2:16.9  NARRATION S05a: Italy's old parties had just collapsed under a corruption investigation known as
+      b-roll 1994_fi_politiche_italiaMeno src 10.4-14.6s
+      b-roll 1994_fi_politiche_postiDiLavoro src 25.0-29.2s
+2:25.0  NARRATION S05: In January nineteen ninety-four, he announced that he was entering politics, wit
+      b-roll 1994_FI_Politiche_Tasse src 8.0-12.1s
+      b-roll 1994_fi_unNuovoMiracoloItaliano src 18.0-22.1s
+      b-roll 1994_FI_Politiche_Pensioni src 18.0-22.1s
+      b-roll 1994_FI_Politiche_Tasse src 12.2-16.3s
+2:40.9  NARRATION S06: He returned to power in two thousand one. That government lasted almost five yea
+      graphic g2 (6.0s)
+      still w1 (2.5s)
+      still w4 (2.4s)
+2:51.4  NARRATION S06b: In nineteen ninety-four, two thousand one and two thousand eight, his party won 
+      graphic g6 (6.0s)
+      still w3 (2.5s)
+2:59.5  NARRATION S08a: In December twenty ten, he survived a confidence vote in the lower house by thre
+      b-roll Pupia-Berlusconi300MilioniPerIlVeneto101110355 src 80.0-82.4s
+      b-roll youtube-tihRqZ7iKb0 src 30.0-36.2s
+3:07.8  NARRATION S07: In March twenty eleven, with migrants arriving on the island of Lampedusa from N
+      b-roll Pupia-BerlusconiNobelPerLaPaceALampedusa300311941-2 src 23.3-27.8s
+      b-roll Pupia-BerlusconiNobelPerLaPaceALampedusa300311941-2 src 28.0-32.4s
+3:16.4  REAL-SOUND R5: Pupia-BerlusconiNobelPerLaPaceALampedusa300311941-2 src 0.0-21.5s (21.5s) captions on, bed muted
+3:38.7  NARRATION S07b: In April twenty eleven, he addressed his own party, the People of Freedom.
+      b-roll Pupia-BerlusconiIlPdlHaBisognoDiNuoveForze160411320-2 src 27.0-29.4s
+      b-roll Pupia-BerlusconiIlPdlHaBisognoDiNuoveForze160411320-2 src 23.8-26.4s
+3:43.4  REAL-SOUND R8: Pupia-BerlusconiIlPdlHaBisognoDiNuoveForze160411320-2 src 0.0-22.0s (22.0s) captions on, bed muted
+4:06.2  NARRATION S08: In November twenty eleven, as Italy's debt crisis deepened, he resigned.
+      b-roll MYWAYSilvioBerlusconi src 5564.0-5566.6s
+      b-roll MYWAYSilvioBerlusconi src 5578.0-5580.6s
+4:11.2  CARD ch3 (2.6s)
+4:13.8  NARRATION S09: Throughout those years, Berlusconi was a defendant. He faced cases over bribery,
+      b-roll youtube-tks2dJk6l3U src 156.0-160.7s
+      b-roll citizen-berlusconi src 2340.0-2344.7s
+      b-roll youtube-tks2dJk6l3U src 160.9-165.6s
+      b-roll citizen-berlusconi src 2344.9-2349.6s
+4:32.3  NARRATION S09b: In the Mills case, he was accused of bribing a British lawyer to give false test
+      b-roll citizen-berlusconi src 2384.0-2388.4s
+      b-roll MYWAYSilvioBerlusconi src 3270.0-3274.4s
+4:40.7  NARRATION S10: In March twenty eleven, he gave his own tally of seventeen years of trials.
+      b-roll staatsaffarenumsexundmacht src 834.3-839.2s
+4:45.3  REAL-SOUND R1: Pupia-BerlusconiSarAssoltoNeiProcessi100311346 src 27.0-43.9s (16.9s) captions on, bed muted
+5:03.0  NARRATION S11: Those figures are his own, not a court's.
+      b-roll citizen-berlusconi src 2364.0-2367.1s
+5:05.8  NARRATION S12: The same month, his government put forward a reform of the justice system. He sa
+      b-roll staatsaffarenumsexundmacht src 962.0-966.4s
+      b-roll staatsaffarenumsexundmacht src 966.6-971.0s
+5:14.2  REAL-SOUND R3: Pupia-BerlusconiIlPmDalGiudiceColCappelloInMano100311123-2 src 0.0-14.0s (14.0s) captions on, bed muted
+5:29.0  NARRATION S12b: Later that month, he left a courthouse to a crowd of supporters and cameras.
+      b-roll Pupia-BerlusconiLuscitaDalPalazzoDiGiustizia280311628 src 24.0-28.6s
+5:33.3  REAL-SOUND R6: Pupia-BerlusconiLuscitaDalPalazzoDiGiustizia280311628 src 14.0-23.0s (9.0s) captions on, bed muted
+5:43.1  NARRATION S13: The case that hurt him most began with a phone call. On May twenty-seventh, twen
+      graphic g3 (10.0s)
+      b-roll MYWAYSilvioBerlusconi src 4562.0-4566.2s
+      b-roll staatsaffarenumsexundmacht src 920.0-924.2s
+      b-roll staatsaffarenumsexundmacht src 954.0-958.2s
+      b-roll MYWAYSilvioBerlusconi src 4567.9-4572.1s
+6:09.6  NARRATION S14: Prosecutors said El Mahroug had attended parties at his villa near Milan, known 
+      b-roll MYWAYSilvioBerlusconi src 4040.0-4044.4s
+      b-roll staatsaffarenumsexundmacht src 1034.0-1038.4s
+      b-roll citizen-berlusconi src 2402.0-2406.4s
+      b-roll MYWAYSilvioBerlusconi src 4044.6-4049.0s
+6:26.9  NARRATION S14b: He was indicted in February twenty eleven.
+      b-roll staatsaffarenumsexundmacht src 849.5-852.6s
+6:29.7  NARRATION S14c: The day after the indictment, he told reporters his coalition was united.
+      b-roll Pupia-BerlusconiLappelloPerIBallottaggi230511688 src 62.0-66.4s
+6:33.8  NARRATION S14d: His trial opened that April.
+      b-roll youtube-TthHdtsjx0Y src 72.0-74.7s
+6:36.2  CARD ch4 (2.6s)
+6:38.8  NARRATION S15: In June twenty thirteen, a Milan court convicted him in the Ruby case. It senten
+      b-roll MYWAYSilvioBerlusconi src 5609.0-5613.1s
+      b-roll MYWAYSilvioBerlusconi src 5625.4-5629.5s
+      b-roll youtube-2opOUPMH0vw src 100.0-104.1s
+6:50.7  NARRATION S16: In August twenty thirteen, Italy's supreme court confirmed his conviction for ta
+      b-roll staatsaffarenumsexundmacht src 844.0-848.2s
+      b-roll MYWAYSilvioBerlusconi src 5584.0-5588.2s
+      b-roll MYWAYSilvioBerlusconi src 5588.4-5592.7s
+      b-roll citizen-berlusconi src 2520.0-2524.2s
+      b-roll MYWAYSilvioBerlusconi src 5654.0-5658.2s
+7:11.5  NARRATION S17: In July twenty fourteen, an appeals court overturned the Ruby verdicts. It said 
+      graphic g4 (9.0s)
+      b-roll MYWAYSilvioBerlusconi src 5728.0-5731.7s
+      b-roll citizen-berlusconi src 2736.0-2739.7s
+7:27.6  NARRATION S18: He returned to politics. He was elected to the European Parliament in twenty nin
+      b-roll MYWAYSilvioBerlusconi src 5704.0-5707.0s
+      b-roll Pupia-BerlusconiSeIlPilCrescePocoColpaDeiGoverniPrecedenti1347-4 src 40.0-43.0s
+      b-roll MYWAYSilvioBerlusconi src 5674.0-5678.2s
+7:37.5  NARRATION S19: Silvio Berlusconi died in Milan on June twelfth, twenty twenty-three, at the age
+      b-roll nos-news-2023-06-14 src 1060.0-1064.5s
+      b-roll nos-news-2023-06-14 src 1128.0-1132.5s
+7:46.1  NARRATION S19b: Italy held a state funeral in Milan, and declared a national day of mourning.
+      b-roll blob-15-giugno-2023-morte-di-berlusconi src 459.0-463.9s
+7:50.7  CARD close1 (7.6s)
+7:58.3  CARD refs (8.0s)
+
+Distinct video sources: 27 (AB, AD, AL, AP, BO, CZ, F1, F2, F3, F4, F5, GE, MW, NC, NF, NL, PD, PI, PM, SA, UP, VE, VV, WI, YB, YC, YI). Photographs: 3 (White House). Own graphics: 6. Block seconds (crossfade overlaps counted): real footage 418.5s (84.2%; moving 411.1s, stills 7.4s), cards 33.0s, motion graphics 45.4s.

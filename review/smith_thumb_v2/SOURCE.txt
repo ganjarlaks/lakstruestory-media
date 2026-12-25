@@ -1,0 +1,4 @@
+Thumbnail photo: Will Smith at TechCrunch Disrupt San Francisco 2019, Day 1, by TechCrunch (Flickr), cropped version used as the infobox image of the English Wikipedia article. Licence: CC BY 2.0 (per Wikimedia Commons extmetadata, LicenseShortName). Source 1296x1753.
+Fetched from upload.wikimedia.org/wikipedia/commons/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg
+Credit line to add to the description credits: Thumbnail photo: TechCrunch, CC BY 2.0, via Wikimedia Commons.
+Layout: manson thumb_m.py template (black, yellow A TRUE STORY, 186 px name, 78 px hook). 1920x1080.

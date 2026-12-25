@@ -1,0 +1,45 @@
+SHOT LEDGER v2 (from plan_t.py ORDER and sh_plan.json; times are block starts in the master, cross-fades 0.2 s)
+kind name start dur | pieces (M=moving [source,start s], G=still/graphic)
+card  open       0.0   7.0
+clip  DEN        7.0  15.3 | clip ('DEN', 4.0, 14.5)
+nar   S01       22.3   9.9 | M SCN@157; M IMP@11
+nar   S01b      32.2   6.0 | M DUT@38; M FOX@12
+card  ch1       38.2   2.6
+nar   S02       40.8  15.7 | M SCN@0; G dk_cvj(4.0s); M SCN@25
+nar   S03       56.4   6.9 | M SCN@66; M L2020b@10; M NL13@780
+nar   S04       63.3  12.7 | M L2020a@0; M DUT@132
+nar   S05       76.0  11.7 | M L2020b@20; M SCN@88
+nar   S06       87.7   9.1 | M L2020d@3; M L2020d@9
+nar   S07       96.8  14.9 | M DUT@100; M SCN@100
+card  ch2      111.7   2.6
+nar   S08      114.3  13.5 | G dk_def(5.5s); M L2020b@13
+nar   S09      127.7  10.4 | M DUT@46; G g2(7.0s); M SCN@148
+nar   S10      138.1   8.4 | M DUT@72; M DUT@62
+clip  HIL      146.6  12.3 | clip ('DUT', 89.9, 11.5)
+nar   S11      158.9  10.2 | M L2020b@44
+clip  LEW      169.1  12.8 | clip ('F6a', 111.9, 12.0)
+nar   S12      181.9  15.5 | M L2020b@28; M DUT@172
+card  ch3      197.4   2.6
+nar   S13      200.0  14.3 | M FOX@28; M DUT@238
+nar   S14      214.3   9.7 | M GJa@12; M GJd@5
+clip  GJ1      224.0  23.4 | clip ('GJb', 28.8, 22.6)
+nar   S15      247.4  11.7 | M GJc@3
+clip  GJ2      259.1   8.8 | clip ('GJc', 25.9, 8.0)
+nar   S16      267.9   4.3 | M DUT@283
+clip  ADD      272.2  22.9 | clip ('DUT', 330.4, 22.1)
+nar   S17      295.1  11.5 | M L2020c@10; M DUT@355
+nar   S18      306.6  15.0 | G dk_starr(4.0s); M FOX@56; M FOX@62; M NL13@790
+nar   S19      321.6   9.3 | G g3(7.4s); M IMP@55
+card  ch4      330.9   2.6
+nar   S20      333.5  15.9 | M IMP@99; G dk_hrpt(3.5s); M IMP@110
+nar   S21      349.4  11.7 | M CNNv1@8; G dk_hres1(3.0s); G dk_h543(2.8s); M CBS6@36
+clip  HOUSE    361.1  12.8 | clip ('CBS6', 54.0, 12.0)
+nar   S22      373.9  16.5 | M SENwide@1; G dk_const(3.5s); M CNNa@5
+nar   S23      390.4  13.5 | M CNNb@48; G dk_s17(3.6s); G dk_s18(3.6s)
+nar   S24      403.9   5.0 | M CNNe@5; M CNNf@0
+clip  ROSE     408.9  20.6 | clip ('ROSE', 32.6, 19.8)
+nar   S25      429.5  18.3 | M CNNd@5; G g6(6.4s)
+nar   S26      447.7  13.4 | M L2020a@36; M L2020a@56
+nar   S27      461.2  12.0 | M IMP@305; M IMP@318
+card  close1   473.2   7.0
+card  refs     480.2   9.0

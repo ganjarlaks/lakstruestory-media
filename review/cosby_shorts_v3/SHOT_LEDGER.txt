@@ -1,0 +1,22 @@
+SHORT A (v3): hook first on frame 0, no opening card; closing card 3.0 s with voiced 'Watch the full video at our channel' 0.5 s in. Times plan-based from the narration lengths.
+start  dur  kind  item
+   0.00  8.15 HOOK real sound LD in=357.1  Dolores Troiani, attorney for Andrea Constand, 2018
+   8.15  2.00 BLUR VR in=68.0 (MSNBC)
+  10.15  2.00 BLUR VR in=44.0 (MSNBC)
+  12.15  3.09 BLUR WY in=0.0 (WTVR CBS 6)
+  15.25  3.09 BLUR WY in=24.0 (WTVR CBS 6)
+  18.34  2.40 BLUR AL in=290.0 (MSNBC)
+  20.74  2.40 BLUR FR in=66.0 (WTVR CBS 6)
+  23.14  3.00 CARD closing (title, avatar, 'Full video at our channel'); total 26.14 s
+
+SHORT B (v3): hook first on frame 0, no opening card; closing card 3.0 s with voiced 'Watch the full video at our channel' 0.5 s in. Times plan-based from the narration lengths.
+start  dur  kind  item
+   0.00  5.05 HOOK real sound WY in=118.2  Andrew Wyatt, Cosby’s spokesperson, 30 Jun 2021
+   5.05  3.12 BLUR WY in=84.0 (WTVR CBS 6)
+   8.17  2.57 BLUR FR in=66.0 (WTVR CBS 6)
+  10.74  2.02 GFX dO3 in=0.0 ()
+  12.76  2.02 BLUR FR in=86.0 (WTVR CBS 6)
+  14.78  2.40 BLUR WY in=130.5 (WTVR CBS 6)
+  17.18  2.40 BLUR FR in=104.0 (WTVR CBS 6)
+  19.58  3.00 CARD closing (title, avatar, 'Full video at our channel'); total 22.58 s
+

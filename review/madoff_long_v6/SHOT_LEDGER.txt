@@ -1,0 +1,125 @@
+SHOT LEDGER madoff_long_v5 (v5 = v4 picture patched: S17/S17b re-voiced, g6 graphic updated, opening and references cards updated, two plates reworded; times from 7:29 on shifted by +0.9 s, from 7:53 by +1.2 s) (times are start in final video; source windows in seconds of the source file)
+0:00.0  CARD open (7.0s)
+0:07.0  REAL-SOUND CLIP R7: Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 930.2-936.5s | speaker Harry Markopolos (House Financial Services Committee, 4 Feb 2009) | hearing
+0:14.1  NARRATION S01
+   0:14.1   5.4s  Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 1115.0s | hearing
+   0:19.5   4.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2646.0s | documentary footage
+   0:24.4   5.4s  still Photo: Red Carlisle, press outside Madoff’s apartment building, 2008, CC BY 2.0
+   0:29.8   4.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2892.0s | documentary footage
+0:34.3  CARD ch1 (2.6s)
+0:36.9  NARRATION S02
+   0:36.9   4.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 300.0s | documentary footage
+   0:41.4   3.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 306.0s | documentary footage
+   0:44.8   4.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 225.0s | documentary footage
+0:49.0  NARRATION S03
+   0:49.0   4.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 240.0s | documentary footage
+   0:53.4   3.5s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 36.0s | news broadcast
+   0:56.9   3.5s  Dramatisation, not real footage: “The Wizard of Lies”, HBO film (2017), trailer | src 10.0s | film dramatisation
+   1:00.4   3.5s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 24.0s | news broadcast
+1:03.6  NARRATION S04
+   1:03.6   4.1s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 622.0s | documentary footage
+   1:07.7   3.6s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 384.0s | documentary footage
+   1:11.3   4.1s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1260.0s | documentary footage
+   1:15.4   3.1s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 20.0s | news broadcast
+1:18.2  NARRATION S04b
+   1:18.2   5.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1722.0s | documentary footage
+   1:23.9   9.0s  motion graphic g7
+1:32.6  REAL-SOUND CLIP KD: Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1747.9-1756.9s | speaker Former Madoff office employee (PBS Frontline, “The Madoff Affair”) | documentary footage
+1:42.4  NARRATION S04c
+   1:42.4   3.6s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 144.0s | documentary footage
+   1:46.0   3.1s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 153.0s | documentary footage
+   1:49.2   3.6s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 88.0s | news broadcast
+1:52.5  REAL-SOUND CLIP KC: Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2335.6-2347.7s | speaker Sherry Cohen (Fairfield Greenwich Group 1987 to 1998, on PBS Frontline) | documentary footage
+2:05.4  NARRATION S05
+   2:05.4   4.6s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 56.0s | news broadcast
+   2:10.0   4.6s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1862.0s | documentary footage
+   2:14.7   4.3s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1890.0s | documentary footage
+2:18.7  CARD ch2 (2.6s)
+2:21.3  NARRATION S06
+   2:21.3   5.2s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1936.0s | documentary footage
+   2:26.5   4.2s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1992.0s | documentary footage
+   2:30.7   3.7s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2016.0s | documentary footage
+   2:34.4   3.7s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 16.0s | news broadcast
+2:37.7  REAL-SOUND CLIP KG: Interview: PBS SoCal Insider with Rick Reiff, Harry Markopolos | src 137.4-149.8s | speaker Harry Markopolos (PBS SoCal Insider interview) | interview
+2:50.9  NARRATION S07
+   2:50.9   4.4s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2438.0s | documentary footage
+   2:55.3   9.0s  motion graphic g2
+   3:04.3   4.3s  document animation dT1
+3:08.2  REAL-SOUND CLIP KA: Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2025.2-2038.2s | speaker Frank Casey (Markopolos’s colleague at Rampart Investments, on PBS Frontline) | documentary footage
+3:22.0  NARRATION S08
+   3:22.0   5.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2136.0s | documentary footage
+   3:27.5   4.9s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2190.0s | documentary footage
+   3:32.4   4.4s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 48.0s | news broadcast
+3:36.5  NARRATION S09
+   3:36.5   5.3s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2568.0s | documentary footage
+   3:41.8  11.0s  motion graphic g3
+   3:52.8   5.3s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2586.0s | documentary footage
+3:57.8  NARRATION S10
+   3:57.8   4.9s  Dramatisation, not real footage: “Madoff”, ABC miniseries (2016) | src 30.0s | film dramatisation
+   4:02.7   4.4s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2532.0s | documentary footage
+   4:07.2   3.4s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2580.0s | documentary footage
+4:10.3  NARRATION S10d
+   4:10.3   3.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2598.0s | documentary footage
+   4:14.0   4.9s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2610.0s | documentary footage
+   4:18.9   4.3s  Dramatisation, not real footage: “Madoff”, ABC miniseries (2016) | src 50.0s | film dramatisation
+   4:23.2   4.5s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2466.0s | documentary footage
+4:27.4  NARRATION S10b
+   4:27.4   7.1s  document animation dT2
+4:34.2  NARRATION S10c
+   4:34.2   2.7s  Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 1330.0s | hearing
+4:36.5  REAL-SOUND CLIP R5: Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 1301.6-1312.2s | speaker Harry Markopolos (House Financial Services Committee, 4 Feb 2009) | hearing
+4:47.9  CARD ch3 (2.6s)
+4:50.5  NARRATION S11
+   4:50.5   2.9s  still Photo: U.S. Department of Justice, public domain
+   4:53.4   5.5s  document animation dC1
+   4:58.9   3.7s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2904.0s | documentary footage
+   5:02.6   7.2s  document animation dC4
+5:09.5  NARRATION S12
+   5:09.5   3.3s  still Photo: U.S. Marshals Service, 2009, public domain
+   5:12.8   3.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 2940.0s | documentary footage
+   5:16.6   4.6s  document animation dA1
+   5:21.2   3.3s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 96.0s | news broadcast
+5:24.2  NARRATION S13
+   5:24.2   3.7s  Footage: CNBC (2008), via PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 12.0s | news broadcast
+   5:27.9   9.0s  motion graphic g5
+   5:36.9   3.7s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 20.0s | news broadcast
+5:40.3  NARRATION S14
+   5:40.3   2.9s  Footage: ET NOW (India), 3 Nov 2009: Madoff’s auditor David Friehling at the same court | src 28.0s | news broadcast
+   5:43.1   3.3s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 3150.0s | documentary footage
+   5:46.4   4.5s  document animation dP1
+   5:50.9   9.0s  motion graphic g4
+5:59.6  NARRATION S15
+   5:59.6   3.0s  Footage: FRANCE 24, Madoff awaits his sentence (June 2009) | src 150.0s | news broadcast
+   6:02.6   5.0s  document animation dS1
+   6:07.6   3.3s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 100.0s | news broadcast
+6:10.6  NARRATION S15b
+   6:10.6   4.4s  Footage: FRANCE 24, Madoff awaits his sentence (June 2009) | src 88.0s | news broadcast
+   6:15.0   3.9s  Footage: ET NOW (India), 3 Nov 2009: Madoff’s auditor David Friehling at the same court | src 62.0s | news broadcast
+6:18.6  CARD ch4 (2.6s)
+6:21.2  NARRATION S16
+   6:21.2   4.8s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 60.0s | documentary footage
+   6:26.0   4.8s  Footage: FRANCE 24, Madoff awaits his sentence (June 2009) | src 15.0s | news broadcast
+   6:30.8   3.8s  Footage: RT, “Picower death complicates Madoff investigation” (Oct 2009) | src 15.0s | news broadcast
+   6:34.6   4.8s  Interview: ABC15 Arizona, “Victims of Bernie Madoff speak out” | src 50.0s | news interview
+   6:39.4   4.3s  Footage: PBS Frontline, “The Madoff Affair” (2009) | src 1302.0s | documentary footage
+6:43.4  NARRATION S16b
+   6:43.4   4.4s  Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 760.0s | hearing
+6:47.5  REAL-SOUND CLIP R3: Hearing footage: U.S. House Financial Services Committee, 4 Feb 2009. Madoff does not appear in it. | src 802.3-817.3s | speaker Harry Markopolos (House Financial Services Committee, 4 Feb 2009) | hearing
+7:03.3  REAL-SOUND CLIP KH: Interview: ABC15 Arizona, “Victims of Bernie Madoff speak out” | src 103.2-111.5s | speaker Ronnie Ambrosino (Madoff victim, ABC15 Arizona) | news interview
+7:12.4  NARRATION S17
+   7:12.4   4.0s  Footage: PBS NewsHour, JPMorgan settlement over Madoff (Jan 2014) | src 1.0s | news broadcast
+   7:16.4   3.5s  Footage: AFPTV, auction of wine from the Madoff estate | src 22.0s | news agency footage
+   7:20.0   9.9s  motion graphic g6 (figures updated: trustee Jan 2026, DOJ final)
+   7:29.9   3.5s  Footage: PBS NewsHour, JPMorgan settlement over Madoff (Jan 2014) | src 62.0s | news broadcast
+7:33.1  REAL-SOUND CLIP KN: Interview: PBS NewsHour, Diana Henriques of The New York Times (Dec 2013) | src 26.8-37.1s | speaker Diana Henriques (The New York Times, on PBS NewsHour, 2013) | news interview
+7:44.2  NARRATION S17b
+   7:44.2   5.1s  Interview: ABC15 Arizona, “Victims of Bernie Madoff speak out” | src 88.0s | news interview
+   7:49.3   5.3s  document animation dK2
+   7:54.6   4.5s  Interview: ABC15 Arizona, “Victims of Bernie Madoff speak out” | src 98.0s | news interview
+7:58.7  NARRATION S18
+   7:58.7   2.9s  Footage: PBS NewsHour, report on Madoff’s death (14 Apr 2021) | src 112.0s | news broadcast
+   8:01.7   3.4s  Interview: PBS SoCal Insider with Rick Reiff, Harry Markopolos | src 328.0s | interview
+   8:05.1   2.7s  Footage: AFPTV, Madoff exhibit at the Crime Museum, Washington | src 14.0s | news agency footage
+   8:07.9   2.6s  Documentary trailer title card: “Chasing Madoff” (2010) | src 61.0s | film trailer (documentary)
+8:10.2  CARD close1 (7.4s)
+8:17.6  CARD refs (8.0s)

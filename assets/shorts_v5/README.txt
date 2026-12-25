@@ -1,0 +1,2 @@
+vo_fraser_flat_closing.wav : OLD template closing line (from MLK Short v12), NOT the locked host voice (F0 ~147 Hz). Do not use for new Shorts.
+vo_locked_closing.wav : "Watch the full video at our channel." Chatterbox Turbo, locked ref b8a925d6 (F0 ~110 Hz), seed 7, raw, no pitch/EQ; slow gain leveler on last word only (+3 dB ramp) so last word is within ~2 dB of the first. Use this for all Shorts closings.

@@ -1,0 +1,52 @@
+KING CHARLES : THE AFFAIR THAT SHOOK THE CROWN  (proposed title, needs owner approval; see TITLE_SWAP.txt)
+Package v3, built 24 Dec 2026 from v2 (f7e0daa) after the second producer QA. Planned slot: Thu 31 Dec 2026 08:00 JKT, YouTube. Shorts: A 08:00 JKT YouTube+TikTok, B 23:00 JKT YouTube only. NOTHING uploaded or scheduled.
+
+FILE: charles_long_v3_1080p.mp4  1920x1080, 30 fps, H.264 ~1.3 Mbps, AAC 192k, 86.9 MB (<100 MB GitHub limit).
+Duration 8:07.8 (487.8 s, unchanged from v2). Chapter cards visible and equal to the description chapters: The Wedding 0:42, The Cracks 2:45, The Confessions 4:21, The Crown 5:23. Timing did not shift in v3 (video packets are byte-identical to v2 outside 5:58.2-6:09.5; card starts as measured in v2: 0:42.7, 2:45.3, 4:21.0, 5:23.3).
+Opening card 8 s (warning in card), real Panorama hook right after the opening card, voiced closing punch-line card 9.5 s, references card 10 s.
+
+V3 CHANGES (producer QA round 2, on top of v2)
+Q1 S09 / Panorama clip R2 order: narration now runs "In June 1992, the writer Andrew Morton published a book, Diana: Her True Story. Two months later, a tabloid published another recorded phone call, this time of Diana with a male friend. In 1995, she spoke about the book on Panorama." and then Diana's clip ("Well, I was totally unaware of the content of the book..."). The sentence "It described an unhappy marriage, and Charles's relationship with Camilla" was dropped to make room. Only the new lead-in line was synthesised (locked Fraser ref, seed 7); the other two sentences are the original v2 audio moved. Bed under the span rebuilt from the same track at the mix gain; ASR-checked order of speech: Morton sentence, phone-call sentence, "In 1995 she spoke about the book on Panorama", Diana's answer. No clicks at the seams (checked).
+Q2 S18 (5:58-6:09, "photographed together outside the Ritz hotel in London", 1999): the ITV mourners window, the A&E lectern window and the Library of Congress hotel-lobby photo were removed. They did not show the Ritz or 1999 and the v2 note calling one of them the "Ritz arcade" was wrong. They are replaced by three A&E Biography (1998) windows of Camilla: a photograph of her (3.8 s), an interview with her friend Charles Benson (4.1 s) and an archive photograph of her (2.9 s), each labelled "A&E Biography, Camilla". THESE PICTURES DO NOT SHOW THE 1999 RITZ PHOTOGRAPH. No open, reachable source for a real 1999 Ritz image was found (no mirrors or blocked sites used). The narration is unchanged; the picture only shows Camilla. The "The Marriages" card now dissolves from the new last picture.
+Q3 Short A labels: coronation gates and band shots now carry labels ("BBC coronation broadcast, 2023", "Proclamation of the King, 2022"); the polo shot "A&E Biography, 1998"; the racehorse/paddock shot "Archive footage, 1980s". The A&E interview shot with the burned-in caption "Broderick Munro-Wilson / Polo playing friend of Prince Charles" (20.9-22.2 s) was re-cut from the A&E tape so the label no longer sits on the caption, and its label is moved to the top-left of the picture.
+Q4 SHORT_B_DESCRIPTION: the U.S. Air Force photograph credit now says DVIDS (public domain) instead of the Internet Archive.
+Q5 Source accounting restated (see below). The v3 film reaches 25 outside items, not 26, because the LoC lobby still was removed (see below).
+
+V2 CHANGES (producer QA)
+B1 chapters re-measured after the cut (card starts 0:42.7, 2:45.3, 4:21.0, 5:23.3) and written to DESCRIPTION and NOTES.
+B3 Panorama clip R2 no longer opens mid-sentence: first 2.95 s removed (audio+video, 0.1 s crossfade); it now opens on Diana's "Well, I was totally unaware of the content of the book". ASR-checked: preceding narration "this time of Diana with a male friend" then Diana's answer.
+B2 variety: 5 documents added (Morton book cover 1992; Hansard 9 Dec 1992; PBS NewsHour/AP 21 May 2021, 5 Feb 2022, 9 Sep 2022) and one new broadcast programme (ITV News "The Funeral of Princess Diana", 6 Sep 1997, two windows). Source accounting below.
+S1 Shorts now carry on-screen source labels. S2 LoC stills labelled "Charles and Diana, US visit, 1985 (Library of Congress)"; the 1985 Pope clip labelled "Charles and Diana meet Pope John Paul II, 1985".
+S3 "Charles walked behind the coffin": now ITV funeral procession footage (gun carriage and escort, then mourners) instead of ABC window shots; "years before Camilla appeared": Carnaby Street picture removed (mourners shot, then the Ritz arcade) [SUPERSEDED in v3 Q2: that picture did not show the Ritz; see above].
+S5 Short B: the near-empty "The Marriages" card (7-13 s) replaced with ITV News 9 Apr 2005 footage (Charles and Camilla leaving Windsor Guildhall) under the "wedding set for the 8th of April" line.
+S7 "The next day, his private secretary confirmed ..." re-voiced "reportedly confirmed" and cited in the description (Bradford, Diana, 2007, via Wikipedia). One secondary source only; not independently verified in a primary source.
+S8 S01 closing line re-voiced: "Asked about Camilla Parker Bowles, Diana gave that answer." (the hook clip contains the question and answer).
+S4 network bugs (ITV logo on the funeral footage, BBC/ITV corner bugs) left as in the source: no clean crop/delogo possible.
+
+VOICE: Chatterbox Turbo, Fraser clone, locked ref ref_fraser_LOCKED_2026-12-23.wav (md5 b8a925d6...), seed 7, no pitch/EQ. Three re-voiced lines in total (v2: S01 closing, S12b; v3: new S09 lead-in), loudness-matched to the surrounding narration (peak-limited before matching).
+MUSIC: "I Can't Imagine Where I'd Be Without It", Chris Zabriskie, CC BY 4.0 (Thoughtless album; archive.org Thoughtless-18644). Bed under the patched lines reconstructed from the same file at the mix gain (-17.6 dB), identical to the original mix within 1%.
+MIX (measured on this v3 file): integrated -16.4 LUFS, true peak -3.6 dBFS, LRA 4.8 LU. Decode check clean. Shorts: A -16.4 LUFS / TP -4.9; B -16.3 / TP -5.3.
+REAL-SOUND MOMENTS (7, ~117 s): Panorama 1995 x2, 1981 engagement interview, CBS 1989, RTE 1992 Queen speech, 2005 Service of Prayer, 2023 coronation prayer.
+FOOTAGE MIX: real moving footage excl. cards approx 78% (v2 79%, v1 about 82%; v3 swaps 6.9 s of moving footage for 4.1 s of interview plus 6.7 s of A&E photographs of Camilla), documents 18.7 s, remaining stills about 16.5 s, motion graphics 34.5 s. Each clip/window used once.
+
+SOURCE COUNT (strict, v3)
+Broadcast/programme items from the Internet Archive: 17 (Panorama 1995 interview; 1981 royal wedding broadcast; CBS News interview 1989; toddler William clip; joking clip; hard-hat clip; Michael Jackson / Prince's Trust 1988 news; Proclamation of the King 2022; ITV News 2005; Service of Prayer 2005; "Diana: A Princess Remembered"; RTE Reeling in the Years 1992; ABC News funeral 1997; ITV News funeral 1997 (procession window); A&E Biography of Camilla 1998 (now also the S18 windows); BBC coronation 2023; BBC Video "The First Decade" 1991).
+Stills: 3 (2 Library of Congress, 1 U.S. Air Force/DVIDS). v2 had 4; the third LoC photograph (hotel lobby) was removed in v3.
+Documents: 5 (Morton cover, Hansard, 3 PBS/AP articles).
+= 25 distinct pieces from outside sources (17 programmes, 3 stills, 5 documents). The QA brief expected 26 (17 programmes, 4 stills, 5 documents); the film is one short of that because the lobby still was dropped and no replacement outside item was added.
+Plus 6 motion-graphic cards made for the film = 31 distinct items in total.
+If "30 sources" means 30 outside sources, the film is at 25 (five short). Not reached; not claimed as reached. The description does not claim 30 sources.
+Short B also uses ITV News 9 Apr 2005 (same programme as the long film, different window).
+
+RESOLUTION: all footage 480p-class or better; several are SD under the SD waiver.
+Thumbnail: review/charles_thumb_v1 (unchanged). Photo: Senior Master Sgt. Kevin Wallace, 89th Airlift Wing, U.S. Air Force, via DVIDS, public domain, 20 Mar 2015.
+
+SHORTS (review/charles_shorts_v3): A 29.1 s (v3: labels added and one shot re-cut), B 29.7 s (picture and audio unchanged from v2; description credit fixed), footer A TRUE STORY + title, 3.3 s locked closing card "Watch the full video at our channel". Audio unchanged from v1 (A -16.4, B -16.3 LUFS).
+
+UNRESOLVED / FOR OWNER
+1. Title needs approval. If changed, see TITLE_SWAP.txt (video cards and images must be re-rendered).
+2. Source count 25 outside + 6 own graphics; owner's "30" not met if own graphics are excluded.
+3. LoC stills: subject label "Charles and Diana, US visit, 1985" follows the v1 source choice; the item titles were not re-verified (loc.gov item pages blocked). The third LoC still (hotel lobby) was removed in v3. The S18 line about the 1999 Ritz photograph is shown over A&E pictures of Camilla, not over a Ritz picture (none found).
+4. Blocked/unreachable and not circumvented: hansard.parliament.uk, thegazette.co.uk, royal.uk, openlibrary.org, Wikimedia Commons API (429), time.com, loc.gov item pages, news.bbc.co.uk, guardian, nytimes. 1993 "Camillagate" front pages and a divorce/marriage-notice document were not obtainable from open sources.
+5. Real "whatever in love means" audio was not found (as in v1).
+6. PBS/AP article plates show a short excerpt of copyrighted articles; claim risk accepted by owner policy.
