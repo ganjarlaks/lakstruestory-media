@@ -2,3 +2,7 @@ All photos supplied by the channel owner; photographer/agency and licence not kn
 Brian Wells: owner's graphic cropped to the photo only (caption/border removed), upscaled 4x (Lanczos + mild sharpen), ~1368x1504; source was 342x376 after crop.
 Imam Samudra: middle panel of the owner's three-panel image (identity confirmed by the owner), side panels removed.
 Air Jordan 1 (495x619) and Monica Seles (455x674) are low resolution: trial versions for owner judgement.
+
+27 Dec (v2, enlarged): photo supplied by the channel owner; photographer/agency and licence not known; enlarged and sharpened with an AI upscaler (vidIQ 4K upscale; Magnific was not available on this plan); converted to greyscale.
+Imam Samudra: AI result used as is (faithful). Monica Seles: AI result used as is (faithful). Brian Wells and Air Jordan 1: AI result blended with a plain enlargement (60% and 55% AI) to keep the faces natural; the pure AI versions are *_hires_ai_raw.jpg and looked over-smoothed.
+Left of each compare_*.jpg = plain enlargement, right = result used.
