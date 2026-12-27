@@ -1,0 +1,10 @@
+MUSIC REMIX (clinton_shorts_v3) - 27 Dec 2026
+Only the music bed changed. Picture, narration, real-sound clips and cuts are identical to clinton_shorts_v2.
+Owner choice: option B = Convergence (Scott Buckley); owner level change: -10% amplitude (-0.915 dB).
+Source track: https://www.scottbuckley.com.au/library/wp-content/uploads/2026/04/Convergence.mp3
+Recipe: STANDARD-MUSIC-BED-V3 (-4 dB at 1.5 kHz Q0.5 on the bed; bed = min(15.7 dBA, 12.0 LU under voice) then owner change; renormalised to -16 LUFS, limiter 0.80).
+Shorts: new bed starts at the trimmed track start; picture stream-copied from the previous Shorts, audio remixed.
+Short A ASR: base.en old 0.0423 new 0.0423 pass; small.en old 0.0282 new 0.0141 pass
+Short B ASR: base.en old 0.0 new 0.0 pass; small.en old 0.0 new 0.0 pass
+
+--- previous notes ---

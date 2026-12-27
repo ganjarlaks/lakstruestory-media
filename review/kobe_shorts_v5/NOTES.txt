@@ -1,0 +1,11 @@
+MUSIC REMIX (kobe_shorts_v5) - 27 Dec 2026
+Only the music bed changed. Picture, narration, real-sound clips and cuts are identical to kobe_shorts_v4.
+Owner choice: option B = Mesmerize; owner level change: none.
+Source track: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mesmerize.mp3
+Recipe: STANDARD-MUSIC-BED-V3 (-4 dB at 1.5 kHz Q0.5 on the bed; bed = min(15.7 dBA, 12.0 LU under voice) then owner change; renormalised to -16 LUFS, limiter 0.80).
+Shorts: new bed starts at the trimmed track start; picture stream-copied from the previous Shorts, audio remixed.
+Short A ASR: base.en old 0.0 new 0.0 pass; small.en old 0.0164 new 0.0492 FAIL
+Short B ASR: base.en old 0.0513 new 0.0385 pass; small.en old 0.013 new 0.013 pass
+Kobe Shorts caveats: (1) the original source clips are no longer on disk, so the real eyewitness/Haueter hook audio (first ~7 s, bed is silent there) was lifted from the delivered v4 Shorts (one extra AAC generation on that hook only). (2) The track is dynamic, so the bed was cut a further 1.0 dB (A) / 0.4 dB (B) to hold the 12.0 LU / 15.7 dBA floors measured with the real envelope. (3) Short A small.en ASR shows +0.033 only because 'about 2400' is transcribed '2,400' in the new build (normaliser splits it into 2 tokens); the new transcript is otherwise word-for-word identical to the old one.
+
+--- previous notes ---
