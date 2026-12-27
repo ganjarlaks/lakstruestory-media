@@ -3,7 +3,7 @@
 Usage: make_long_thumb.py PHOTO OUT --name "Bill|Cosby" --hook "America's [Dad]|[On Trial]" --crop x0,y0,x1,y1
  --name: lines split by |  (white Poppins Bold)   --hook: lines split by |, words in [brackets] are yellow #FFD400
  --crop: pixel box in the source (should be ~square, face centred); default = whole photo, centre-cropped square
- --x0 photo left edge (default 840), --gamma (default 0.68), --contrast (default 1.18)
+ --fade fade width px (default 460), --x0 photo left edge (default 840), --gamma (default 0.68), --contrast (default 1.18)
 """
 import argparse, re
 import numpy as np
@@ -15,6 +15,7 @@ ap.add_argument('photo'); ap.add_argument('out')
 ap.add_argument('--name', required=True); ap.add_argument('--hook', required=True)
 ap.add_argument('--crop'); ap.add_argument('--x0', type=int, default=840)
 ap.add_argument('--gamma', type=float, default=0.68); ap.add_argument('--contrast', type=float, default=1.18)
+ap.add_argument('--fade', type=float, default=460.0)
 ap.add_argument('--name-size', type=int, default=206); ap.add_argument('--hook-size', type=int, default=92)
 a = ap.parse_args()
 src = ImageOps.exif_transpose(Image.open(a.photo)).convert('L')
@@ -27,7 +28,7 @@ ph = ImageOps.autocontrast(ph, cutoff=0.3)
 ph = ph.point(lambda v: int(255*((v/255.0)**a.gamma))); ph = ImageEnhance.Contrast(ph).enhance(a.contrast)
 im = Image.new('RGB', (W, H), (0, 0, 0)); im.paste(Image.merge('RGB', (ph, ph, ph)), (a.x0, 0))
 arr = np.asarray(im).astype(np.float32)
-arr *= (np.clip((np.arange(W)-a.x0)/460.0, 0, 1)**1.2)[None, :, None]
+arr *= (np.clip((np.arange(W)-a.x0)/a.fade, 0, 1)**1.2)[None, :, None]
 im = Image.fromarray(arr.astype(np.uint8)); d = ImageDraw.Draw(im)
 f1 = ImageFont.truetype(FD, 60); fn = ImageFont.truetype(FD, a.name_size); fh = ImageFont.truetype(FD, a.hook_size)
 d.text((100, 165), 'A TRUE STORY', font=f1, fill=Y, anchor='ls'); w = d.textlength('A TRUE STORY', font=f1); d.rectangle((100, 178, 100+w, 186), fill=Y)
