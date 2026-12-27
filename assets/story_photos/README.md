@@ -1,0 +1,2 @@
+Owner-supplied thumbnail photos (27 Dec 2026) for the long-video thumbnails. Credit/licence unknown: log as "photo supplied by the channel owner; photographer/agency and licence not known" and convert to greyscale per the thumbnail template.
+Notes: brian_wells.jpg is a 399x501 social-media graphic with burned-in caption text (not usable as-is); imam_samudra.jpg is a 3-panel press composite (use the middle panel only, confirm identity); rolando_mendoza.jpg is a crop of a bus-door scene; air_jordan_1.jpg, monica_seles.jpg and brian_wells.jpg are low resolution.
