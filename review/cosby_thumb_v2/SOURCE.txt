@@ -1,0 +1,2 @@
+Photo: supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Template: LTS long thumbnail (unchanged). 1920x1080. Built with tools/make_long_thumb.py (crop 0,0,1485,1485 of assets/story_photos/bill_cosby.jpg).

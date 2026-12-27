@@ -21,11 +21,11 @@ FIXES IN v3 (producer QA of v2)
 - Item 4: opening card now reads "It does not identify any accuser on screen and has no graphic imagery." (accuser names do appear in third-party chyrons and in our court-record graphics, so the card no longer claims that no names are shown).
 - Item 6, watermarks: the Arsenio Hall "mytalkshowheroes" mark (about 2:02 to 2:06), the Nick at Nite logo on the Kids Say clip (about 3:32 to 3:35) and the TV-PG bug on Fat Albert (about 1:18 to 1:20) are removed with a local delogo (edge-interpolated patch), applied to those three shots only. Check the three shots by eye: the patch is small but not invisible on the Fat Albert sky. The "Equinox" bug on the Fat Albert copy (noted in v2) is NOT removed.
 - Shorts: see cosby_shorts_v3/NOTES.txt (music credit, black picture before the closing card, label lag).
-- Unchanged from v2: Benadryl line framing, Judy Huth ("Hooth" respelling) is ASR-verified only (please listen once at about 7:30), no footage cut, thumbnail cosby_thumb_v1.
+- Unchanged from v2: Benadryl line framing, Judy Huth ("Hooth" respelling) is ASR-verified only (please listen once at about 7:30), no footage cut, thumbnail now cosby_thumb_v2 (owner-supplied photo).
 
 FOR OWNER EYE-CHECK (unidentified bystanders; public coverage of sentencing day and verdict, nobody named on screen, but I cannot confirm each person is a public figure): MSNBC courthouse-corridor and sidewalk shots at roughly 0:07 to 0:30, 2:50 to 3:10, 4:30 to 4:45, 5:50 to 5:55 and 8:07 to 8:15. Two crowd shots the producer flagged are added to this list and were NOT replaced: 4:36 to 4:40 (a woman with braids in the crowd) and 6:00 to 6:03 (a group outside Cosby's home). Replace them if you want zero identifiable bystanders.
 
 OTHER
 - Title awaits owner approval. Not uploaded, not scheduled, owner not contacted.
 - Schedule when approved (calendar slot Fri 1 Jan 2027): Short A 08:00 JKT YouTube + TikTok, Short B 23:00 JKT YouTube only, long 08:00 YouTube.
-- Thumbnail unchanged: see review/cosby_thumb_v1.
+- Thumbnail: reworked 27 Dec with the owner-supplied photo, see review/cosby_thumb_v2.
