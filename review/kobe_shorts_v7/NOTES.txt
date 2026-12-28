@@ -1,0 +1,17 @@
+Kobe Short B v7 (replaces v6; smoothing pass on owner feedback 28 Dec 2026: opening and cutting too rough).
+File: kobe_SHORT_B_v7_1080x1920.mp4, 1080x1920, 26.3 s. Slot 23:00 JKT, YouTube only. -16.2 LUFS, TP -4.7 dBTP. Description: SHORT_B_DESCRIPTION.txt (unchanged from v6). Short A v5 unchanged: review/kobe_shorts_v5/kobe_SHORT_A_v5_1080x1920.mp4
+Source: NOS Nieuws via archive.org item 2324458-jordan-herdenkt-bryant-toen-kobe-overleed-ging-er-ook-in-mij-iets-kapot (no licence stated). Crop 1280x570 from top, clean of subtitles; NOS logo visible top-left in source frame (labelled NOS on screen).
+
+What was wrong in v6 (found on review):
+- Video timeline ran 0.35 s ahead of the audio after the hook (the hook segment had no pause in the picture chain), so every picture cut landed early against the voice.
+- Hook ended at source 27.30, mid-word ("He wanted..."), and started at 22.78 right on the onset, clipping the first syllable.
+- J1 had a hard cut mid-sentence; hard cuts everywhere; bed muted to silence under Jordan's real audio.
+Fixes in v7:
+- Hook: source 22.30-26.45 (starts 0.3 s before first syllable, ends 0.6 s after "brother", before "He wanted"), 80 ms audio fade-in, 120 ms fade-out. Frame 0 = Jordan in tears close-up, stable framing.
+- Pauses: every real-audio clip starts in room tone (100 ms fade-in) and ends after the last word (150 ms fade-out): quote 2 = 41.55-44.95, quote 3 = 46.95-49.90.
+- Picture: 5-frame (0.167 s) dissolves at the four joins, all placed in pauses; no hard cuts of mine. Static framing, no zoom.
+- Bed: cosine ramps (250-350 ms), ducked to -14 dB (not muted) under Jordan's real audio, so no pumping or dead air.
+- J1 is one continuous podium shot (source 32.6-39.0); J2 is one continuous shot (source 50.2-56.1, includes the broadcast's own dissolve to the arena).
+Cut list (output time): 0.00 hook; 4.33-4.50 dissolve hook->podium (J1 narration); 10.60-10.77 dissolve to quote 2 (arena ceiling, then Jordan at ~11.3); 14.35-14.52 dissolve to quote 3 (Magic Johnson reaction, then Jordan at ~15.5); 17.65-17.82 dissolve to J2 (Jordan wiping tears -> arena); 23.28 closing card, 0.25 s fade-in, voiced "Watch the full video at our channel".
+ASR of final audio vs intended script (numpy arrays): base.en WER 0.016, small.en WER 0.016 (only "Kobe's" for "Kobe was" in the tearful opening line).
+Weakest remaining cuts: (1) inside quote 2, the broadcast's own hard cut from the arena ceiling to Jordan (~0.45 s after the line begins); (2) inside quote 3, the broadcast's own hard cut from Magic Johnson to Jordan during "rest in peace"; (3) hook->J1 dissolve changes framing from close-up to medium.
