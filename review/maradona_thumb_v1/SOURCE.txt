@@ -1,0 +1,4 @@
+Thumbnail LTS_maradona_long_thumb_v1.jpg (1920x1080)
+Image: colour photo of Diego Maradona in a Napoli shirt (assets/story_photos/diego_maradona.jpg, 1760x2576), supplied by the channel owner. Photographer/agency and licence are not known; none is claimed. Converted to greyscale, cropped to the head and shoulders (crop 100,0,1500,1400); typography Poppins Bold; layout per the LTS long-thumbnail standard (tools/make_long_thumb.py, name "Diego|Maradona", hook "The [Hand] Of God").
+Credit line (also in DESCRIPTION.txt): Thumbnail: photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Title is still awaiting owner approval from this session's side; if the title changes, the hook line must be re-made.
