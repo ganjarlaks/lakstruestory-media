@@ -1,0 +1,8 @@
+Sully Shorts v1 - 28 Dec 2026. Nothing uploaded or scheduled; owner approved the film ("Sully, approved") but has not approved these cuts, the title or the slots.
+Title (same as the long, proposed): Chesley Sullenberger : The Hudson River Landing.
+Short A: sully_SHORT_A_1080x1920.mp4, 26.31 s, -16.3 LUFS, TP -4.7 dBFS. Short B: sully_SHORT_B_1080x1920.mp4, 28.47 s, -16.2 LUFS, TP -4.5 dBFS. Both <=30 s, 1080x1920, decode clean.
+Template: no opening card; real-sound hook on frame 0 (A: the pilot's FAA radio call "Hit birds...", 6.9 s, over the Coast Guard camera picture, not synchronized and labelled; B: Capt. Sullenberger on ABC News Radio "This was thrust upon us", 4.3 s); burned captions; footer "A TRUE STORY" + title; 3.4 s closing card with the voiced locked line "Watch the full video at our channel" (card text identical).
+Music: "Heart of Nowhere" (Kevin MacLeod, CC BY 4.0), same recipe as the long, narration = locked Fraser clone.
+Strict real moving footage (with denominators, card and graphics in the denominator): A about 14.7 s of 26.3 s = 56%; B about 10.9 s of 28.5 s = 38% (hook + hearing video 6.2 s; the rest are quote and timeline graphics and the closing card). The Shorts brief sets no threshold; B is thin on footage because the source for its second half is a hearing transcript quote, not video.
+Proposed slots (not scheduled): A Sat 23 Jan 2027 08:00 JKT on YouTube + TikTok; B the same day 23:00 JKT on YouTube only.
+Caveats: Coast Guard picture under the FAA audio is not synchronized to it (stated on screen); music not human-listened; ASR name check was run on the long mix only; the Short narration lines are the same recordings as the long (names Sullenberger and Skiles pass in small.en).

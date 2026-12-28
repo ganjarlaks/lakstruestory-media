@@ -1,0 +1,41 @@
+Sully long v1 - 28 Dec 2026. Nothing uploaded or scheduled. Owner approved the Sully film on 28 Dec 2026 ("Sully, approved. Please proceed"); the final title and slot below are proposals.
+Title (proposed): Chesley Sullenberger : The Hudson River Landing
+Proposed slot: Sat 23 Jan 2027, 08:00 JKT (long). Shorts: A 08:00 JKT (YouTube + TikTok), B 23:00 JKT (YouTube only), same day. Not scheduled.
+
+FILE: sully_long_v1_1080p.mp4, 1920x1080, 30 fps, H.264 + AAC 192k, 78.6 MB, 499.87 s (8:20), decodes clean end to end.
+LOUDNESS (final file, EBU R128): integrated -16.0 LUFS, LRA 4.4 LU, true peak -4.3 dBFS (limit -1.5). Mix chain: voice -16 LUFS, one calm bed (music SOP v3), K gap between narration and bed 10.1 to 16.9 LU per sentence (min 10.1), A-weighted gap up to 21.8 dB.
+CHAPTERS (also in DESCRIPTION.txt): 0:00 Introduction, 0:40 Birds, 2:47 Unable, 4:15 Brace, 5:40 What The Record Shows. Chapter cards are visible. Opening card carries the warning. Two closing cards (7 s + 9 s sources/credits).
+
+MUSIC
+Option A (in the film): "Heart of Nowhere", Kevin MacLeod, CC BY 4.0 (credited in the description).
+Option B (preview only): "Atlantean Twilight", Kevin MacLeod, CC BY 4.0 per the channel catalogue. musicB_preview_40s.mp4 = film seconds 60 to 100 at 1280x720 with option B under the same narration. (Final numbers for B are listed at the bottom of this file.)
+Not verified: the licence on each track's own page, and neither option has been listened to by a human; the loudness and gap numbers are measured only.
+
+STRICT REAL-FOOTAGE SHARE (real moving footage with its own sound or picture; graphics, document stills, chapter/title cards excluded from the "real" count)
+Runtime counted (sum of segments): 497.9 s. Real moving footage 355.8 s. Graphics and document stills 108.7 s. Cards 33.4 s. CVR/transcript overlay graphics 24.1 s (included in the graphics number).
+- Real share of whole runtime (cards and CVR overlays in the denominator): 71.5%.
+- Excluding the CVR/transcript overlays from the denominator: 75.1%.
+- Of non-card runtime: 76.6%.
+Target (70% strict) is met in the first, strictest, reading.
+Real footage used: U.S. Coast Guard VTS camera (Hudson), FAA ATC audio with the Coast Guard picture (picture NOT synchronized, labelled on screen), Smithsonian NASM STEM in 30 clips (passenger Beth McHugh interview, aircraft tour, snarge), Newsweek feather laboratory clip, House hearing video (Sullenberger, Skiles, Harten session), ABC News Radio interview clips. No NTSB animation and no film scenes.
+Removed: the ABC "A_wway" clip, because its picture turns into WNBC-TV / AP Photo material (third party).
+
+REAL-SOUND MOMENTS (11, requirement 4): FAA radio: pilot "Hit birds" call, "return to LaGuardia", "unable"/runway 31, "we're gonna be in the Hudson"; Beth McHugh: snow, "loud boom", check, water, ferry; ABC News Radio: "thrust upon us", "the best".
+
+SOURCES: 14 listed in DESCRIPTION.txt, about 11 to 12 truly distinct items (the CVR transcript is an appendix of the NTSB report; the FAA transcript pages and the Teterboro transcript are separate). This is BELOW the 20-source target. Not padded. Reason: the record is a small set of public documents plus a few archived clips. Flagged for the owner.
+SD WAIVER (owner approved): Coast Guard camera 384x288 and NASA-class 240p clips; they carry the on-screen label.
+
+NARRATION AND TWO-ASR CHECK (Chatterbox Turbo, locked Fraser clone, seed 7; faster-whisper base.en and small.en on the final mix before the later 3-line fix)
+WER base.en 0.126, small.en 0.115; every difference is numerals vs words ("1549" for "fifteen forty-nine") plus "chill/windshield", "leftover wing" in base.en only.
+Names: Sullenberger, Skiles, Teterboro, LaGuardia, Charlotte, Hudson pass in small.en (base.en hears "Sellenberger", "Schiles", "Tedderboro" in some lines; one model passing is the project's bar). "Harten" came out as "Harden/Hardin/Carton/Carden" in both models, so lines S07b, S08 and S19 were reworded to "He", "The controller", "The controller" and re-recorded; S07 keeps "Patrick Harten" (heard as "Hardin", phonetically the same). The three reworded lines were not re-run through ASR (they contain no name).
+Narration claim kept to the record: Beth McHugh water temperature avoided; contested points framed as "what the record shows".
+
+CLIP CAPTIONS: radio clips captioned by the channel (FAA from the FAA transcript, Beth/ABC from ASR then hand-checked, "Skiles" fixed). The House hearing video is silent in the film (its audio was unintelligible to ASR); it appears as picture under narration.
+
+OPEN ITEMS
+1. Source count 14 listed / about 11-12 distinct (target 20, not padded).
+2. Title and slot are proposals; thumbnail hook must be re-made if the title changes.
+3. Thumbnail photo: supplied by the owner, photographer and licence unknown (credited as such).
+4. Music licences/ear check as above.
+5. Coast Guard picture under the FAA audio is a different camera moment from the radio (not synchronized); labelled.
+6. Shorts real-footage share is lower than the long (A about 56%, B about 38%); the brief sets no Shorts threshold.

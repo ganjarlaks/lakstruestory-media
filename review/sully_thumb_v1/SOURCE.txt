@@ -1,0 +1,4 @@
+Thumbnail sully_thumb_v1.jpg (1920x1080)
+Image: colour photo of Chesley Sullenberger (assets/story_photos/chesley_sullenberger.jpg), supplied by the channel owner. Photographer/agency and licence are not known; none is claimed. Converted to greyscale; typography and layout per the LTS long-thumbnail standard (tools/make_long_thumb.py, template unchanged).
+Credit line (also in the long's DESCRIPTION.txt): see the Credits section of DESCRIPTION.txt.
+Title is the proposed one ("Chesley Sullenberger : The Hudson River Landing"); the owner approved "Sully" on 28 Dec 2026 without naming a final title. If the title changes, check the hook line on the thumbnail.
