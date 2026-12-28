@@ -1,0 +1,8 @@
+Maradona Shorts v2 - 28 Dec 2026. Nothing uploaded or scheduled. A = 08:00 YouTube + TikTok, B = 23:00 YouTube only, per the brief.
+Title (same as the long; proposed): Diego Maradona : The Hand Of God.
+Short A 27.61 s, -16.2 LUFS, TP -4.7 dBFS. Short B 25.19 s, -16.0 LUFS, TP -4.7 dBFS. Both <=30 s, 1080x1920.
+Template: no opening card, real-sound hook on frame 0 (A: BBC live commentary of the first goal, 9.0 s, "Maradona handled it in. And fortune has turned sour on England."; B: Argentine radio call, Victor Hugo Morales, 5.4 s, captions translated by the channel), burned caption, footer "A TRUE STORY" + title, 3.4 s closing card, following the last shot directly (the v1 0.35 s black gap is gone: blackdetect finds none; the hook segment now carries its gap so picture and speech stay in sync) with the voiced line "Watch the full video at our channel." (card text: "Full video at our channel").
+Strict real moving footage (denominator = full runtime): A 24.2 s of 27.6 s = 88%; B 21.8 s of 25.2 s = 87%. The rest is the closing card. No graphics, no stills, no modern B-roll.
+Music: "Rising Tide" Kevin MacLeod, CC BY 4.0, same recipe as the long. Narration: locked Fraser clone.
+Caveats: A and B reuse source items of the long (different windows). Music not human-listened; not human-reviewed.
+Logo clean-up: every Short frame viewed (~1 per 1.5 s). NOS logo (A) and ATC/watermark (B hook) removed by the same crops as the long. Remaining: BBC scorebug 'ARG 1-0 ENG' (small, in BBC live shots) - flagged.
