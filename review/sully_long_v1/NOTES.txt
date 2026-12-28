@@ -39,3 +39,5 @@ OPEN ITEMS
 4. Music licences/ear check as above.
 5. Coast Guard picture under the FAA audio is a different camera moment from the radio (not synchronized); labelled.
 6. Shorts real-footage share is lower than the long (A about 56%, B about 38%); the brief sets no Shorts threshold.
+
+OPTION B NUMBERS (Atlantean Twilight, same narration, same pre-gain 2.4 dB): full-length mix I -15.9 LUFS, LRA 4.6 LU, TP -1.6 dBFS; K gap narration-to-bed 9.8 to 28.0 LU (min 9.8, slightly under the ~10-12 LU target in one sentence; the bed is quieter overall than A, max A-weighted gap 29.1 dB). The preview file (film 60-100 s, 1280x720, AAC) measures -16.1 LUFS, TP -1.5 dBFS (right at the limit after AAC encoding). Not human-listened.
