@@ -26,3 +26,5 @@ OPEN ITEMS / HONEST LIMITS
 - Music tracks not listened to by a human; licence statement per track not page-verified.
 - Facts that rest on one report: Xi Jinping's decision on the Ant listing is reported (WSJ) and framed in the film as "no public confirmation"; Ma's location after the speech is "reportedly in Japan".
 Option B preview (Floating Cities, same recipe): K gap 12.2 LU, A gap 15.4 dB, mix -16.1 LUFS; preview = film seconds 60 to 100, 1280x720.
+
+ADDED 28 Dec (after Shorts QA): the long film HOOK clip (Bloomberg 71.8-85.4 s) shows interviewer/graphic tiles in its first ~8 s before Ma is on screen in close-up (~79.5 s); the Shorts use the clean close-up window instead. Not re-cut in the long (v1 as delivered).
