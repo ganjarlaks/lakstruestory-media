@@ -1,0 +1,4 @@
+Thumbnail LTS_jackma_long_thumb_v1.jpg (1920x1080)
+Image: colour photo of Jack Ma speaking at a podium (assets/story_photos/jack_ma.jpg, 2240x1495), supplied by the channel owner on 27 Dec 2026. Photographer/agency and licence are not known; none is claimed. Converted to greyscale, cropped to the face and upper body (crop 380,0,1480,1100); typography Poppins Bold; layout per the LTS long-thumbnail standard (tools/make_long_thumb.py, name "Jack Ma", hook "The [Vanishing] / Billionaire").
+Credit line (also in DESCRIPTION.txt): Thumbnail photo: supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Title is still awaiting owner approval; if the title changes, the hook line must be re-made.
