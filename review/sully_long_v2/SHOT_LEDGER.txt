@@ -35,7 +35,7 @@ time in film | what is on screen | source file window | label shown on screen
 3:08.41 | S07b: footage (4.3 s) | House hearing video, witness Harten, window from 2900 s of the original from 13.0 s | House Aviation Subcommittee hearing, 24 February 2009
 3:12.69 | S07b: footage (4.3 s) | House hearing video, witness Harten, window from 2900 s of the original from 18.5 s | House Aviation Subcommittee hearing, 24 February 2009
 3:17.37 | REAL-SOUND CLIP ATC3 (7.8 s) | picture U.S. Coast Guard VTS camera (same item), river only from 19.5 s; audio: FAA New York TRACON mp3 from 59.2 s (faa.gov/data_research/accident_incident/2009-01-15) | FAA radio audio, 15 Jan 2009. Coast Guard camera, not synchronized
-3:25.57 | S08: graphic/document dk_faa5 (4.8 s) | made by the channel from NTSB/FAA/House text | in-frame source line
+3:25.57 | S08: graphic/document dk_faa5 (4.9 s) | made by the channel from NTSB/FAA/House text | in-frame source line
 3:30.83 | REAL-SOUND CLIP ATC4 (15.2 s) | picture U.S. Coast Guard VTS camera (same item), river only from 27.8 s; audio: FAA New York TRACON mp3 from 108.4 s (faa.gov/data_research/accident_incident/2009-01-15) | FAA radio audio, 15 Jan 2009. Coast Guard camera, not synchronized
 3:46.43 | S09: footage (4.1 s) | House hearing video, witness Skiles, window from 2560 s of the original from 13.0 s | House Aviation Subcommittee hearing, 24 February 2009
 3:50.53 | S09: footage (4.1 s) | House hearing video, witness Skiles, window from 2560 s of the original from 18.5 s | House Aviation Subcommittee hearing, 24 February 2009
@@ -73,11 +73,11 @@ time in film | what is on screen | source file window | label shown on screen
 6:39.20 | S16: footage (3.5 s) | Smithsonian STEM in 30: What Is Snarge (archive.org What_Is_Snarge_and_Why_Do_Scientists_Want_It) from 28.0 s | Smithsonian STEM in 30: “What Is Snarge”
 6:42.67 | S17: footage (7.4 s) | House hearing video 24 Feb 2009 (archive.org house.hbs.blur.11-J), witness Sullenberger, window from 2200 s of the original from 29.5 s | House Aviation Subcommittee hearing, 24 February 2009
 6:50.03 | S17: graphic/document q1 (6.0 s) | made by the channel from NTSB/FAA/House text | in-frame source line
-6:56.03 | S17b: graphic/document q2 (6.4 s) | made by the channel from NTSB/FAA/House text | in-frame source line
-7:04.33 | S18: footage (4.7 s) | ABC News Radio interview (Sullenberger / Katersky) from 0.0 s | ABC News Radio interview with Capt. Sullenberger, 2009
-7:09.43 | REAL-SOUND CLIP A_hero (17.7 s) | picture ABC News Radio interview (Sullenberger) from 2.8 s; audio: same source | ABC News Radio interview with Capt. Sullenberger, 2009
-7:27.53 | S18b: footage (3.3 s) | ABC News Radio interview (Sullenberger / Katersky) from 4.0 s | ABC News Radio interview with Capt. Sullenberger, 2009
-7:31.20 | REAL-SOUND CLIP A_best (12.8 s) | picture ABC News Radio interview (Sullenberger) from 1.4 s; audio: same source | ABC News Radio interview with Capt. Sullenberger, 2009
+6:56.03 | S17b: graphic/document q2 (8.3 s) | made by the channel from NTSB/FAA/House text | in-frame source line
+7:04.33 | S18: footage (4.7 s) | U.S. Coast Guard VTS camera (archive.org wikimedia-org-Flight1549CrashAndRescue) from 380.0 s | U.S. Coast Guard camera, 15 January 2009 (clock not synchronized)
+7:09.43 | REAL-SOUND CLIP A_hero (17.7 s) | picture U.S. Coast Guard VTS camera (same item), river only from 335.0 s; audio only: ABC News Radio interview with Capt. Sullenberger from 2.8 s (archive.org item ABCNewsRadio-MiracleOnTheHudsonPilotTalksWithABCNewsRadio827; its own picture, which carries ABC logos, is NOT used) | ABC News Radio audio, 2009. Coast Guard camera, not synchronized
+7:27.53 | S18b: footage (3.3 s) | U.S. Coast Guard VTS camera (archive.org wikimedia-org-Flight1549CrashAndRescue) from 420.0 s | U.S. Coast Guard camera, 15 January 2009 (clock not synchronized)
+7:31.20 | REAL-SOUND CLIP A_best (12.8 s) | picture U.S. Coast Guard VTS camera (same item), river only from 360.0 s; audio only: ABC News Radio interview with Capt. Sullenberger from 1.4 s (archive.org item ABCNewsRadio-MiracleOnTheHudsonPilotTalksWithABCNewsRadio827; its own picture, which carries ABC logos, is NOT used) | ABC News Radio audio, 2009. Coast Guard camera, not synchronized
 7:44.40 | S19: footage (3.0 s) | House hearing video, witness Harten, window from 2900 s of the original from 35.0 s | House Aviation Subcommittee hearing, 24 February 2009
 7:47.40 | S19: graphic/document q4 (5.1 s) | made by the channel from NTSB/FAA/House text | in-frame source line
 7:52.50 | S19: footage (3.0 s) | House hearing video, witness Harten, window from 2900 s of the original from 40.5 s | House Aviation Subcommittee hearing, 24 February 2009
