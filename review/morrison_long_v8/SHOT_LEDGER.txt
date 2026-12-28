@@ -1,4 +1,4 @@
-MORRISON v7 shot ledger (timeline of the final long video, 485.3 s). A = real moving archival footage (counts toward the 70% rule); X = documents, photographs, motion graphics, audio-over-still. Generated from the build script (bm.py), not typed.
+MORRISON v8 shot ledger (timeline of the final long video, 485.3 s). A = real moving archival footage (counts toward the 70% rule); X = documents, photographs, motion graphics, audio-over-still. Generated from the build script (bm.py), not typed.
 0:00.0   7.0s CARD open
 0:07.0  10.3s A REAL-SOUND CLIP R0: picture feast @ 2078.0s, audio hsmith @ 2066.42s (9.5s)
 0:17.3  18.7s NARRATION S01
@@ -74,10 +74,10 @@ MORRISON v7 shot ledger (timeline of the final long video, 485.3 s). A = real mo
 5:32.0   6.0s NARRATION S10c
               6.0s A VIDEO iow @ 900s
 5:38.0  24.8s B-ROLL, music bed only (no narration, no source audio) B5
+              6.2s A VIDEO iow @ 210.0s
               6.2s A VIDEO iow @ 134.5s
-              6.2s A VIDEO iow @ 256.0s
-              6.2s A VIDEO iow @ 1961.5s
-              6.2s A VIDEO iow @ 1840.2s
+              6.2s A VIDEO iow @ 220.0s
+              6.2s A VIDEO iow @ 200.0s
 6:02.8  15.8s NARRATION S11
               5.3s X MOTION GRAPHIC g_verdict
               5.3s A VIDEO hb @ 3449s
