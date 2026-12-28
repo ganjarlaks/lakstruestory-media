@@ -1,0 +1,76 @@
+MORRISON v7 - COPYRIGHT SWAP (28 Dec 2026). Owner approved 28 Dec 16:37 JKT: "Morrison, yes swap to avoid copyrights."
+Built only. NOTHING uploaded, scheduled or deleted on YouTube. The uploaded original (youtu.be/zqjeSl6-DvE) stays as it is until the owner approves this file; the swap must be uploaded before the Thu 31 Dec 08:00 JKT slot.
+Picture/narration/chapters/total length unchanged: 485.333 s, chapters 0:36 / 3:10 / 5:12 / 6:34 / 7:29, close cards 7:51.1 and 7:57.3. Narration not re-recorded. Music = Lightless Dawn x0.85, same recipe as v6 (STANDARD-MUSIC-BED-V3).
+
+STUDIO CLAIMS ON THE v6 UPLOAD AND WHAT REPLACED EACH WINDOW (v6 timeline)
+1  1:39-2:04 Feast of Friends (Mercury Studios/UMG): was hb@3590 Doors concert with Doors sound (R2). NOW 1:38.6-2:02.3: Dick Clark interview July 1967, sync speech (Ray Manzarek on where the band got together, "the West is the best", record success), clark@229.45 + 22.9 s, tag "Dick Clark interview, 1967". Spoken audio only, no music.
+2  2:33-2:57 "Touch Me" (Warner/Rhino): was touch@20 with Doors sound (R3). NOW 2:31.7-2:50.6: same interview, clark@252.6 + 18.1 s (the first album took about a month; "trying to top the first one"). Speech only.
+3  2:54-3:10 "Hello, I Love You" (Warner/Rhino): was hello@10 with Doors sound (R8). NOW 2:50.6-3:10.4: silent b-roll, American Bandstand dance floor 1967 (ab67 @140/160/225), music bed only.
+4  3:20-3:44 Feast of Friends: was feast@840 with Doors sound (R4). NOW 3:20.7-3:43.5: silent Hollywood Bowl 1968 b-roll (hb @1725/1852/2020/3326, windows not used elsewhere), music bed only.
+5  4:41-4:47 Feast of Friends picture (S09 first shot, silent, visual match only): feastp@990 replaced by hb@3196.4 (no feast picture left in S09).
+6  5:38-5:57 "Back Door Man" (Mercury Studios/UMG): was iow@600 with Doors sound (R5). NOW 5:38.0-6:02.8: silent Isle of Wight 1970 b-roll (iow @134.5/256/1961.5/1840.2: festival crowd, road, aerial, stage), music bed only.
+Other Doors recordings elsewhere in the film: none (all other Doors concert/TV shots were already silent, narration over music bed). The four real-sound Doors clips R2-R5/R8 are gone; no Doors recording is audible anywhere in v7. Verified by construction (b-roll blocks are built -an and the dry audio is voice + 6 interview clips) and by the full-film ASR.
+NOT changed (not claimed in Studio, but still Doors/Feast material): R0 (0:07, feast picture@2078 under the Howard Smith interview audio, 10.3 s) and R9 (5:24, feast picture@1378.5 under Howard Smith audio, 7.8 s); S-shots of Feast/Hollywood Bowl/Isle of Wight/Touch Me/Hello video are silent. Residual Content ID risk is VISUAL matching on Feast of Friends (R0, R9) and on the silent concert items. Content ID cannot be pre-tested; only a Studio check after upload shows it.
+
+SHORTS: NOT rebuilt. Short A and B use the Howard Smith interview audio hook over a Feast crop plus silent hb/iow/arte b-roll; they do not contain any of the six claimed windows or any Doors audio (checked against the shot lists). review/morrison_shorts_v7 therefore does not exist; v6 Shorts remain the files to use. Their own Studio claim status (visual Feast match) has not been checked - owner to look in Studio once they are public / scheduled.
+
+MEASURED (file morrison_long_v7_1080p.mp4)
+1920x1080 30 fps h264 + aac, 485.333 s; integrated -16.2 LUFS; true/sample peak -4.5 dBFS (mix wav: -16.2 LUFS, TP -1.9); LRA 10.8; full decode clean.
+Bed vs voice: 13.3 LU (K) / 19.3 dB (A); bed gain -3.11 dB (identical to v6); 10 s A-weighted bed spread 7.4 dB (v6 9.1: fewer muted windows).
+Strict real moving archival footage: 375.3 s = 77.3% of 485.3 s (83.2% of non-card time) - same as v6; 73.6% without R0+R9 (concert film under interview audio recorded elsewhere, disclosed on screen). Stills/documents: 0 items used more than once. Distinct sources: 12 Internet Archive items + 5 FBI pages + 1 LA Times page + 4 motion graphics = 22. Each footage window is used once (no repeated windows).
+Real-sound moments: 6 (R0 Howard Smith 10.3 s, R1 Clark interview 22.8 s, R2' Clark 23.7 s, R3' Clark 18.9 s, R9 Howard Smith 7.8 s, R7 Salli Stevenson 15.5 s); none is a Doors recording.
+ASR (full film, decoded audio vs the v7 dry stem = voice + 6 interview clips; pass = WER_new <= WER_old+0.02, old = v6 file): base.en old 0.1426 new 0.1257 pass; small.en old 0.1716 new 0.0486 pass (v6 was scored against the v6 stem; the new stem contains the Clark speech, which v6's Doors-sound windows could not be transcribed against). No sung lyrics appear in the new transcript scope.
+QA: frame grabs at 7 points in each changed segment (R2', R3', B8, B4, S09, B5) on contact sheets: correct footage, source tags correct ("Dick Clark interview, 1967", "American Bandstand - Top 20 of 1967", "The Doors - Hollywood Bowl, 1968", "The Doors - Isle of Wight Festival, 1970"), no overlays or wrong tags. Chapter card "The Arrests" fades in at the end of B8 as designed.
+
+FLAGS FOR THE OWNER
+1 Three silent b-roll windows (19.8 s, 22.8 s, 24.8 s) with the music bed alone - more of the film is now "music over pictures" than in v6; the bed is unchanged (no swell added).
+2 The last two B5 frames (Isle of Wight stage, iow@1840) are dark. Usable, but a brighter window could replace it (about 40 min rebuild) if the owner prefers.
+3 Same studio shot of Dick Clark with the band appears in R1, R2' and R3' (three consecutive-ish interview clips, different times of the interview; R2'/R3' also show cutaways to close-ups of the band). A superimposed record-chart dissolve (in the source) appears in the last second of R2'.
+4 Dick Clark item uploader and licence: uploader is a private Internet Archive account, no licence stated in metadata (also true of ab67 - uploader private, collection classic_tv_1960s; Hollywood Bowl VHS - uploader greyarchives, collection vhsvault; Isle of Wight - private uploader). None is a rights-holder; nothing is claimed as licensed. The American Bandstand and Dick Clark items are television programmes and are themselves potentially claimable; this cannot be pre-tested.
+5 Content ID cannot be pre-tested. A Studio check after the swap upload is the only proof.
+6 Below 480p (unchanged from v6): Howard Smith still (376x480) and Salli Stevenson still (640x360).
+7 Deviation from process: the Clark/ab67 ASR scan used to pick the sync windows was run niced but outside /tmp/heavy.lock (light, ~12 min of audio); all builds (blocks, chunks, remix, mux, ASR) ran under the lock.
+8 Rejected sources: int70 (stills with third-party captions burned in), pbs 486x360 and fong 640x360 (below 480p), ARTE windows (modern interviews).
+The YouTube originals are untouched and were not deleted.
+
+--- previous notes (v6) ---
+MUSIC REMIX (morrison_long_v6) - 27 Dec 2026
+Only the music bed changed. Picture, narration, real-sound clips and cuts are identical to morrison_long_v5.
+Owner choice: option B = Lightless Dawn; owner level change: -15% amplitude (-1.41 dB).
+Source track: https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3
+Recipe: STANDARD-MUSIC-BED-V3 (-4 dB at 1.5 kHz Q0.5 on the bed; bed = min(15.7 dBA, 12.0 LU under voice) then owner change; renormalised to -16 LUFS, limiter 0.80).
+Measured (file): I -16.1 LUFS, TP -4.5 dBTP, LRA 5.5, duration 485.333 s, decode clean: True.
+Bed vs voice: 13.3 LU (K) / 19.3 dB (A); 10 s A-weighted bed spread 9.1 dB; total bed gain -3.11 dB.
+Full-film ASR (decoded audio vs dry stem; pass = WER_new <= WER_old+0.02): base.en old 0.0697 new 0.0729 pass; small.en old 0.1247 new 0.1166 pass
+Card: on-screen references card re-rendered with the new music credit.
+
+--- previous notes ---
+MORRISON v5 - build notes (fix pass for producer QA of v4 commit c5b4424; nothing uploaded, scheduled or posted; owner has NOT approved the video)
+Title (owner decision): Jim Morrison : The Rock Frontman's Death
+Slot: Thu 31 Dec 2026 - long 08:00, Short A 08:00 (YT+TikTok), Short B 23:00 (YT)
+
+LONG v5: 1920x1080 30fps h264+aac, 485.33 s (unchanged). Measured on the decoded file: -16.0 LUFS integrated, sample peak -4.4 dBFS, full decode clean. Voice/mix untouched, so chapter times are unchanged: 0:36 / 3:10 / 5:12 / 6:34 / 7:29; close cards 7:51.1 and 7:57.3.
+
+CHANGES FROM v4
+1 Modern ARTE interview frames (HIGH): both removed from the long. S11 now uses arte@442.55 (the archival courthouse cut starts at 442.40, the Densmore interview ends before it); S18 uses arte@178.0 for 6.4 s, ending 184.4 s, before the cut at 184.80 where the Jean-Yves Reuzeau interview and its name lower-third begin. Shot lengths unchanged. The ARTE windows were re-checked at 10 fps contact sheets (around 6:13 and 7:43 of the long); no interview frame remains. Windows now counted as archival ARTE: 178.0, 207, 442.55, 452, 459, 466, 630, 900.
+2 Short B: the Densmore frame at ~11 s is gone (arte@466 then arte@442.55); frames viewed at 10 fps from 10.0 to 11.6 s. Short A uses arte@178.0.
+3 No 2 s opening card on the Shorts (not added): the owner's 17 Dec instruction was hook on frame 0, and the owner-praised Smith and Madoff Shorts have none. Parent to confirm; nothing else changed in the Shorts template (real-sound hook on frame 0, caption, footer, 3 s closing card).
+5 Sources: two more real, reachable archive items added, both 480p-class or better: "HWY: An American Pastoral" (1969, 1280x720; Morrison in the desert; shown as illustration and tagged so) and the 1981 documentary "No One Here Gets Out Alive" (682x480; a 1960s TV performance of the Doors; windows chosen to avoid burned-in third-party name captions; tagged). Distinct sources: 12 Internet Archive items + 5 FBI pages + 1 LA Times page + 4 motion graphics = 22 (was 20). Refs card, description (twelve items) and credits updated.
+7 Pere Lachaise: the v4 take is kept; nothing more can be done by machine. A HUMAN EAR-CHECK of the S15 name (~7:11) is still advised.
+8 Shorts closing line: the locked-voice take is level-ridden (80 ms gain steps toward the median of its first 0.5 s) and starts 0.5 s into the closing card. volumedetect on the last 3 s in 0.5 s windows: A -19.2 (ramp-in) / -16.6 / -17.9 dB mean, B -19.1 / -16.5 / -17.7 dB; the voice is within about 1.3 dB over its steady part, a little over the +-1 dB target; the word endings are quieter by design (fade). Shorts: A 27.97 s, B 27.07 s, -16.1 / -16.2 LUFS, sample peak about -4.8 / -4.7 dBFS, decode clean.
+9 Los Angeles Times claims checked against the article text (ProQuest page): the "Rally for Decency" featured Jackie Gleason, Kate Smith and the Miami Drum and Bugle Corps; "Bob Gibson, a spokesman for the group" could give no explanation for the delay; funeral services were reported held in Paris on Thursday 8 July. The crop shown at S07c (dL2) was an unrelated story in v4; it now shows the rally paragraph and the Bob Gibson paragraph, so the picture supports the narration.
+10 Short descriptions: the claim of FBI and LA Times documents is removed (no document is shown in either Short).
+11 Thumbnail SOURCE.txt: now states the frame was converted to greyscale.
+
+STRICT FOOTAGE SHARE (producer method; generated by mk_ledger.py from bm.py): denominator = full runtime 485.3 s. Real moving archival footage 375.3 s = 77.3% (83.2% of non-card time). Not counted: documents/photos 40.8 s; motion graphics 19.5 s; Salli Stevenson audio over a still 15.5 s; cards 34.2 s; modern interview 0 s. Without the 18.1 s of concert film under interview audio recorded elsewhere (R0+R9, disclosed on screen): 357.2 s = 73.6%. The v4 builder figure of 77.3% counted 2.3 s of the Densmore interview inside arte@442 as archival; v4 recomputed was 76.9%. v5 keeps the same 77.3% only because the interview seconds were replaced by archival footage of the same length.
+
+BELOW 480p (not covered by the SD waiver): Howard Smith item (376x480, audio plus a still photo, partly used as a small portrait in S10) and Salli Stevenson item (640x360, audio over a still, 15.5 s). Owner/producer to decide; unchanged from v4.
+
+UNRESOLVED / PARENT TO NOTE
+- Wikimedia: no Wikimedia material is used anywhere; licences were never obtained (Commons unreachable). Nothing claimed.
+- Green name chyrons in the first S03 shot come from the Hollywood Bowl VHS source (credited).
+- Human ear-check of "Pere Lachaise"; owner decision on Shorts without an opening card.
+- Licence of every Internet Archive item is unstated in metadata and is not claimed.
+Counting rules unchanged: moving footage = film/TV/concert/documentary-archive video only; not counted: documents, photographs, graphics, cards, audio over still, modern interviews.
+
+THUMBNAIL (25 Dec 2026): owner supplied the Morrison photo; new thumbnail v6 (greyscale) replaces the earlier one; credit line updated in DESCRIPTION.txt; photographer and licence unknown, none claimed.
