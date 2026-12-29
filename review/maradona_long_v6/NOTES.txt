@@ -1,5 +1,5 @@
 DIEGO MARADONA LONG v6 - NOTES (29 Dec 2026). Replaces the blocked v3 upload (dwuLSgy1wbM). v3-v5 untouched. Not uploaded, not scheduled, nothing deleted.
-Title: Diego Maradona : The Hand Of God (approved). Music "Rising Tide" (approved). Narration, music and script unchanged; the PICTURE was rebuilt and the bed lowered (see below).
+Title: Diego Maradona : The Hand Of God (approved). Music "Rising Tide" (approved); alternative bed B preview: musicB_preview_40s.mp4 (carried over from v3, bed only). Narration, music and script unchanged; the PICTURE was rebuilt and the bed lowered (see below).
 
 WHAT CHANGED vs v5
 - Stills 18.5% -> 7.2%. Photo credits and all source/credit tags removed from the picture (credits are in the description and on the references card).
@@ -7,7 +7,7 @@ WHAT CHANGED vs v5
 - Cards 5.0 s: opening and four chapter cards. Closing card 7.0 s (voiced line is 5.2 s long) and references card 9.0 s (long list) are the only deviations from 5.0 s.
 - References card lists all sources, including the photo sources.
 - No FIFA/BBC match-action footage from the v3 claimed windows: BBC G1/G2/final video, NOS handball/goal clips and the FIFA TV 2018 clip are NOT in the picture. Pictures under the BBC commentary are BBC pre-match footage, 1986 laSexta footage or photos.
-- Music bed lowered: voice-to-bed gap 13.6 LU (v5 12.1) as the producer asked. Final mix -16.0 LUFS, sample peak -5.6 dBFS (measured on the mp4).
+- Music bed lowered: voice-to-bed gap 13.6 LU (v5 12.1) as the producer asked. Final mix -16.0 LUFS, true peak -5.6 dBFS (measured on the mp4).
 
 NUMBERS (denominator = 497.6 s, the full film; computed from the shot plan)
 (a) real moving footage 413.8 s = 83.2%. Of this, visually matching the sentence 198.8 s = 40.0% (same person/place/period/event), partly matching 215.0 s = 43.2% (same match or period but not the moment, e.g. pre-kick-off pictures, or Maradona in another 1986 match; four such shots carry a small on-screen label).
