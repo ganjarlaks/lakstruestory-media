@@ -1,0 +1,28 @@
+Sully long v5, 29 Dec 2026. Nothing uploaded or scheduled. Supersedes v4 (v4 and v3 kept until the owner decides). Fixes the producer QA of v4.
+
+FILE: sully_long_v5_1080p.mp4  1920x1080 30 fps, video 507.467 s / audio 507.466 s (match), -16.1 LUFS integrated, LRA 5.0, peak -4.3 dBFS, 92 MB. Narration and music are the same as v3/v4 (music "Heart of Nowhere"), re-timed to the new card holds.
+
+WHAT CHANGED vs v4
+1. On-screen source tags removed from the whole film (STANDARD.md: no label/source/credit text on scenes). Credits are in DESCRIPTION.txt. Only 6 clips keep one small bottom label, because the picture does not match its audio: HOOK, ATC2, ATC3, ATC4 ("Picture: reconstruction based on NTSB data", real FAA radio over a graphic) and A_hero, A_best ("Audio: ABC News Radio. Picture: Coast Guard camera"). The source line under the quote cards and document cards is also gone.
+2. Card holds: opening card 5.0 s and each chapter card 5.0 s (v4: 7.0 s and 2.6 s). Chapters moved: 0:38 / 2:47 / 4:18 / 5:45 (description updated).
+3. Replaced weak or unneeded graphics: flight-hours chart (now House hearing footage of Capt. Skiles), engine gauges (now NTSB engine figure, then Smithsonian engine-inspection footage), ferries timeline (now Coast Guard camera footage), vests pictogram (now NTSB Figure 2 photo, slow pan), water-temperature graphic (NTSB photo, slow zoom), the three House-hearing quote cards (now the hearing footage itself), the 4.7 s waveform card (S18, now hearing footage), Newsweek paperwork under "feather laboratory" (now Smithsonian footage of the feather cabinet), museum footage under "recovered from the river" (now the Smithsonian clip of the aircraft being lifted from the Hudson). The Newsweek clip is no longer used at all, so it is out of the references card and the description.
+4. v4 NOTES said all three waveform cards were replaced; that was wrong (the S18 card remained). v5 has no waveform card.
+
+REAL NUMBERS (approximate, from the build plan, +/-1 s), of 507.5 s
+- Real moving footage where the picture matches the line or is the real audio: about 218 s = 43%
+- Real footage that only partly matches (ABC News Radio audio over Coast Guard camera, labelled): about 30 s = 6%
+- NTSB photo/figure stills with slow zoom: about 19 s = 4%
+- Motion graphics: about 138 s = 27% (maps, simulator grid, touchdown side view, altitude-time chart, and about 44 s of reconstruction maps under real FAA radio audio, labelled)
+- NTSB/transcript document and quote cards: about 61 s = 12%
+- Title cards (opening, 4 chapters, 2 closers): about 41 s = 8%
+So real moving footage + stills is about 47% (v4: 42.7%). This is below the 70% standard and the material held cannot reach it: the real footage that exists for this story is the Coast Guard camera (about 8 minutes), three 90-second House hearing excerpts, the Smithsonian clips (museum tour 9.8 min, snarge 3.4 min, short passenger clips) and the ATC/ABC audio. Wikimedia and Flickr returned HTTP 429 all day (not circumvented), so no new news photographs were available. The remaining graphics are the routes, runways, timings and test grids that no photograph can show. Nothing was padded to reach a number.
+Weak matches that remain: "bound for Charlotte" (S02) is over Smithsonian footage of the actual aircraft in the museum, not a route picture; hearing footage runs under lines about the hearing and the crew.
+
+SOURCES: 11 distinct sources actually used from 6 publishers (NTSB, House/GPO, FAA, U.S. Coast Guard, Smithsonian [3 items], ABC News Radio). The v4 description listed 13 items and counted the NTSB report twice; the list is now 11. This is below the 20-source standard for a long film; no source was added only to hit a count.
+PHOTO RIGHTS: NTSB Figure 2 prints no photographer or agency credit (the report caption only reads "A photograph showing the airplane occupants on the wings and in the slide/rafts after the evacuation"). I could not confirm one from the report or the NTSB page. The description says so plainly. It is a U.S. government report, but the report can carry third-party photos, so rights are not confirmed. OPEN for the owner.
+THUMBNAIL photo: not part of this package. Its photographer and licence are still unknown (Commons portrait was blocked by HTTP 429); the "not known" line was removed from the description because the thumbnail is not in the video. The owner decision on the thumbnail remains open.
+
+MUSIC: A "Heart of Nowhere" (in the film). B preview "Atlantean Twilight" NOT built yet: the heavy lock is yielded to Maradona v6 and Jack Ma v6 this evening (owner priority). It will be built at TP <= -1.5 dBFS afterwards. Kevin MacLeod, CC BY 4.0. Not verified by human listening.
+CHECKED: durations match; loudness measured; frames sampled at every chapter card, the replaced spans and the end cards. Not checked by a human viewer.
+OWNER RULE 29 Dec 18:21 (stills + document stills at most 10% of runtime): v5 does NOT meet it yet. Photo stills about 19 s (3.8%) + NTSB page/transcript cards about 54 s (10.7%) = about 73 s = 14.4% (plus quote/table cards 7.8 s = 1.5%, total 15.9%). To get under 10% about 25-30 s of page cards must become real footage or be cut; the hearing excerpts (3 x 90 s) are already heavily used, so the honest result of a v6 may be 70% footage unreachable and the cap met by trimming cards (shorter holds) rather than by new footage. v6 not rendered: it needs about 1 h of heavy-lock time, yielded to Maradona/Jack Ma.
+OPEN: owner decision on accepting about 47% real picture; music A/B; NTSB Figure 2 rights; whether the 'bound for Charlotte' line should get a map instead.

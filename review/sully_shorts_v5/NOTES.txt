@@ -1,0 +1,36 @@
+Sully Shorts v5, 29 Dec 2026. Nothing uploaded or scheduled. Supersedes v4 (kept). Fixes the producer QA of v4.
+Both: 1080x1920 30 fps, -16.2 LUFS integrated, true peak -4.7/-4.8 dBFS. A: video 24.17 s / audio 24.16 s. B: video 25.33 s / audio 25.34 s (match). Hook on frame 0, no opening card (footer "A TRUE STORY" + title on every frame before the closing card; see question below). Closing card 3.4 s, voiced "Watch the full video at our channel", title on two lines (break after the colon).
+
+CHANGES
+- Source tags removed. Kept one small label over the picture ONLY where the picture does not match the radio audio: A hook ("Radio audio, 2009. Pictures: archive footage"), B hook ("...Picture: NTSB photo, after landing"), B controller line ("...Picture: Coast Guard, after landing"). The credits are in the descriptions.
+- Closing voice: the locked take assets/shorts_v5/vo_locked_closing.wav (not the old flat-closing take), level-flattened. Measured in the final files over 0.5 s windows (hop 0.25 s): from the second window on it holds within 1.0 dB in A and 1.3 dB in B; the first window is about 1.5-2.5 dB lower because of the onset. The last word is no longer lower than the rest.
+- Pictures fill the 1080x1344 area (crop to fill, no small strip over blur) except the transcript page, which is fitted so the text stays readable.
+
+SHORT A (24.2 s): rebuilt, no graphics, no cards before the closing card.
+ 0.0  real radio call "Hit birds. We lost thrust in both engines..." over Smithsonian footage: Canada goose, engine fan, then the Coast Guard camera (labelled)
+ 7.3  "Three minutes and thirty-three seconds later, the airliner was floating in the Hudson River." over a photo-in-video of the aircraft afloat and the Coast Guard camera
+12.3  "The report concludes that each engine swallowed at least two Canada geese, about eight pounds each." over the engine-inspection footage and the museum engine
+17.9  "The last words on the cockpit recorder are: 'We're gonna brace.'" over House hearing footage (a witness, not the captain: no cockpit footage is held)
+20.8  closing card
+ Picture: about 20.8 s real moving footage (86% of the video), 3.4 s closing card (14%). Stills 0, graphics 0, document cards 0.
+ Sources: FAA ATC audio, Smithsonian STEM in 30 (snarge, museum), Coast Guard camera, House hearing video: 4 sources.
+
+SHORT B (25.3 s): different hook, lines and footage from A.
+ 0.0  real radio "We're gonna be in the Hudson." over the NTSB Figure 2 photo, slow pan (no static first frame; the photo shows the aircraft after landing, labelled)
+ 2.7  real controller line "I'm sorry, say again, Cactus." (real sound, replaces the synthetic ticks) over Coast Guard footage (labelled)
+ 4.7  "From the captain's words about the Hudson to touchdown was one minute and fifteen seconds." over Coast Guard footage
+ 9.7  "Twenty-two seconds before touchdown... any ideas?" over House hearing footage of Capt. Sullenberger then First Officer Skiles (v4 had a 6.4 s flat stretch; now two cuts)
+15.2  "The answer is two words." over the NTSB cockpit voice recorder page with "got any ideas?" highlighted, then "ACTUALLY NOT." reveal
+19.0  "All one hundred fifty-five people aboard survived." over the ferry camera footage from the Smithsonian passenger video
+21.9  closing card
+ Picture: about 15.9 s real moving footage (63%), 2.7 s NTSB photo still (11%), about 3.3 s transcript-page stills (13%), 3.4 s closing card (13%). No motion graphics.
+ Sources: FAA ATC audio, NTSB report (photo, CVR page), Coast Guard camera, House hearing video, Smithsonian STEM in 30: 5 sources.
+ The low boom at the reveal is a synthetic sound effect made by the channel (the clock ticks are gone). Not verified by human listening.
+
+FLAGS
+- Hearing footage under "The last words on the cockpit recorder" (A) is a weak match; no cockpit footage is held.
+- Coast Guard footage under radio lines from before the landing shows the aircraft afloat (after landing): labelled where it carries real audio.
+- NTSB Figure 2 prints no photographer credit; rights not confirmed.
+- Short A and B share no clip window and no line. The Shorts may share material with their own long film (SOP).
+QUESTION for the owner/coordinator: SHORTS_TEMPLATE_v5_LOCKED.md still says a 2.0 s opening card at frame 0; the standing rule used here is "no opening card, hook on frame 0, footer on every frame". I could not verify the later rule from the files. Say if you want the 2.0 s card back (it would add 2 s: A 26.2 s, B 27.3 s, both under 30 s).
+MUSIC: "Heart of Nowhere", Kevin MacLeod, CC BY 4.0 (credited in both descriptions).

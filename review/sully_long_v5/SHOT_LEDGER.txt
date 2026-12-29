@@ -1,0 +1,74 @@
+SULLY LONG v5 SHOT LEDGER (times are block-relative approximations, +/-0.3 s). kind: FOOTAGE=real moving picture, STILL=NTSB report photo/figure (slow zoom/pan), DOC=NTSB/transcript page card, GFX=map/chart (routes, timings, numbers no photo can show), CARD=title card
+
+0:00.00  CARD   open  5.0s
+0:05.00  CLIP   HOOK  12.9s  GFX (reconstruction map, labelled)
+0:17.70  S01     7.6s  GFX      map1
+0:25.28  S01     5.1s  FOOTAGE  U.S. Coast Guard VTS camera @52s
+0:30.41  S01     3.4s  FOOTAGE  U.S. Coast Guard VTS camera @200s
+0:33.57  S01b    4.7s  GFX      markers
+0:38.07  CARD   ch1  5.0s
+0:43.07  S02     7.3s  FOOTAGE  Smithsonian STEM in 30: aircraft at museum @238s
+0:50.41  S02     3.7s  FOOTAGE  House hearing video (Sullenberger) @2.0s
+0:53.93  S03     6.6s  FOOTAGE  House hearing video (Sullenberger) @7.5s
+1:00.55  S03     4.0s  FOOTAGE  House hearing video (Skiles) @2.0s
+1:04.40  S03b    6.5s  FOOTAGE  House hearing video (Skiles) @7.5s
+1:10.94  S03b    5.3s  FOOTAGE  House hearing video (Skiles) @13.0s
+1:16.03  S04a    2.6s  FOOTAGE  U.S. Coast Guard VTS camera @5s
+1:18.65  S04a    2.8s  FOOTAGE  Smithsonian STEM in 30: passenger interview @0.5s
+1:21.30  CLIP   B_snow  14.1s  FOOTAGE BETH_snow @1.8  [real audio clip]
+1:35.20  S04     4.3s  GFX      takeoff
+1:39.46  S04     6.4s  GFX      strike
+1:45.70  S05     5.6s  DOC      dk_cvr0
+1:51.07  CLIP   B_boom  10.8s  FOOTAGE BETH_boom @3.4  [real audio clip]
+2:01.67  S05b    5.7s  STILL    NTSB report engine figure
+2:07.37  S05b    5.7s  FOOTAGE  Smithsonian STEM in 30: What Is Snarge @108s
+2:12.83  S06     7.6s  FOOTAGE  Smithsonian STEM in 30: What Is Snarge @36s
+2:20.45  S06    10.8s  FOOTAGE  Smithsonian STEM in 30: What Is Snarge @68s
+2:31.07  S06b    6.5s  GFX      qrh
+2:37.40  CLIP   B_check  10.0s  FOOTAGE BETH_check @1.7  [real audio clip]
+2:47.20  CARD   ch2  5.0s
+2:52.20  S07     6.2s  FOOTAGE  House hearing video (witness) @2.0s
+2:58.42  S07     2.6s  GFX      atc2
+3:00.83  CLIP   ATC2  6.3s  GFX (reconstruction map, labelled)
+3:06.93  S07b   13.0s  GFX      offers
+3:19.77  CLIP   ATC3  8.8s  GFX (reconstruction map, labelled)
+3:28.37  S08     5.1s  GFX      teb
+3:33.23  CLIP   ATC4  16.2s  GFX (reconstruction map, labelled)
+3:49.23  S09    14.4s  GFX      t75
+4:03.43  S09b    8.9s  DOC      dk_irrev
+4:12.37  S09b    5.8s  GFX      return
+4:17.93  CARD   ch3  5.0s
+4:22.93  S10     6.9s  DOC      dk_cvr1
+4:29.63  S11     7.3s  GFX      touch
+4:36.93  S11     4.1s  DOC      q5
+4:40.87  S12     4.1s  FOOTAGE  Smithsonian STEM in 30: aircraft at museum @266s
+4:45.01  S12     3.0s  FOOTAGE  Smithsonian STEM in 30: aircraft at museum @104.5s
+4:47.83  CLIP   B_water  14.0s  FOOTAGE BETH_water @5.5  [real audio clip]
+5:01.63  S12b    3.6s  FOOTAGE  U.S. Coast Guard VTS camera @205s
+5:05.25  S12b    4.5s  STILL    NTSB report Figure 2 photo (aircraft afloat)
+5:09.53  S13     8.1s  FOOTAGE  U.S. Coast Guard VTS camera @240s
+5:17.68  S13     3.6s  FOOTAGE  U.S. Coast Guard VTS camera @300s
+5:21.03  S13b    3.4s  FOOTAGE  U.S. Coast Guard VTS camera @229.5s
+5:24.20  CLIP   B_ferry  13.9s  FOOTAGE BETH_ferry @3.5  [real audio clip]
+5:37.90  S13c    4.1s  FOOTAGE  U.S. Coast Guard VTS camera @250s
+5:41.96  S13c    3.7s  DOC      s5
+5:45.47  CARD   ch4  5.0s
+5:50.47  S14     5.0s  DOC      dk_sim
+5:55.45  S14     6.6s  GFX      simgrid
+6:01.83  S14b   12.1s  GFX      simgrid
+6:13.73  S15    10.0s  DOC      dk_concl
+6:23.50  S15b   14.0s  DOC      dk_prob
+6:37.33  S16     3.7s  DOC      dk_sum
+6:41.07  S16     9.4s  STILL    NTSB report Figure 2 photo (aircraft afloat)
+6:50.27  S17    13.6s  FOOTAGE  House hearing video (Sullenberger) @29.5s
+7:03.63  S17b    8.5s  FOOTAGE  House hearing video (Sullenberger) @13.0s
+7:11.93  S18     4.9s  FOOTAGE  House hearing video (Sullenberger) @18.5s
+7:16.63  CLIP   A_hero  18.7s  FOOTAGE CGr @335.0  [audio is ABC News Radio, picture is Coast Guard camera: labelled]
+7:35.13  S18b    3.5s  FOOTAGE  House hearing video (Sullenberger) @24.0s
+7:38.40  CLIP   A_best  13.8s  FOOTAGE CGr @360.0  [audio is ABC News Radio, picture is Coast Guard camera: labelled]
+7:52.00  S19    11.3s  FOOTAGE  House hearing video (witness) @35.0s
+8:03.10  S20     2.7s  FOOTAGE  Smithsonian STEM in 30: What Is Snarge @14.0s
+8:05.84  S20     5.5s  FOOTAGE  Smithsonian STEM in 30: aircraft at museum @543.2s
+8:11.34  S20     0.3s  FOOTAGE  Smithsonian STEM in 30: aircraft at museum @555.0s
+8:11.47  CARD   close1  7.0s
+8:18.47  CARD   refs  9.0s
