@@ -1,0 +1,11 @@
+Jack Ma v6 - Sun 3 Jan 2027 08:00 JKT slot. Title: Jack Ma : The Vanishing Billionaire. Runtime 8:10 (490.5 s).
+Fixes vs v5 QA: no burned source tags; Bloomberg/NOS/Reuters/Douyin marks cropped or delogo'd; NOS Dutch subtitles and NOS end-ident frames removed; Reuters FILE tag removed; opening/chapter/closing cards 5.0 s; refs card lists all sources; mild denoise+sharpen, lanczos to 1080p.
+Honest numbers (of 490.5 s):
+ - Stills (photos 20.0 s + document stills 26.3 s) = 46.3 s = 9.4% (cap 10%).
+ - Real moving footage = ~403 s = 82%. Of that, ~95 s is a partial/stand-in visual match (flagged PARTIAL in SHOT_LEDGER), so strictly matched moving footage is ~63%.
+ - Cards 41.0 s = 8.4%. Motion graphics 0 s.
+ - Distinct sources: about 19 (9 moving, 7 documents, 3 Commons photos). Below 20; not padded.
+Known gaps: no real early-life footage of Ma (Hangzhou, teacher years) exists on reachable hosts - chapter 1 uses Davos 2017 interview, NOS and BBC team photo, flagged PARTIAL. Joe Tsai shot (S20b) has a Wall Street Journal conference backdrop in frame (set signage, not an overlay). English captions on NOS/Bloomberg clips are the channel's own.
+Audio: -16.0 LUFS integrated, sample peak -5.6 dBFS; video and audio durations match (490.533 s); full decode clean. Music: Dark Fog (Kevin MacLeod, CC BY 4.0).
+Render note: 44-way xfade was OOM-killed twice; final built via chunked xfade (final_k6c.py), same timeline.
+Shorts v5 (review/jackma_shorts_v5): A 27.0 s, B 27.6 s; hook on frame 0, yellow key words, fast cuts, owner footer, 3.4 s voiced closing card, no opening card; -16.2 / -16.1 LUFS. Short A has zero stills; Short B has one ~2 s document crop. Thumbnail: review/jackma_thumb_v1.

@@ -1,0 +1,98 @@
+SHOT LEDGER v6 (final) (visual-match SOP: every narrated sentence is illustrated by the thing it talks about). Times are block starts in the master. Classes: EARLY = real early-life/early-company material; EVENT = real footage of the event, place or person the sentence names; DOC = the official document or notice itself; STILL = real photo or frame grab from footage already used elsewhere, Ken-Burns, no on-screen text; GFX = motion graphic.
+
+card  open       0.0    5.0
+clip  HOOK       5.0   11.8 | real-sound clip ('BBGh', 78.75, 11.35)
+nar   S01       16.8   16.1 | M BBGb@71.6(3.8s); M BBGb@3.9(4.0s); M BBGb@35.8(4.0s); M BBGb@27.8(4.1s)
+nar   S01b      32.9    5.7 | M BBGb@0.0(3.0s); M NWb@237.0(2.7s)
+card  ch1       38.6    5.0
+nar   S02       43.6   14.1 | STILL st5_wl1(4.4s); M DAV@292.0(5.3s); STILL st5_hnu(4.4s)
+nar   S03       57.6    5.4 | M NWk@55.3(5.4s)
+clip  KFC       63.1   18.8 | real-sound clip ('NWk', 35.0, 18.0)
+nar   S03b      81.9   12.3 | M BBC@0.2(2.8s); M BBCw@5.4(2.8s); PHOTO FND(6.7s)
+nar   S04       94.2   13.2 | M NWb@108.0(3.0s); M NWb@119.0(3.0s); M NWb@124.0(2.2s); M REU@21.0(2.5s); M REU@23.5(2.5s)
+nar   S05      107.4   12.1 | M N5g@98.8(3.5s); M NWb@213.2(3.5s); M SPOTb@54.8(2.8s); M N5g@68.5(2.5s)
+nar   S05b     119.6   10.3 | M NETA@8(3.3s); M SPOTb@41(3.3s); M DAV@529.2(3.6s)
+clip  DBANK    129.8   19.6 | real-sound clip ('DBK', 1022.4, 18.8)
+nar   S06      149.4   12.4 | M REU@28.0(3.1s); M BBGb@55.7(2.5s); M NWb@101.5(3.4s); M N5g@111.3(3.4s)
+card  ch2      161.8    5.0
+nar   S07      166.8   13.1 | M BBGb@18.3(3.3s); DOC dk_prosp(3.2s); DOC dk_offer(3.2s); M BBGb@32.2(3.3s)
+nar   S07b     179.9    7.5 | M N5s@73.6(4.0s); M BBGb@62.4(3.5s)
+nar   S08      187.4   13.8 | M BBGb@16.0(2.3s); M BBGb@21.9(1.7s); M BBGb@13.9(2.0s); M BBGb@5.9(3.9s); M BBGb@9.8(3.9s)
+nar   S08b     201.2    9.4 | M BBGb@51.7(3.8s); M NWb@227.3(5.6s)
+clip  SUMMIT   210.7   18.3 | real-sound clip ('N5s', 78.3, 17.5)
+nar   S09      229.0    4.5 | M NWb@240.0(4.5s)
+clip  FIGHT    233.4   20.5 | real-sound clip ('NWf', 191.7, 19.7)
+card  ch3      253.9    5.0
+nar   S10      258.9   10.7 | DOC dk_csrc1(4.9s); M NWb@246.0(5.8s)
+nar   S11      269.6   13.3 | DOC dk_sse_en(3.4s); M BBGb@39.9(2.1s); M N5b@118.0(3.0s); M BBGb@58.0(3.3s); M BBGb@46.1(1.5s)
+nar   S11b     282.9   10.6 | DOC dk_csrc_refund(3.4s); M N5b@124.0(3.2s); M N5b@107.0(4.0s)
+nar   S12      293.6   12.3 | M NWb@252.0(5.2s); M N5b@130.0(5.0s); M BBGb@23.8(2.0s)
+nar   S13      305.8    8.8 | M BBGb@65.8(4.3s); M BBGb@26.0(2.3s); M BBGb@42.0(2.2s)
+nar   S14      314.7   12.1 | DOC dk_samr(5.0s); M BBGb@43.8(2.3s); M BBGb@69.3(2.3s); M N5b@136.0(2.4s)
+nar   S14b     326.8    9.2 | DOC dk_safe(3.2s); M NWb@105.0(3.6s); M BBGb@47.7(2.4s)
+card  ch4      336.0    5.0
+nar   S15      341.0   12.3 | M N5t@4.0(3.0s); M N5t@16.0(3.0s); M N5t@28.0(3.3s); M N5t@40.0(3.0s)
+nar   S16      353.3    6.5 | M LIFE@38.0(6.5s)
+clip  LIFE     359.8   37.0 | real-sound clip ('LIFE', 1.8, 36.2)
+nar   S16b     396.8    6.6 | M LIFE@44.5(2.4s); M SPOTb@58.0(4.2s)
+nar   S17      403.5    9.0 | M REU@4.0(4.5s); M REU@36.0(4.5s)
+nar   S17b     412.5    5.2 | M REU@12.2(2.6s); M REU@18.2(2.6s)
+nar   S18      417.7   15.4 | M N5g@104.5(3.6s); M NWb@170.0(5.9s); M N5b@48.0(5.9s)
+nar   S19      433.1    6.1 | M SPOTb@0.8(6.1s)
+clip  SPOT     439.2   15.1 | real-sound clip ('SPOT', 7.2, 14.3)
+nar   S20      454.3   13.7 | STILL st5_gh2(4.5s); M N5b@56.0(4.7s); M NWb@177.0(4.5s)
+nar   S20b     468.0    6.5 | M REU@48.0(3.3s); M REU@52.0(3.2s)
+card  close1   474.5    7.0
+card  refs     481.5    9.0
+
+VISUAL-MATCH TABLE: sentence | what the viewer sees | why it matches | class
+[S01.0 @0:16] Bloomberg 2017 interview, tight crop (logo, date tag, lower third and burned captions removed), channel captions | Same person, same interview whose sound just played | EVENT
+[S01.1 @0:16] Bloomberg Bund Summit frames, cropped to remove logo, "SOURCE" tag, date tag, lower third and burned captions | The Shanghai speech the sentence names | EVENT
+[S01.2 @0:16] Bloomberg anchor and Hong Kong exchange frames, cropped (logo and lower third removed) | The halted offering, as reported | EVENT
+[S01b.0 @0:32] Bloomberg Ma portrait at the Bund Summit (cropped, marks removed); NOS Beijing correspondent reporting on the case | The speech and the reporting on the silence that followed (PARTIAL: correspondent footage for "silence") | EVENT
+[S02.0 @0:43] West Lake, Hangzhou (Commons photo, held) | His hometown; no photo of his birth year exists on a reachable host | STILL
+[S02.1 @0:43] Davos 2017 (WEF): Ma himself speaking about his years as a young graduate-teacher ("my pay at that time was ten dollars a month") | Real footage of Ma talking about that period, but filmed decades later; stands in for the exam sentence, which has no picture of its own (PARTIAL) | PARTIAL
+[S02.2 @0:43] Hangzhou Normal University (Commons CC0 photo, held) | The school where he trained as an English teacher (record: Hangzhou Teachers Institute, now this university) | STILL
+[S03.0 @0:57] Davos (WEF via NOS): Ma speaking in the same session where he tells the rejection story | The person telling the story; no footage of the job hunt exists (PARTIAL) | PARTIAL
+[S03.1 @0:57] Real-sound clip: Ma telling the KFC rejection story himself (Davos, via NOS) | "Here is how he tells it" is the clip | EVENT
+[S03b.0 @1:21] BBC 2014: Alibaba lobby; early Alibaba.com marketplace page; then the BBC 2014 photo of the early team including Ma (held) | The company and people of the founding years; the apartment has no known footage (PARTIAL) | PARTIAL
+[S03b.1 @1:21] BBC 2014 team photo of the early Alibaba staff (photo, counted as a still) | The founding group | EARLY
+[S04.0 @1:34] Reuters Alibaba campus and sign; NOS Ant/Alipay building, phone icons, face-pay terminal and QR payment | Company, Taobao and Alipay shown directly | EVENT
+[S05.0 @1:47] NYSE facade with Alibaba banners; trading floor with Alibaba screens; BABA screen dated September 19, 2014 (Reuters file) | The listing day and place | EVENT
+[S05.1 @1:47] Ma with Alibaba executives outside the NYSE among press | Ma at the listing | EVENT
+[S05b.0 @1:59] Ma with Netanyahu (Israeli GPO, March 2017); Ma on stage with Canada's prime minister (Beijing, Reuters file) | Meeting heads of government | EVENT
+[S05b.1 @1:59] Ma speaking at Davos 2017 (WEF) on small businesses | The Davos appearance and the small-business point | EVENT
+[S06.0 @2:29] Reuters: Ma on stage (hologram event); Bloomberg: Ant Group and Alibaba reception; NOS Ant mascot and building | Ma, Alibaba and Ant Group; the 2019 handover itself has no footage here (PARTIAL for the birthday) | EVENT
+[S07.0 @2:46] Bloomberg: Shanghai Bund skyline; Hong Kong exchange flags | The two listing venues | EVENT
+[S07.1 @2:46] Ant prospectus and offering notice, 22 Oct 2020 | The filing itself | DOC
+[S07b.0 @2:59] Bund Summit hall (NOS) and the summit audience of officials (Bloomberg) | Same event and room; Wang Qishan himself is not identifiable in the footage | EVENT
+[S08.0 @3:07] Bloomberg B-roll (Shanghai skyline, Bund bull) cropped | Shanghai, the Bund | EVENT
+[S08.1 @3:07] Bloomberg: summit audience, cropped (no caption) | The audience the sentence names | EVENT
+[S08.2 @3:07] Bloomberg: Ma at the podium, cropped | Ma at the speech (the "pawn-shop" line itself is not on screen as text) | EVENT
+[S08b.0 @3:21] Bloomberg: Ma speaking at the Bund Summit, cropped (no caption) | Ma at the speech | EVENT
+[S08b.1 @3:21] NOS: Bund Summit stage with the translated airport/train-station line, then the real-sound clip | The speech, in his own voice | EVENT
+[S09.0 @3:48] NOS correspondent reporting from Beijing at night | Real news footage about the case; the Reuters report itself is not reachable (PARTIAL) | PARTIAL
+[S10.0 @4:18] CSRC notice of the four-regulator interview, 2 November 2020 | The summons itself | DOC
+[S10.1 @4:18] NOS correspondent in Beijing reporting | Real news footage about the case (PARTIAL: the draft-rules notice is not shown) | PARTIAL
+[S11.0 @4:29] Shanghai Stock Exchange suspension decision, English text, 3 November 2020 | The decision itself | DOC
+[S11.1 @4:29] Bloomberg: Ant HQ with mascot; NOS correspondent; Bloomberg Ant/Alibaba reception | Ant Group, as reported (partial for the Hong Kong half) | EVENT
+[S11b.0 @4:42] CSRC notice on refunds, 5 November 2020 | The regulator's statement itself | DOC
+[S11b.1 @4:42] NOS correspondent reporting on the suspension and refunds | The news report on the event | EVENT
+[S12.0 @4:53] NOS correspondent in Beijing; Bloomberg B-roll (PBOC building, cropped) | News footage standing for the report; the absence of confirmation is told, not shown (PARTIAL) | PARTIAL
+[S13.0 @5:05] Bloomberg analyst on the regulation of big tech; Bloomberg B-roll (cropped) | Analysis of the antitrust/restructuring story | EVENT
+[S14.0 @5:14] SAMR penalty decision, 10 April 2021 | The penalty itself | DOC
+[S14.1 @5:14] Bloomberg Alibaba mascot at campus; Bloomberg analyst; NOS correspondent | The company and commentary | EVENT
+[S14b.0 @5:26] PBOC/SAFE Q&A, 12 April 2021 | The central bank statement itself | DOC
+[S14b.1 @5:26] NOS Ant Group building; Bloomberg B-roll | The company the sentence names | EVENT
+[S15.0 @5:41] NOS studio piece on Ma with archive footage of Ma performing with a guitar at a company party | The NOS report on his absence; no footage of the talent show reachable (PARTIAL) | PARTIAL
+[S16.0 @5:53] NOS: the 20 Jan 2021 video message from Ma to rural teachers (unused 11 s of the same message) | The message itself | EVENT
+[S16b.0 @6:36] NOS: same video message; Reuters Alibaba building | The message (no mention of the crackdown); building for the share rise (PARTIAL) | EVENT
+[S17.0 @6:43] Reuters file: Ma at a press conference; panel event | Ma in the period; no footage of the business-school role or Japan is reachable (PARTIAL) | PARTIAL
+[S17b.0 @6:52] Alibaba headquarters gate and logo wall, Hangzhou (Reuters) | The company he holds no role in; Ma is not in the shot | EVENT
+[S18.0 @6:57] NOS Ant sign; HK analyst on state control of big tech (NOS twice) | The company and commentary on state control; the numbers are narrated (PARTIAL) | PARTIAL
+[S19.0 @7:13] Reuters, March 2023: Ma at the Hangzhou Yungu school, then the real-sound clip | The reappearance itself | EVENT
+[S20.0 @7:34] Great Hall of the People (Commons photo, held) | Place of the meeting | STILL
+[S20.1 @7:34] NOS: analyst on state control (two segments) | Analysts discussing the matter (PARTIAL: "differed" is narrated) | PARTIAL
+[S20b.0 @7:48] Reuters: Alibaba co-founder and chairman Joe Tsai speaking | Alibaba leadership, not Ma himself (PARTIAL) | PARTIAL
+
+TOTALS rows=48 {'EARLY': 1, 'EVENT': 27, 'DOC': 6, 'GFX': 0, 'STILL': 3, 'PARTIAL': 11}
