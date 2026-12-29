@@ -23,3 +23,13 @@ REMAINING FLAGS (tolerated by the brief or minor): BBC live broadcast scorebug '
 
 OPEN ISSUES: (1) [closed: title approved by the owner 28 Dec]; (2) ear check of the music bed and a human watch of the film before upload (not human-reviewed); (3) the harsher real-footage bound above (64.2%); (4) the BBC hook starts on the build-up wide shot and shows the handball replay later in the clip; (5) fact-check the S19 autobiography wording; (6) the opening-card warning now names only the Falklands War footage (funeral footage removed).
 Thumbnail (unchanged, still v1 in review/maradona_thumb_v1): LTS_maradona_long_thumb_v1.jpg, crop 100,0,1500,1400 of assets/story_photos/diego_maradona.jpg, greyscale, template unchanged (tools/make_long_thumb.py, name "Diego|Maradona", hook "The [Hand] Of God"). Photographer/agency and licence not known; none is claimed.
+
+== SCHEDULED 2026-12-29 (owner approved Maradona 29 Dec 11:41 JKT) ==
+Title: Diego Maradona : The Hand Of God (music option A Rising Tide)
+Long   dwuLSgy1wbM  https://youtu.be/dwuLSgy1wbM            Mon 4 Jan 2027 08:00 JKT (YouTube)
+Short A 97vaSbf_tdM https://youtube.com/shorts/97vaSbf_tdM   Mon 4 Jan 2027 08:00 JKT (YouTube) + TikTok via Buffer post 6b33452e7ea0379e221991fc
+Short B liedcYsXgLM https://youtube.com/shorts/liedcYsXgLM   Mon 4 Jan 2027 23:00 JKT (YouTube only)
+Settings: AI disclosure Yes, not made for kids, paid promotion No, category Education.
+Content ID: Shorts A and B = no claims found. LONG = BLOCKED globally by two FIFA Copyright-Visual claims
+ (claim 1 "World Cup Rematch: Argentina 2-1 England | Legendary Maradona Show (1986)" at 0:07-0:48, 3:06-3:52, 4:12-4:17, 4:28-4:58, 6:20-6:27;
+  claim 2 "ALL-TIME Best Celebrations In World Cup History" at 4:28-4:58, 5:55-6:18). Not a strike. OWNER DECISION: edit claimed windows or dispute. No action taken.
