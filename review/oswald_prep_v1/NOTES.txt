@@ -1,0 +1,4 @@
+Gate failed 29 Dec 2026. No render, no upload, no scheduling. Work folder /home/claude/work_oswald removed after commit.
+Thumbnail built with tools/make_long_thumb.py (name "Lee Harvey|Oswald", hook "Shot On [Live TV]", crop 130,40,870,780). Photo credit in review/oswald_thumb_v1/SOURCE.txt.
+Studio settings if built: AI disclosure Yes, not made for kids, paid promotion No, category Education.
+Open decisions: see GATE-REPORT.md options 1-4.

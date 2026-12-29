@@ -1,0 +1,2 @@
+Photo: Dallas Police booking photograph of Lee Harvey Oswald, 23 Nov 1963 (placard 54018), supplied by the channel owner as assets/story_photos/lee_harvey_oswald.jpg; photographer/agency and licence not known; converted to greyscale. (A US local-government booking photo of 1963 that was reproduced in the Warren Commission record.)
+Template: tools/make_long_thumb.py, standard LTS long thumbnail.
