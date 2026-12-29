@@ -1,0 +1,1 @@
+No shot ledger: no render. See GATE-REPORT.txt.

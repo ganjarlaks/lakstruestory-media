@@ -1,0 +1,33 @@
+JANET JACKSON : THE SUPER BOWL CONTROVERSY  -  FOOTAGE / RIGHTS GATE, 29 Dec 2026
+RESULT: FAIL. No render. Script and thumbnail delivered only.
+
+WHY
+The film's real moving footage is reachable (archive.org, ranged reads), but almost all of it is broadcaster material with high Content ID / claim risk, and the only low-risk footage is too small a share to carry the film.
+
+Footage found, with risk
+- Super Bowl XXXVIII halftime (archive.org "superbowl2004", CBS HD recording, 854x480): CBS/NFL/MTV. HIGH risk. Also carries a CBS bug and an AOL sponsor badge. The exposure frame was located by word-timed ASR (about 8349.5 s of part 1) and would be excluded.
+- Entertainment Tonight 2004 special (archive.org, 960x540): Paramount/CBS. HIGH risk. Burned-in ET logo. Contains Janet's video statement, Timberlake's backstage comments, her 1983 interview. ET also shows the exposure moment around 57-62 s of its career segment, which would need exclusion.
+- ABC Good Morning America 31 Mar 2004 (archive.org, 598x448): ABC. HIGH risk. ABC logo, LIVE bug, news ticker.
+- Design of a Decade 1995 music videos (archive.org, 640x480), MTV ICON 2001, ET 1986: label/network music-video and TV content. HIGH risk.
+- C-SPAN House Energy and Commerce hearing, 11 Feb 2004 (archive.org, 640x480, CC0 licence metadata, description says non-commercial use): LOW-MEDIUM risk. Tagliabue, Karmazin and Powell testimony usable, but C-SPAN straps/logo must be cropped, so it plays at about 550x317 effective. Roughly 3 to 4 minutes of usable material.
+- C-SPAN CBS v. FCC oral arguments 2007 and 2010: stills with heavy overlays, audio only.
+- Primary documents (FCC NAL 04-209, Third Circuit opinions 2008 and 2011, PL 109-235, Supreme Court docket 11-698): public record, usable as our own labelled document animations. These count as graphics, not real footage.
+- Not reachable or not allowed: TV-news items on archive.org (401), YouTube/CNN/INA mirrors (must not be used), fcc.gov (403), CourtListener/Justia (403).
+
+NUMBERS (honest)
+- Narration about 5:30; total film about 8:00 including real-sound clips and cards.
+- Strict real footage that is low-risk (C-SPAN hearing only): about 3 to 4 minutes, roughly 40% of the film, and it matches only the hearing sentences (about 4 of 33 narration blocks).
+- If the high-risk network footage were used, real footage would reach about 75-80%, but nearly every minute would be CBS, MTV, Paramount or ABC content.
+- Distinct sources reachable: about 17 including 5 primary documents. Under the 20 target, and most of the footage sources are high risk.
+- Visual match (new 29 Dec SOP) cannot be met for chapter one (childhood, 1980s career) or the halftime itself without network material.
+
+RECOMMENDATION
+Do not render with the network footage. Options for the owner:
+1. Hold the slot (Sat 9 Jan 2027) and swap in a story that passes the gate.
+2. Build a reduced film: C-SPAN hearing footage + document animations + still photos, accepting a lower real-footage share (needs a waiver of the 70% rule).
+3. Take the Content ID risk knowingly (not recommended; the halftime tape is CBS/MTV/NFL).
+
+FACT CHECK STATUS
+Script facts verified against primary documents: nearly 90 million viewers, show began 8:30 pm Eastern and ran about 15 minutes, MTV produced under contract with the NFL, nine-sixteenths of a second, 5-second audio delay with no video delay, 5-minute audio and video delay at the Grammys, more than 542,000 complaints, $550,000 = $27,500 x 20 stations, March 2006 final order, PL 109-235 ($325,000 per violation, signed 15 June 2006), Third Circuit 21 Jul 2008 and 2 Nov 2011 (2 to 1), cert denied 29 Jun 2012 (No. 11-698).
+Framed as reported (secondary sources): NFL chose Jackson in Sept 2003, Viacom airplay blacklist, Grammys invitation withdrawn, Timberlake's 2009 Entertainment Weekly remark, Powell "really unfair", Timberlake apology 12 Feb 2021.
+Unverified: Damita Jo release date ("end of March 2004") and the exact Good Morning America air date (31 Mar 2004, from archive metadata).
