@@ -1,0 +1,9 @@
+JACK MA SHORTS v4 (29 Dec 2026) - redesign after owner feedback "B not attractive enough". NOT uploaded/scheduled.
+A: 23.2 s, -16.2 LUFS, TP -4.3 dBFS, video/audio 23.200/23.200.
+B: 27.55 s, -16.1 LUFS, TP -4.7 dBFS, video 27.567 / audio 27.550 s (0.02 s diff). Both 1080x1920, closing card 3.4 s voiced "Watch the full video at our channel", footer "A TRUE STORY" + title, no opening card.
+
+B redesign: hook on frame 0 (voiced strongest line "The biggest IPO in history never happened." over Ant Group sign, NYSE Alibaba listing, Bund group), then fast cuts (about 1.5-3 s each) between real NOS footage, Bund speech, the Shanghai Stock Exchange suspension notice (document), SSE building photo, big yellow "88 days" stamp, real Jan 2021 clip ("Our respect for teachers has never changed."), yellow key words in captions, cover-crop framing (no small boxed content).
+A sanity check: found Bloomberg burned-in logos/subtitles in the old hook crop - hook crop tightened and the second shot replaced by clean NOS Bund frames. Quote "We always step ahead of the regulators" kept (Bloomberg 2017 interview, logo cropped out in the hook, still tiny label in frame).
+
+Open issues: A's first shot is a tight crop of Bloomberg footage (source's own graphics removed); B's top part uses blurred-fill background for 16:9 footage; B's last-frame check shows video 0.017 s longer than audio; not human-listened; claims unchecked until upload; Content ID risk on NOS/Bloomberg.
+Suggested slots (unchanged): A Sun 3 Jan 08:00 YT+TikTok, B 23:00 YT only.

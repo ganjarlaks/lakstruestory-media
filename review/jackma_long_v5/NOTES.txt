@@ -1,0 +1,26 @@
+JACK MA v5 (long) - revision after owner feedback 29 Dec 2026 14:54
+Slot: Sun 3 Jan 2027 08:00 JKT. Title unchanged: "Jack Ma : The Vanishing Billionaire". Thumbnail unchanged (review/jackma_thumb_v1).
+NOT uploaded, NOT scheduled. Awaiting owner approval.
+
+WHAT CHANGED vs v4
+- All motion graphics replaced by STILL IMAGES (Ken-Burns, source credit bottom-left, yellow key-stamp): 33 still pieces.
+  Stills are places/buildings/documents/NASA ISS photos (Hangzhou, Shanghai, Tokyo, Beijing), Wikimedia Commons (CC) photos of Alibaba/Ant/SSE/HKEX/PBoC/SAMR sites,
+  frames taken from the already-sourced footage, and document scans. Graphics seconds now: 0 (only the opening/closing cards remain).
+- Third-party burned-in logos removed from NOS footage (red NOS logo, NPO icon, SCMP label) by delogo/crop; checked on frames.
+- Narration, timeline, mix unchanged (482.93 s); still blocks replace the graphic blocks one for one.
+
+NUMBERS (see SHOT_LEDGER.txt, visual-match column)
+- Strict moving real footage: 263.8 s of 482.9 s = 54.6 % (122.7 s under narration + 141.1 s real-sound clips).
+- Stills/photos 135.7 s, document stills 50.0 s, graphics 0 s, cards 33.4 s. Footage+stills+docs = ~93 %.
+- Sources: 9 moving-footage items + 10 documents + 17 Commons photos + 4 NASA images (40 distinct items; description lists them grouped).
+- Each still used <= 2 times.
+- Loudness -16.1 LUFS, true peak -5.6 dBFS. Video 482.933 s / audio 482.933 s.
+
+HONEST OPEN ISSUES
+1. No moving footage of Ma's early life exists in reachable sources, so early chapters lean on stills of places/documents.
+2. Rule: no downloaded photos of public figures. No Ma portraits are used; the owner-supplied assets/story_photos/jack_ma.jpg is NOT in the video (thumbnail only).
+3. Partial visual matches (flagged in ledger): S17 business school/Japan, S15.2 talent show, S16b.0, S20.1; Ant/Hangzhou stills are place stand-ins.
+4. Bloomberg hook (0:00-0:41 area) keeps Bloomberg's own logo/burned captions (was in v4). Israel GPO photo carries the GPO watermark. Both are the source's own marks, left as-is; remove if owner objects.
+5. LIFE clip is cropped/letterboxed to remove the NOS logo, so it looks smaller than the rest.
+6. Content ID risk on NOS/Bloomberg/BBC clips (same as v4). Chinese on-screen labels in footage not translated.
+7. Music B preview (musicB_preview_40s_from_v3.mp4) is the same file as in v4; music not human-listened here.
