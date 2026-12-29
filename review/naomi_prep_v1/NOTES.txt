@@ -1,0 +1,4 @@
+Status: gate failed at the full standard (see GATE-REPORT.md). Nothing was voiced or rendered. Thumbnail done (../naomi_thumb_v1).
+Title "Naomi Campbell : The Blood Diamond" awaits approval. It leans on the "blood diamond" label; the film frames everything as testimony and court record and states she was a witness, not a defendant.
+Photo credit: photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Script line 18 is a placeholder pending the verification list in SCRIPT-V1.md. Do not record it as is.

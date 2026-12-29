@@ -1,0 +1,4 @@
+Thumbnail LTS_naomi_long_thumb_v1.jpg (1920x1080)
+Image: assets/story_photos/naomi_campbell.jpg, supplied by the channel owner. Photographer/agency and licence are not known; none is claimed. Converted to greyscale, cropped 480,640,2080,2240 (tools/make_long_thumb.py, name "Naomi|Campbell", hook "The [Blood]|[Diamond]").
+Credit line: Thumbnail: photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Title awaiting owner approval; if it changes, re-make the hook line.
