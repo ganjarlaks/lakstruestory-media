@@ -1,0 +1,1 @@
+Photo: assets/story_photos/christa_mcauliffe.jpg (owner-supplied, commit a3c3d6a). Tool: tools/make_long_thumb.py, template unchanged. name 'Christa|McAuliffe', hook 'The First [Teacher]|[In Space]'.
