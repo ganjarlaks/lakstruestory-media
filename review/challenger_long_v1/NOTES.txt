@@ -5,3 +5,12 @@ WHAT IS NEEDED FROM THE OWNER/COORDINATOR: an explicit OK to download these publ
 THUMBNAIL: no owner photo of McAuliffe exists in assets/story_photos (no christa_mcauliffe*.jpg), and web photos of public figures must not be used: no thumbnail made. Owner must supply a portrait photo.
 OPEN POINTS: title capital "in" (see TITLE.txt); closing-card line wording; Shorts footer/opening-card conflict with SHORTS_TEMPLATE_v5 (owner version kept, as instructed).
 HEAVY STEPS: TTS (Fraser, seed 7) and all renders still need the heavy lock after Maradona v6 / Jack Ma v6; none started.
+
+UPDATE 29 Dec 20:05 (owner approved downloads 19:38; movie clips allowed only from non-blocked, non-mirror sources, small share, Content ID risk to be flagged)
+Downloaded and viewed (contact sheets): 
+ - NASA JSC McAuliffe B-roll reel (583 s): 0:08-1:08 KC-135 zero-G training with Barbara Morgan (silent film); 1:20-7:36 lesson-training with audio (McAuliffe handling lesson props, a NASA trainer, cameras); 7:52-9:36 Space Station Freedom briefing. It has black slate cards at 0:00, 1:12, 7:44 (skip them). No selection ceremony, no launch. Covers Ch2 well.
+ - ChallengerDisaster (NASA, 162 s): pad, liftoff, ascent, breakup, smoke trails, 0:00-2:40; broadcast-style colour, no visible logos.
+ - NARA Reagan address (259 s): first ~10 s carry a "Live / The Oval Office" lower-third (third-party style graphic): start the clip after 0:10 or crop. 
+ - NARA teacher-training films (642 s + 270 s) downloaded, not yet viewed.
+Download of the large viewing copies (VTV-26, NASA documentary, Keel) is slow and restarts on retry (curl --retry): VTV-26 got to 111 MB then restarted. Disk fell to 3.6 GB free (other jobs). Background download b1xz3bgls still running; Keel (250 MB) is low priority and will be deleted if disk stays tight.
+STILL TO DO: view VTV-26 / NASA documentary for Feynman hearing + launch cameras; TTS; cards; cuts; mix; render; Shorts; QA. Heavy steps wait for the lock after Maradona v6 / Jack Ma v6.
