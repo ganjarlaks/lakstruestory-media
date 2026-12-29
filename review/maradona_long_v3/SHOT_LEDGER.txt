@@ -1,0 +1,53 @@
+SHOT LEDGER v2 (from plan_t.py ORDER, sh_plan.json; times are block starts in the master; cross-fades 0.2 s)
+CARD       open         0.0   7.0 |
+CLIP+SOUND HOOK         7.0  18.3 | BBG1 56.9-74.4 | BBC, World Cup Classics, live broadcast, 22 June 1986
+FOOT       S01         25.3  13.6 | BBG1 32.0-38.8 ; BBG1 40.0-46.8
+FOOT       S01b        38.9   9.8 | BBG1 77.5-82.4 ; BBG1 83.0-87.9
+CARD       ch1         48.6   2.6 |
+FOOT       S02         51.2   8.9 | NEIND 26.0-30.4 ; NEIND 150.0-154.4
+CLIP+SOUND POOR        60.1  15.4 | RTVE 218.0-232.6 | RTVE interview with Maradona, 1982
+FOOT       S03         75.5   5.6 | NEIND 54.0-59.6
+CLIP+SOUND BOY         81.1  11.0 | NLIFEB 8.4-18.6 | NOS (Dutch TV), 2020 (captions translated from Dutch)
+FOOT       S03b        92.1   7.0 | NLIFE 47.0-50.5 ; NLIFE 56.0-59.5
+FOOT       S04         99.1   9.7 | GFX m1 6.8s ; NLIFE 65.0-67.9
+FOOT       S05        108.8   4.9 | BBPRE 40.0-44.9
+CARD       ch2        113.6   2.6 |
+FOOT       S06        116.2  12.7 | FKR 66.0-70.5 ; FKR 138.0-142.5 ; FKR 208.0-211.6
+FOOT       S06b       128.9   2.7 | FKR 278.0-280.7
+FOOT       S07        131.6   7.8 | FKR 420.0-423.9 ; FK82 363.0-366.9
+FOOT       S07b       139.4   9.5 | GFX m2 7.0s ; FKR 523.0-525.5
+FOOT       S08        148.9   8.9 | RTVE 150.0-154.4 ; RTVE 190.0-194.4
+FOOT       S09        157.8  11.1 | FK20 14.0-18.6 ; FK20 60.0-63.7 ; NLIFE 112.0-114.8
+CARD       ch3        168.9   2.6 |
+FOOT       S11        171.5   7.7 | BBPRE 100.0-103.8 ; BBPRE 220.0-223.8
+FOOT       S11b       179.2   7.3 | BBPRE 290.0-293.7 ; BBPRE 330.0-333.7
+FOOT       S12        186.5  10.5 | BBG1 14.0-19.3 ; BBG1 21.0-26.3
+FOOT       S12b       197.0   1.7 | NHAND 26.0-27.7
+CLIP+SOUND CALL1      198.8  25.2 | VHM1 44.8-69.2 | Argentine radio call (Victor Hugo Morales), 1986, captions translated
+FOOT       S13        224.0   8.0 | NHAND 22.0-26.0 ; BBG1 48.0-52.0
+FOOT       S13b       231.9   8.7 | NHAND 3.0-7.3 ; NHAND 32.0-36.4
+FOOT       S14        240.6  10.1 | GFX m4 6.6s ; NHAND 52.0-55.5
+FOOT       S14b       250.7   1.5 | NHAND 18.5-20.0
+FOOT       S15        252.3   5.1 | NGOAL 3.0-8.1
+FOOT       S15b       257.4  11.3 | M18 14.0-19.6 ; M18 42.0-47.6
+CLIP+SOUND G2LIVE     268.7  29.8 | BBG2 18.8-47.8 | BBC, World Cup Classics, live broadcast, 22 June 1986
+FOOT       S16        298.5   5.1 | M86 57.0-59.6 ; HER 47.0-49.6
+CLIP+SOUND LINEK      303.6  35.0 | BBCA 0.0-34.2 | BBC Archive: Gary Lineker meets Maradona
+FOOT       S17        338.6   9.7 | GFX m3 6.0s ; BBLIN 0.0-3.7
+FOOT       S17b       348.3   7.1 | BBFIN 8.0-11.6 ; BBFIN 22.0-25.6
+CLIP+SOUND TROPHY     355.4  22.8 | BBFIN 56.0-78.0 | BBC, World Cup Classics, final, 29 June 1986
+CARD       ch4        378.2   2.6 |
+FOOT       S16b       380.8   6.9 | NHAND 11.0-17.9
+FOOT       S18        387.8   5.2 | BBEND 104.0-109.2
+CLIP+SOUND ROBSON     393.0  15.6 | BBEND 118.0-132.8 | BBC, World Cup Classics, live broadcast, 22 June 1986
+CLIP+SOUND KEEGAN     408.6   9.8 | BBEND 222.0-231.0 | BBC, World Cup Classics, live broadcast, 22 June 1986
+FOOT       S19        418.4   7.0 | M2000 240.0-247.0
+FOOT       S19b       425.3   6.7 | BADIA 580.0-586.7
+FOOT       S20        432.0   3.6 | BBEND 2.0-5.6
+FOOT       S20b       435.6   7.0 | GFX m5 5.0s ; BBG2 82.0-84.0
+FOOT       S21        442.6   8.4 | BBEND 56.0-64.4
+FOOT       S22        451.0   5.3 | NEIND 98.0-103.3
+FOOT       S23        456.3   5.1 | NEIND 90.0-92.5 ; NEIND 70.0-72.5
+FOOT       S22b       461.4  12.6 | NEIND 108.0-111.9 ; BBEND 72.0-76.4 ; NEIND 134.0-138.4
+CARD       close1     474.0   7.0 |
+CARD       refs       481.0   9.0 |
