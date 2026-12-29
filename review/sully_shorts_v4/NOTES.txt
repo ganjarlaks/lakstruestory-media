@@ -1,0 +1,14 @@
+Sully Shorts v4, 29 Dec 2026. Nothing uploaded or scheduled.
+SHORT A: unchanged from v3 (26.3 s).
+SHORT B: redesigned after owner feedback "B shorts version was not engaging enough". 23.3 s (video 23.300 s / audio 23.290 s), -16.2 LUFS, TP -4.7 dB, 1080x1920.
+Structure (no opening card, hook on frame 0, footer "A TRUE STORY" + title on every frame before the closing card):
+ 0.0  HOOK: real FAA radio audio "We're gonna be in the Hudson." over the NTSB photo of the aircraft afloat with passengers on the wings
+ 2.7  "From the captain's words about the Hudson to touchdown was one minute and fifteen seconds." over Coast Guard camera footage of the aircraft in the river (soft clock ticks under the next two lines)
+ 7.4  "Twenty-two seconds before touchdown, the cockpit recording has the captain asking the first officer if he has any ideas." over real House hearing footage of Sullenberger, then Skiles; "ideas" in yellow
+13.9  "The answer is two words." over the NTSB cockpit-voice-recorder transcript page with the line "got any ideas?" highlighted
+15.7  reveal: "ACTUALLY NOT." in yellow, low boom, close-up of the transcript line "actually not." (CAM-2, 15:30:23)
+17.2  "All one hundred fifty-five people aboard survived." over the ferry camera footage of the rescue
+19.9  voiced closing card 3.4 s: "Watch the full video at our channel"
+Sources: FAA ATC mp3 (public), NTSB AAR-10/03 (Figure 2 photo; CVR transcript p.184), House hearing video, Coast Guard VTS camera, Smithsonian STEM in 30 (Beth McHugh video). 5 real sources; no motion graphics; 2 stills (each used once). Real moving footage = about 12.5 s of the 19.9 s before the card (rest: 2 stills + silent reveal beat).
+Flag: NTSB Figure 2 prints no photographer credit; U.S. government report, rights treated as public domain but not confirmed. A one-line swap to another still is possible.
+Sound design (clock ticks, low boom) is synthetic, made by the channel. Not verified by human listening.
