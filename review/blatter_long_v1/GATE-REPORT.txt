@@ -1,0 +1,20 @@
+GATE REPORT - Sepp Blatter : FIFA Was Corrupt (slot Thu 7 Jan 2027 08:00 JKT)
+Verdict: STOP at the footage gate. No render. Delivered: script, title, thumbnail only.
+
+Why
+After the coordinator's rule (archive.org TV-news items return 401; mirrors of YouTube/CNN/INA material must not be used), I audited the provenance of every moving-footage source I had downloaded for this film (work log: dl.py).
+- Almost all of it is an archive.org upload of a YouTube video (item names "youtube-<id>", or filenames carrying a YouTube id): CNN press-conference/analysis items (Lynch announcement, arrests, bribes, "cross", Blatter statement/Platini interview), VICE News (14 Nov and 18 Dec 2014), VICE World News "The Big Steal", Mob Museum film, Phaedra Almajid interview, Pravda.ru resignation item, euronews acquittal item.
+- The three NOS 2010 clips (Blatter/2018-2022 vote) are third-party uploads whose provenance back to NOS cannot be verified.
+So the compliant strict real-footage share is about 0-6% of an ~8:10 runtime (at most the three NOS clips, ~30-40 s), against the 70% requirement. Distinct sources I could have cited are 20+ items (CNN, VICE, VICE World News, NOS, euronews, Pravda.ru, Mob Museum, DOJ, FIFA.com, PBS, Al Jazeera, NPR, Wikipedia), but the footage ones fail provenance, so source count does not rescue it.
+No honest way to reach 70%: chapter 1 (early life, 1998 election) has no moving footage at all, and no footage exists for the 2022 acquittal/2025 appeal outside the euronews mirror. Wikimedia (429) and NYTimes (403) were blocked; not circumvented.
+
+What was built (kept on disk, not delivered, not rendered)
+- Narration: all 42 blocks voiced with the locked Fraser clone (seed 7); pronunciation checked with faster_whisper base.en and small.en - Blatter/Platini/Zurich ok on small.en, base.en sometimes hears "Bladder" (ASR bias); "Joao Havelange" misheard so script uses "Havelange"; "Al-Majid" respelled. Narration alone is ~5:00; planned film ~8:11 with clips and cards.
+- Plan, cards, 12 labelled motion graphics, shorts template adapted. All of that can be reused if the owner/producer supplies licensed or genuinely original footage (e.g. cleared agency footage, or footage the channel owner holds).
+
+Open decisions for the producer
+1. Accept a script+graphics+stills film below the footage standard (needs owner waiver), or
+2. Supply cleared footage sources, or
+3. Replace the slot.
+
+Facts verified for the script (primary-ish): DOJ press release (47 counts, 14 defendants, seven arrested in Zurich, "well over $150 million" over 24 years, Blatter not charged); FIFA release 29 May 2015 (133-73); PBS 21 Dec 2015 (8-year ban, 2m CHF, "I will fight until the end"); Al Jazeera 8 Jul 2022 and 25 Mar 2025; NPR 8 Nov 2022. The "controversial vote" and 1936 birth details come from Wikipedia and should get a second source before publication.

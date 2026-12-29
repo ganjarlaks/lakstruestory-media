@@ -1,0 +1,2 @@
+Thumbnail: LTS_blatter_long_thumb_v1.jpg (1920x1080), built with tools/make_long_thumb.py.
+Photo: assets/story_photos/sepp_blatter.jpg - photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
