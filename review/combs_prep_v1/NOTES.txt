@@ -1,0 +1,5 @@
+Status: gate failed (see GATE-REPORT.md). Nothing was voiced or rendered. Thumbnail done (../combs_thumb_v1), crop 600,0,2330,1730, name "Sean|Combs", hook "The [Superstar]|[Scandal]".
+Title was approved by the owner on 28 Dec ("Sean Combs : The Superstar Scandal" in the batch-4 lineup). It leans on "scandal"; the script frames everything as court record and states the jury acquitted him of the most serious charges.
+Photo credit: photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale.
+Content warning for opening card (if built): discussion of domestic and sexual violence allegations; no graphic imagery; the 2016 hotel video is described, not shown.
+Open verification items listed in SOURCES.md. SCRIPT-V1.md lines marked [VERIFY] must not be recorded as written.

@@ -1,0 +1,7 @@
+# Sources checked (29 Dec 2026)
+Web (read):
+- Court-docket timeline, combs.courtdaemon.com/timeline (read): raids 25 Mar 2024; arrest 16 Sep 2024; indictment unsealed 17 Sep 2024; superseding indictment 3 Apr 2025 (five counts); jury selection 5 May 2025; openings 12 May; closings 26–27 Jun; deliberations from 30 Jun; verdict 2 Jul 2025; motions denied 30 Sep; sentence 3 Oct 2025 (50 months, 5 years supervised release, $500,000 fine); appeal docketed 22 Oct 2025 (25-2623); oral argument 9 Apr 2026; decision pending.
+- ABC7, "Judges appear skeptical of arguments seeking to reduce Sean 'Diddy' Combs' sentence" (read): 9 Apr 2026, three-judge Second Circuit panel; defence argued the sentence punished acquitted conduct and raised a First Amendment challenge; prosecutors said judges may consider relevant conduct; BOP tentative release date 15 Apr 2028; about 14 months pretrial detention credited.
+- Search results seen, not opened: Rolling Stone and NBC News on the expedited appeal; CTV News; WJLA; litigationlogic.io summaries.
+Facts NOT yet verified in a source I read (verify before recording): CNN's publication date of the 2016 hotel video (17 May 2024) and Combs's public apology (19 May 2024); Cassie Ventura's November 2023 civil suit and its settlement the next day; trial witness list; the exact wording of the two counts (Mann Act, 18 U.S.C. 2421).
+Archive.org: see GATE-REPORT.md.
