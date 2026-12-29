@@ -3,7 +3,7 @@ from shots import BL
 PRE=0.4; POST=0.4; F=0.2; GAP=0.45
 PREX={'HOOK':0.05}
 def pre(n): return PREX.get(n,PRE)
-CLIPS={'HOOK':23.8,'OATH':19.0,'ARSEN':23.0,'REGRET':15.9,'WAR':28.0}
+CLIPS={'HOOK':25.0,'OATH':19.0,'ARSEN':25.6,'REGRET':14.6,'WAR':29.8}
 ORDER=[('card','open',5.0),('clip','HOOK'),('nar','H1'),('nar','H2'),('nar','H3'),
 ('card','ch1',5.0),('nar','A1'),('nar','A2'),('nar','A3'),('clip','OATH'),('nar','A3b'),('nar','A4'),('nar','A5'),('nar','A6'),('clip','ARSEN'),('nar','A7'),
 ('card','ch2',5.0),('nar','B1'),('nar','B2'),('nar','B3'),('nar','B4'),('nar','B5'),('nar','B6'),('nar','B7'),('nar','B8'),
