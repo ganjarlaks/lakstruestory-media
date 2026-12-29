@@ -1,0 +1,109 @@
+SHOT LEDGER v4 (visual-match SOP: every narrated sentence is illustrated by the thing it talks about). Times are block starts in the master. Classes: EARLY = real early-life/early-company material; EVENT = real footage of the event, place or person the sentence names; DOC = the official document or notice itself; GFX = honestly labelled motion graphic or text card.
+
+card  open       0.0    7.0
+clip  HOOK       7.0   11.8 | real-sound clip ('BBGh', 78.75, 11.35)
+nar   S01       18.8   16.1 | M BBGb@71.6(3.8s); M BBGb@3.9(4.0s); M BBGb@35.8(4.0s); M BBGb@27.8(4.1s)
+nar   S01b      34.9    5.7 | G jmS(5.7s)
+card  ch1       40.6    2.6
+nar   S02       43.2   14.1 | G jmA(4.3s); G jmB(5.5s); G jmC(4.3s)
+nar   S03       57.2    5.4 | G jmD(5.4s)
+clip  KFC       62.7   18.8 | real-sound clip ('NWk', 35.0, 18.0)
+nar   S03b      81.5   12.3 | G jmD(3.0s); M BBCw@5.4(2.8s); PHOTO FND(6.6s)
+nar   S04       93.8   13.2 | G j1(7.0s); M NWg@122.5(1.9s); M NWg@132.5(4.3s)
+nar   S05      107.0   12.1 | M N5g@98.8(3.5s); M NWb@213.2(3.5s); M SPOTb@54.8(2.8s); M N5g@68.5(2.5s)
+nar   S05b     119.2   10.3 | M NETA@8(3.3s); M SPOTb@41(3.3s); M DAV@529.2(3.6s)
+clip  DBANK    129.4   19.6 | real-sound clip ('DBK', 1022.4, 18.8)
+nar   S06      149.0   12.4 | G jmF(6.0s); M NWb@101.5(3.2s); M N5g@111.3(3.2s)
+card  ch2      161.4    2.6
+nar   S07      164.0   13.1 | G j2(4.0s); DOC dk_prosp(3.2s); DOC dk_offer(3.2s); M BBGb@32.2(2.7s)
+nar   S07b     177.1    7.5 | M N5s@73.6(4.0s); M BBGb@62.4(3.5s)
+nar   S08      184.6   13.8 | M BBGb@16.0(2.3s); M BBGb@21.9(1.7s); M BBGb@13.9(2.0s); M BBGb@5.9(3.9s); M BBGb@9.8(3.9s)
+nar   S08b     198.4    9.4 | M BBGb@51.7(3.8s); M NWb@227.3(5.6s)
+clip  SUMMIT   207.9   18.3 | real-sound clip ('N5s', 78.3, 17.5)
+nar   S09      226.2    4.5 | G jmQ(4.5s)
+clip  FIGHT    230.6   20.5 | real-sound clip ('NWf', 191.7, 19.7)
+card  ch3      251.1    2.6
+nar   S10      253.7   10.7 | DOC dk_csrc1(4.9s); G j3(5.8s)
+nar   S11      264.4   13.3 | DOC dk_sse_zh(3.4s); DOC dk_sse_en(3.4s); DOC dk_csrc2(3.4s); M BBGb@58.0(3.1s)
+nar   S11b     277.7   10.6 | DOC dk_sseqa(3.4s); DOC dk_csrc_refund(3.4s); M N5b@107(3.8s)
+nar   S12      288.4   12.3 | G jmH(10.3s); M BBGb@23.8(2.0s)
+nar   S13      300.6    8.8 | G j6(4.3s); M BBGb@26.0(2.3s); M BBGb@42.0(2.2s)
+nar   S14      309.5   12.1 | DOC dk_samr(5.0s); DOC dk_samrnews(5.0s); M BBGb@43.8(2.1s)
+nar   S14b     321.6    9.2 | DOC dk_safe(7.2s); M BBGb@47.7(2.0s)
+card  ch4      330.8    2.6
+nar   S15      333.4   12.3 | G jmI(12.3s)
+nar   S16      345.7    6.5 | G jmJ(6.5s)
+clip  LIFE     352.2   37.0 | real-sound clip ('LIFE', 1.8, 36.2)
+nar   S16b     389.2    6.6 | G jmK(6.6s)
+nar   S17      395.9    9.0 | G jmL(9.0s)
+nar   S17b     404.9    5.2 | M REU@12.2(2.6s); M REU@18.2(2.6s)
+nar   S18      410.1   15.4 | G j5(8.8s); G jmM(6.6s)
+nar   S19      425.5    6.1 | M SPOTb@0.8(6.1s)
+clip  SPOT     431.6   15.1 | real-sound clip ('SPOT', 7.2, 14.3)
+nar   S20      446.7   13.7 | G jmN(9.2s); DOC dk_prosp(4.6s)
+nar   S20b     460.4    6.5 | G jmO(6.5s)
+card  close1   466.9    7.0
+card  refs     473.9    9.0
+
+VISUAL-MATCH TABLE: sentence | what the viewer sees | why it matches | class
+[S01.0] Bloomberg: Jack Ma in the 2017 interview whose sound just played | Same person, same interview the sentence names | EVENT
+[S01.1] Bloomberg: Jack Ma speaking at the October 2020 Bund Summit | The Shanghai speech the sentence names | EVENT
+[S01.2] Bloomberg anchor "China halts Ant's record IPO", Hong Kong exchange sign | The halted offering, as reported | EVENT
+[S01b.0] Timeline: Oct 24 speech, Nov 5 offering halted, Jan 20 first appearance (88 days) | Shows the three things the sentence lists | GFX
+[S02.0] Graphic: "Born 1964, Hangzhou, eastern China" | No early footage reachable; the graphic states the sentence | GFX
+[S02.1] Graphic: entrance exam, attempts 1 and 2 failed, 3 passed, "by his own account" | States the claim as made | GFX
+[S02.2] Graphic: "Studied English, became an English teacher" | States the claim as made | GFX
+[S03.0] Graphic: about 30 jobs applied for, turned down for all | States the claim as made | GFX
+[S03.1] Real-sound clip: Ma telling the KFC rejection story himself (Davos, via NOS) | "Here is how he tells it" is the clip | EVENT
+[S03b.0] Graphic: about 30 jobs applied for, turned down for all (second use) | States the claim as made | GFX
+[S03b.1] BBC 2014: the early Alibaba.com marketplace page, then a photo of the early Alibaba team including Ma (held, slow push-in) | The company and people of the founding years; the apartment itself has no known footage | EARLY
+[S04.0] Graphic: Alibaba in five dates (1999, 2003, 2004, 2014, 2019) | Dates the sentence gives | GFX
+[S04.1] Alipay payment on a phone; NOS explainer graphic customer, Alipay, supplier (Taobao and Alipay dates on the preceding graphic) | Alipay and its escrow idea, as the sentence describes | EVENT
+[S05.0] NYSE facade with Alibaba banners; trading floor with Alibaba screens; BABA screen dated September 19, 2014 (Reuters file) | The listing day and place | EVENT
+[S05.1] Ma with Alibaba executives outside the NYSE among press | Ma at the listing | EVENT
+[S05b.0] Ma with Netanyahu (Israeli GPO, March 2017); Ma on stage with Canada's prime minister (Beijing, Reuters file) | Meeting heads of government | EVENT
+[S05b.1] Ma speaking at Davos 2017 (WEF) on small businesses | The Davos appearance and the small-business point | EVENT
+[S06.0] Graphic: born Sept 10, 1964; steps down Sept 10, 2019; age 55 | States the birthday claim | GFX
+[S06.1] Ant Group logo and building (NOS) | The company the sentence names | EVENT
+[S07.0] Graphic of the offering; Ant prospectus and offering notice, 22 Oct 2020; Hong Kong exchange (Bloomberg) | Shanghai and Hong Kong listing, in the filings themselves | DOC
+[S07.1] Graphic "The offering": about $34 billion, record, trading due November 5 | States amount and date | GFX
+[S07b.0] Bund Summit hall (NOS) and the summit audience of officials (Bloomberg) | Same event and room; Wang Qishan himself is not identifiable in the footage | EVENT
+[S08.0] Bloomberg: Shanghai skyline, the Bund bull statue | Shanghai, the Bund | EVENT
+[S08.1] Bloomberg: summit audience, caption "With government officials in the audience" | The audience the sentence names | EVENT
+[S08.2] Bloomberg: Ma at the podium; caption "pawn-shop mentality" | The remark itself | EVENT
+[S08b.0] Bloomberg: Ma speaking at the Bund Summit (caption on screen is Bloomberg's own, about the aftermath) | Ma at the speech; the on-screen caption does not match the sentence | EVENT
+[S08b.1] NOS: Bund Summit stage with the translated airport/train-station line, then the real-sound clip | The speech, in his own voice | EVENT
+[S09.0] Text card: "Reuters reported: the speech angered several senior regulatory officials" | States the claim and its source; no footage of the report exists | GFX
+[S10.0] CSRC notice of the four-regulator interview, 2 November 2020 | The summons itself | DOC
+[S10.1] Timeline row: "November 2: Regulators publish draft rules for online lending" | States the event; no footage or notice reachable | GFX
+[S11.0] Shanghai Stock Exchange suspension decision, Chinese and English, 3 November 2020 | The decision itself | DOC
+[S11.1] The same decision, English text (listing conditions and disclosure requirements) | The decision itself | DOC
+[S11.2] CSRC Q&A document, then Ant Group and Alibaba lobby (Bloomberg) | Shows Ant Group, not the Hong Kong suspension itself (partial) | EVENT
+[S11b.0] Shanghai Stock Exchange Q&A on the suspension of the issue, 5 November 2020 | The announcement itself | DOC
+[S11b.1] CSRC notice on refunds, 5 November 2020 | The regulator's statement itself | DOC
+[S12.0] Text card: WSJ, mid-November 2020, citing Chinese officials; Great Hall of the People (Bloomberg) | States the claim and its source; the Great Hall stands for the government | GFX
+[S12.1] Same card: "Public confirmation: none on the record" | States the status of the claim | GFX
+[S13.0] Table row: December 2020, antitrust investigation into Alibaba opens | States the event | GFX
+[S13.1] Bloomberg: People's Bank of China building, then Alibaba campus | The central bank; the instruction itself is not shown (partial) | EVENT
+[S14.0] SAMR announcement and penalty decision, 10 April 2021; Alibaba mascot at the campus with Bloomberg's fine caption | The penalty itself | DOC
+[S14.1] SAMR penalty decision and guidance letter | The decision; the company's acceptance is not shown on screen (partial) | DOC
+[S14b.0] People's Bank of China deputy governor Q&A, 12 April 2021 (SAFE site) | The summoning, in the central bank's words | DOC
+[S14b.1] Same Q&A document, then the Ant Group building (Bloomberg) | The central bank statement itself | DOC
+[S15.0] Graphic "The Silence": last speech Oct 24; absent from talent-show final; video Jan 20; 88 days | States the absence; no footage of an absence exists | GFX
+[S15.1] Same graphic, "Days of silence: 88" | States the count | GFX
+[S15.2] Same graphic, "Absent from the final episode of his own talent show" | States the claim | GFX
+[S16.0] Graphic: Jan 20, 2021, Ma, video message, rural teachers; then the real-sound clip of the message | Date and event, then the message itself | GFX
+[S16b.0] Table row: "Jack Ma on the crackdown: No mention" | States the claim | GFX
+[S16b.1] Table row: "Alibaba shares, Hong Kong: Up as much as 11%" | States the claim | GFX
+[S17.0] Graphic: business-school role given up; time abroad, reportedly incl. Japan | States the claims as reported; no footage exists | GFX
+[S17b.0] Alibaba headquarters gate and logo wall, Hangzhou (Reuters) | The company he holds no role in; Ma is not in the shot | EVENT
+[S18.0] Chart "Ant Group: Jack Ma's voting rights", January 2023 | States the claim | GFX
+[S18.1] Chart: more than 50% to about 6% | States the numbers | GFX
+[S18.2] Table: July 2023, central bank fines Ant Group more than 7 billion yuan | States the numbers | GFX
+[S19.0] Reuters, March 2023: Ma at the Hangzhou Yungu school, then the real-sound clip | The reappearance itself | EVENT
+[S20.0] Table: February 2025, Beijing; Xi Jinping and private entrepreneurs; Ma attended | States the event | GFX
+[S20.1] Table row: Analysts: differed on what it meant | States the claim | GFX
+[S20.2] Table row: Ant Group, no completed public listing; Ant prospectus still | States the claim; the prospectus is the unfinished listing | DOC
+[S20b.0] Text card: Bloomberg, later in 2025, no official title, more active in the company | States the claim and its source | GFX
+
+TOTALS rows=59 {'EARLY': 1, 'EVENT': 20, 'DOC': 11, 'GFX': 27}

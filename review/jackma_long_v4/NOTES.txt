@@ -1,0 +1,17 @@
+JACK MA LONG v4 - NOTES (29 Dec 2026). Revision after owner feedback of 29 Dec (visual-match SOP). Replaces v3 (do not schedule v3).
+Title: Jack Ma : The Vanishing Billionaire (approved). Slot Sun 3 Jan 2027 08:00. Long 482.93 s (8:03), 1920x1080, 87 MB. Video and audio durations both 482.93 s (ffprobe). Loudness -16.1 LUFS, true peak -5.6 dBFS.
+Cards: opening 0:00 (7.0 s, warning), chapter cards 0:41, 2:41, 4:11, 5:31 (2.6 s), closing line card 7:47 (7.0 s), references 7:54 (9.0 s).
+WHAT CHANGED (visual match): every narrated sentence now shows what it describes. The 2017 interview and other later interview footage no longer stands in for early life. Chapter 1 (childhood, English teacher, 30 rejected jobs, founding): NO moving footage of his early life exists on any reachable host, so it is shown by honestly labelled graphics (born 1964 Hangzhou; entrance exam by his own account; English teacher; about 30 jobs), his own KFC story (real-sound clip), BBC 2014 footage of the early Alibaba.com marketplace page and a photo of the early Alibaba team, then Alipay/Taobao/NYSE footage for the company years. Chapters 2-4 show the Bund Summit, the regulators' notices, the exchange suspension decisions, SAMR and PBOC documents themselves, and Bloomberg/Reuters/NOS footage of the places and events named. Per-sentence table with 'what the viewer sees / why it matches' is in SHOT_LEDGER.txt (EARLY/EVENT/DOC/GFX classes; partial matches flagged).
+HONEST NUMBERS (computed from the shot plan): real moving footage 257.3 s (real-sound clips 141.1 s + narrated footage 116.2 s) of 482.9 s = 53.3% strict. Rest: motion graphics/tables 135.6 s, document stills 50.1 s, early-team photo 6.6 s, cards 33.4 s. This is BELOW the 70% standard (v3 was 78% but relied on interview footage that did not match the sentences). The gap is the price of the visual-match SOP: the missing material (early life, the 2 Nov summons, the regulators' decisions, the silence) has no footage on reachable hosts.
+SOURCES: 19 distinct (9 moving-image items: Bloomberg Apr 2021, Reuters Jul 2020, Reuters Mar 2023, NOS Waar is Jack Ma, NOS Achtuurjournaal, NOS Teken van leven, BBC 2014, WEF Davos 2017, Israel GPO 2017; 10 documents). The Clinton Global Initiative item from v3 is no longer used (nothing in the new script matches it). One short of 20; not padded.
+Real-sound moments: HOOK, KFC, DBANK (Davos), SUMMIT (Bund speech), FIGHT, LIFE, SPOT = 7.
+Hook: unchanged (Bloomberg 2017 interview close-up right after opening card).
+Music: same as v3: A = Dark Fog (Kevin MacLeod, CC BY 4.0) in the film; B = Floating Cities preview file is the v3 preview (picture and voice from v3 timing; only the music matters). Ear check advised.
+Audio mix: bed K gap 12.0 LU, A gap 20.9 dB (SOP v3).
+OPEN ITEMS / FLAGS
+- Strict real footage 53.3% (below 70%); sources 19 (below 20). Owner decision: accept as the honest visual-match cut or hold.
+- Small NOS bug (red logo) is visible top-left inside the NOS KFC clip and Davos-via-NOS shots; inherited from v3.
+- S08b: Bloomberg's own on-screen caption does not match the sentence (flagged partial in ledger). S07b: Wang Qishan not identifiable. S11.2, S13.1, S14.1: partial matches.
+- Content ID cannot be pre-tested; Bloomberg/NOS/Reuters broadcast footage is a claim risk (see Maradona FIFA claims). Check Studio after upload.
+- Chinese-language document labels (translations by the channel) still need a Chinese reader if possible.
+- Music not listened to by a human.
