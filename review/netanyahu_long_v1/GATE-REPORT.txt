@@ -1,0 +1,11 @@
+BENJAMIN NETANYAHU : THE PRIME MINISTER ON TRIAL - GATE REPORT (fork build, 29 Dec 2026)  RESULT: FAIL - script + thumbnail only, no render
+(title is the fork's working title; owner-approved title was "Benjamin Netanyahu : The Corruption Trials" - the thumbnail hook is separate.)
+Checked:
+- archive.org originals for Netanyahu are Twitter/TikTok mirrors of his own posts (twitter-*, TikTok-*) = third-party mirrors, not rights-clean, not used.
+- Earlier research: ~20 US-government clips (White House / DoD, 960x540, 2017-2020, 2025) are public-domain but are on Wikimedia Commons, where media
+  downloads returned HTTP 429 for hours and one test URL returned 400. I did not retry via mirrors. 1998 Nairobi clip and Channel 2 clip are CC BY-SA (also on Commons).
+- No courtroom footage exists (Israeli court does not film hearings for release); trial coverage is TV-news only (restricted).
+Estimate: US-gov clips would give ~35-45% moving footage IF Commons downloads open up; still below the 70% target, stills capped at 10%.
+VERDICT: fails the 70% gate on currently reachable sources. Re-gate when upload.wikimedia.org media downloads work again (retry in a few hours).
+Facts note: pardon request was submitted to President Herzog on 30 Nov 2025 (search result, widely reported); status as of 29 Dec 2026 NOT verified here - verify before any script use.
+Thumbnail: review/netanyahu_thumb_v1/thumbnail.png (photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale).

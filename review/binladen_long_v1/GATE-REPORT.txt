@@ -1,0 +1,16 @@
+OSAMA BIN LADEN : THE RAID  - GATE REPORT (fork build, 29 Dec 2026)  RESULT: FAIL - script + thumbnail only, no render
+
+Checked (reachable hosts only; nothing blocked was bypassed, nothing downloaded):
+- archive.org advancedsearch (Obama address, NARA, DVIDS/White House, 1998 embassy, 9/11): results are restricted TV-news items (401),
+  YouTube mirrors (youtube-*, mirrortube, altcensored, fringe), or third-party documentaries/compilations. No verified rights-clean original.
+  NARA / DVIDS / whitehouse collection queries returned nothing for this subject.
+- Raid footage: none exists publicly (only the Situation Room photo, released stills, and the Obama announcement).
+- Obama announcement (US-government work): the only copies found are on blocked/mirrored hosts (Commons media 429/400, YouTube 403).
+- Reachable per earlier research: White House Flickr stills (Situation Room), CIA Abbottabad document release (PDF), a 12 s PD 2001 strike clip,
+  a Soviet-Afghan propaganda film (with overlay), Democracy Now! anchor only.
+Estimate: real moving footage ~10-15% of a 8-9 min film (strict). Stills cap is 10%, so remaining runtime would be graphics/maps, which the owner SOP rejects.
+VERDICT: does not meet >=70% real moving footage even with stills (<=10%). Not buildable honestly on reachable sources.
+UNBLOCK OPTIONS (owner decision): (a) allow YouTube/mirror-free licensed footage (a paid archive licence, e.g. Getty/AP, owner to buy), (b) the owner supplies the Obama
+announcement + 9/11 footage files, (c) drop the story. Famous figures are strong (Bin Laden, Obama, Bush, Panetta, SEAL Team Six) if footage is solved.
+Thumbnail: review/binladen_thumb_v1/thumbnail.png (photo supplied by the channel owner; photographer/agency and licence not known; converted to greyscale).
+Script: SCRIPT_V1.txt (4 chapters, draft, needs fact-check pass before any use).
