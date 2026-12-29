@@ -34,7 +34,7 @@ card  ch4      336.0    5.0
 nar   S15      341.0   12.3 | M N5t@4.0(3.0s); M N5t@16.0(3.0s); M N5t@28.0(3.3s); M N5t@40.0(3.0s)
 nar   S16      353.3    6.5 | M LIFE@38.0(6.5s)
 clip  LIFE     359.8   37.0 | real-sound clip ('LIFE', 1.8, 36.2)
-nar   S16b     396.8    6.6 | M LIFE@44.5(2.4s); M SPOTb@58.0(4.2s)
+nar   S16b     396.8    6.6 | M LIFE@44.2(2.0s); M SPOTb@58.0(4.6s)
 nar   S17      403.5    9.0 | M REU@4.0(4.5s); M REU@36.0(4.5s)
 nar   S17b     412.5    5.2 | M REU@12.2(2.6s); M REU@18.2(2.6s)
 nar   S18      417.7   15.4 | M N5g@104.5(3.6s); M NWb@170.0(5.9s); M N5b@48.0(5.9s)
@@ -53,7 +53,7 @@ VISUAL-MATCH TABLE: sentence | what the viewer sees | why it matches | class
 [S02.0 @0:43] West Lake, Hangzhou (Commons photo, held) | His hometown; no photo of his birth year exists on a reachable host | STILL
 [S02.1 @0:43] Clinton Global Initiative 2015 (CGI): Ma telling in his own words how he failed exams and was rejected; Davos 2017: Ma on his pay as a teacher | Ma himself on that period, filmed decades later (PARTIAL for the exam line, which has no picture of its own) | EVENT
 [S02.2 @0:43] Hangzhou Normal University (Commons CC0 photo, held) | The school where he trained as an English teacher (record: Hangzhou Teachers Institute, now this university) | STILL
-[S03.0 @0:57] Davos (WEF via NOS): Ma speaking in the same session where he tells the rejection story | The person telling the story; no footage of the job hunt exists (PARTIAL) | PARTIAL
+[S03.0 @0:57] NOS (Dutch TV) archive clip: blue-stage hologram of a presenter at an Alibaba event (not Davos) | Stand-in: no footage of the job hunt exists, so a stage visual from the NOS archive sits under the sentence (PARTIAL) | PARTIAL
 [S03.1 @0:57] Real-sound clip: Ma telling the KFC rejection story himself (Davos, via NOS) | "Here is how he tells it" is the clip | EVENT
 [S03b.0 @1:21] CGI 2015: Ma telling the story of the first years in his own words; then the BBC 2014 photo of the early team including Ma (held) | The founding years told by Ma himself; the apartment has no known footage | EVENT
 [S03b.1 @1:21] BBC 2014 team photo of the early Alibaba staff (photo, counted as a still) | The founding group | EARLY
