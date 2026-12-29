@@ -1,0 +1,1 @@
+Thumbnail LTS_lovell_long_thumb_v1.jpg (1920x1080). Photo: assets/story_photos/jim_lovell.jpg, supplied by the channel owner (29 Dec 2026); photographer/agency and licence not known, none claimed; converted to greyscale. Template tools/make_long_thumb.py unchanged; name "Jim Lovell", hook "[Apollo] [13] / Mission". Title "Jim Lovell : Apollo 13 Mission" (owner-approved).
