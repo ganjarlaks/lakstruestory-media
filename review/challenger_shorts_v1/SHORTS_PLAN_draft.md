@@ -1,0 +1,5 @@
+# Shorts plan draft (not built; blocked by the download permission, see ../challenger_long_v1/NOTES.txt)
+Rules: no opening card, hook on frame 0 (strongest line + yellow key words), <= 30 s incl. 3.4 s voiced closing card "Watch the full video at our channel", footer "A TRUE STORY" + title, captions Poppins Bold, fast cuts (~3 s).
+SHORT A (08:00 JKT, YouTube + TikTok), angle "73 seconds": frame 0 = launch audio "go at throttle up" over liftoff; line "She was going to teach a lesson from space."; 1 shot of McAuliffe in training (B-roll / NARA); line "Seventy-three seconds later, it was over."; cliffhanger: "What the investigation found was a piece of rubber."
+SHORT B (23:00 JKT, YouTube only), angle "ice water": frame 0 = hearing footage of the O-ring in ice water if found (else the joint hardware footage); line "A physicist dropped this into ice water."; the rubber would not spring back; link to the cold morning (36 F); cliffhanger: "Engineers had warned them the night before."
+Both need: Short-specific footage kept out of the long (never-reuse across stories only; sharing with own long allowed).

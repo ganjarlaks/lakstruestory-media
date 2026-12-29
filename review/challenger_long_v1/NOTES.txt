@@ -1,0 +1,7 @@
+CHALLENGER / McAULIFFE LONG v1: WORK-IN-PROGRESS NOTES (29 Dec 2026, fork a961266b2437943eb, resumed after server restart)
+STATUS: script v1, source inventory and shot-plan written. NOTHING DOWNLOADED, NOTHING RENDERED.
+BLOCKER: the first download command (curl of the archive.org derivative files listed in SOURCES_INVENTORY.md, about 0.8 GB in total, into /home/claude/work_challenger/r/) was refused by the auto-mode permission classifier ("Unauthorized Access"). Per its instruction I did not retry it by another route. Two WebFetch calls (nasa.gov Rogers report ch5 and Reagan Library speech page) also timed out waiting for a permission answer. Metadata lookups (archive.org advancedsearch + metadata API, NASA images API, Google-style web search) worked.
+WHAT IS NEEDED FROM THE OWNER/COORDINATOR: an explicit OK to download these public-domain files for viewing and cutting (all from archive.org, mostly the small derivative copies), then the build proceeds exactly as in SHOT_PLAN. List and sizes: see DOWNLOAD_REQUEST.txt.
+THUMBNAIL: no owner photo of McAuliffe exists in assets/story_photos (no christa_mcauliffe*.jpg), and web photos of public figures must not be used: no thumbnail made. Owner must supply a portrait photo.
+OPEN POINTS: title capital "in" (see TITLE.txt); closing-card line wording; Shorts footer/opening-card conflict with SHORTS_TEMPLATE_v5 (owner version kept, as instructed).
+HEAVY STEPS: TTS (Fraser, seed 7) and all renders still need the heavy lock after Maradona v6 / Jack Ma v6; none started.
