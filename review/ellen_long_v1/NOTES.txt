@@ -1,0 +1,50 @@
+ELLEN DEGENERES : TOXIC WORKPLACE - NOTES (fork build, 29 Dec 2026 ~18:50 JKT)
+STATUS: PACKAGE ONLY. The 1080p video, the Shorts A/B and the 40 s music preview B are NOT rendered.
+Reason: owner decision 29 Dec 18:21 ("yield the heavy lock to Maradona v6 and Jack Ma v6"); the heavy and TTS
+locks were held by other jobs the whole time, so nothing of mine was running. Built and kept in the workspace
+(work_ellen, not in the repo): 20 narration clips, 58 timeline blocks (old 2.6-9 s cards, burned labels), mix
+at -16.0 LUFS. Those blocks must be rebuilt after the producer-rule changes below.
+SLOT: Wed 13 Jan 2027 still fits. Nothing uploaded, scheduled or sent.
+
+PRODUCER RULES APPLIED IN THE PLAN (18:21): no burned-in source/credit tags (label stamps disabled in the
+builder); opening, 4 chapter and 2 closing cards 5.0 s each (35.0 s); no third-party logos (bugs cropped from
+frames); sources listed on the references card and in DESCRIPTION. New planned length 8:07.4.
+
+HONEST NUMBERS (planned timeline, 487.4 s)
+- Strict moving real footage with original sound: 139.4 s = 28.6 % (8 clips: PBS Comedy Tonight 1988, ABC Puppy
+  Episode 1997, Oprah 30 Apr 1997 x3, ABC Primetime Live 1997 (Betty DeGeneres), NBC 2006, Burbank 2022).
+- Still pictures: 110.5 s = 22.7 % (owner photo 1.9 %, frames taken from period video 20.8 %).
+- Document / text cards: 202.5 s = 41.5 %.
+- Opening, chapter, closing, references cards: 35.0 s = 7.2 %.
+- Stills + document cards = 64 %. The new 10 % still cap and the 70 % footage standard are BOTH MISSED.
+  Neither can be met with what is reachable: no 2020 footage, no Wikimedia stills (HTTP 429), no 2021 KNTV
+  frames with Ellen, TV News Archive items restricted. Not padded, not faked.
+- True source count about 19 distinct (7 archive.org items + 1 KNTV bumper frame + 11 articles) plus owner
+  photo. Target 20 not met; no padding.
+
+TO REACH THE CAP (needs more footage research, not done): full archive.org episodes dvd-6713, dvd-6534,
+6735, 6637, 6580; ellen-20090826 (3239 s); 2014 show (644 s); more Comedy Tonight 1988 stand-up (~10 min);
+Burbank 2022 HD .mov (191 s). Safe ffmpeg enhancement (denoise, mild sharpen, levels, upscale to 1080p) only;
+NO colourisation (all footage is already colour; 1988 PBS is the oldest).
+
+CLAIM RISK PER CLIP (Content ID): Burbank city TV 2022 low; PBS Comedy Tonight 1988 low-medium; ABC Ellen and
+Primetime Live 1997 (Disney) HIGH (a corner "abc" bug remains in the Primetime Live clip - crop or drop);
+Oprah 1997 (Harpo/Disney) HIGH; NBC/Warner 2006 and 2014 HIGH. Keep each clip short; fair use is the owner's call.
+
+FACTS (all verified against fetched sources unless tagged)
+Framed as what the record shows; allegations as allegations. BuzzFeed 16 Jul 2020 (1 current + 10 former
+employees), nearly 50 by 30 Jul; three executive producers parted ways 17 Aug 2020 (Glavin, Leman, Norman);
+Leman and Norman denied, Glavin did not respond; Warner investigation: not all corroborated, deficiencies
+found; apology 21 Sep 2020; Season 18 audience down 43 % (NYT via Deseret) / 2.6 M to 1.5 M (NYT via Yahoo);
+ending announced May 2021, finale 26 May 2022 (19 seasons); Time cover 14 Apr 1997; Puppy Episode 30 Apr 1997.
+[VERIFY] Burbank clip date taken from archive item metadata and the "Ellen DeGeneres Day, May 18" frame.
+
+MUSIC: A = Chris Zabriskie, "There's a Special Place for Some People" (Thoughtless, CC BY 3.0). B (40 s) not built;
+candidate Kevin MacLeod "Atlantean Twilight" (CC BY 4.0). Mix: voice -16 LUFS, bed 10.2-15.7 LU under voice;
+segments S09b, S11, S12, S15b were under 12 LU - raise the K-gap to 13 on the rebuild.
+
+REBUILD (when the lock is free, after Maradona v6 and Jack Ma v6): rebuild blocks (nice 15 flock heavy.lock),
+audio (build_audio_t.py then mixfinal_t.sh 3.0), final_e.py 2-pass 1250k; two-model ASR (base.en, small.en);
+check ffprobe video/audio durations, I = -16 +-0.5 LUFS, TP <= -1.5; SHORTS: TTS for SA1-SA4 and SB1-SB4
+(tts.lock), mkshort.py A (real hook Oprah 1997, "I was scared to death if you knew I was gay") and B (NBC 2006
+"Be kind to one another"), 3.0 s closing card per Shorts v5 with the Fraser closing line.

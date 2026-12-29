@@ -1,0 +1,59 @@
+start	dur	type	key	narration/visual	visual-match (shows the person/place/event/period?)
+0:00.0	5.0	card	open	5.0 s card per STANDARD	n/a (title/reference card)
+0:05.0	12.9	still/frame mix	X_OWN,X_D_HEAD	In July 2020, people who had worked on one of America's most-watched daytime shows went to the press. They tol	See NOTES: stills are frames from the matching period or document cards; no stock
+0:17.9	14.7	doc card	X_D_BF1,X_D_BF2	The first report, on the sixteenth of July, drew on one current and ten former employees. Two weeks later, a s	See NOTES: stills are frames from the matching period or document cards; no stock
+0:32.6	11.1	doc card	X_D_ALLEG	They alleged that people were fired after medical or bereavement leave, that a Black employee faced racist com	See NOTES: stills are frames from the matching period or document cards; no stock
+0:43.7	5.6	doc card	X_D_DENY	Two of the producers named denied the allegations. The third did not respond to the reporters.	See NOTES: stills are frames from the matching period or document cards; no stock
+0:49.3	8.9	doc card	X_D_RESP	The show's executive producers said they took the employees' stories very seriously. Those are allegations. Wh	See NOTES: stills are frames from the matching period or document cards; no stock
+0:58.2	12.3	doc card	X_D_WB,X_D_EXIT1	Warner Bros. opened an investigation. It said not every allegation was corroborated, but it found deficiencies	See NOTES: stills are frames from the matching period or document cards; no stock
+1:10.5	9.8	still/frame mix	X_S06,X_OPRa1	Yet for almost forty years, the woman whose name was on the show had been known for one thing: kindness. This 	See NOTES: stills are frames from the matching period or document cards; no stock
+1:20.3	5.0	card	ch1	5.0 s card per STANDARD	n/a (title/reference card)
+1:25.3	9.4	doc card	X_D_TL1	Ellen DeGeneres was born in 1958, in Metairie, Louisiana. In 1981 she was working as an emcee at a comedy club	See NOTES: stills are frames from the matching period or document cards; no stock
+1:34.8	5.0	doc card	X_D_TL2	By 1986 she was performing stand-up on The Tonight Show with Johnny Carson.	See NOTES: stills are frames from the matching period or document cards; no stock
+1:39.7	10.0	still/frame mix	X_CT1	This is Ellen on public television in 1988. The act is observational: small everyday absurdities, delivered in	See NOTES: stills are frames from the matching period or document cards; no stock
+1:49.8	16.8	REAL FOOTAGE	CTb 6-22s	original sound	YES, Ellen DeGeneres / event itself, period matches
+2:06.6	4.9	still/frame mix	X_CT2	There is no shock and no anger in it. That gentleness would become her brand.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:11.4	7.8	still/frame mix	X_D_TL3,X_SIT1	In 1994, ABC built a sitcom around her. It was first called These Friends of Mine, and later simply Ellen.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:19.2	5.0	card	ch2	5.0 s card per STANDARD	n/a (title/reference card)
+2:24.2	5.5	still/frame mix	X_SIT2	By 1997 the show was in its fourth season, and a secret was about to become public.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:29.7	6.0	doc card	X_D_TIME	On the fourteenth of April, Time magazine put her on its cover, under the headline: Yep, I'm Gay.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:35.7	7.0	doc card	X_D_ABC	Two weeks later, on the thirtieth of April 1997, ABC aired an episode called The Puppy Episode.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:42.7	7.4	still/frame mix	X_D_VIEW,X_OPT	In it, her character came out. Oprah Winfrey played her therapist. About forty-two million people watched.	See NOTES: stills are frames from the matching period or document cards; no stock
+2:50.1	15.8	REAL FOOTAGE	PUPb 9-24s	original sound	YES, Ellen DeGeneres / event itself, period matches
+3:05.9	6.5	still/frame mix	X_OPRb1	The same day, Ellen sat down with Oprah on Oprah's own show, to talk about what she had done.	See NOTES: stills are frames from the matching period or document cards; no stock
+3:12.3	18.8	REAL FOOTAGE	OPRa 0-18s	original sound	YES, Ellen DeGeneres / event itself, period matches
+3:31.1	15.8	REAL FOOTAGE	OPRb 3-18s	original sound	YES, Ellen DeGeneres / event itself, period matches
+3:46.9	4.4	still/frame mix	X_OPRb2	She told Oprah she had once been scared that Oprah would not like her if she knew.	See NOTES: stills are frames from the matching period or document cards; no stock
+3:51.3	19.8	REAL FOOTAGE	OPRc 4-23s	original sound	YES, Ellen DeGeneres / event itself, period matches
+4:11.1	5.0	still/frame mix	X_BETTY	Her family spoke on camera as well, in an interview ABC aired the same night.	See NOTES: stills are frames from the matching period or document cards; no stock
+4:16.1	8.8	REAL FOOTAGE	PLIb 16-24s	original sound	YES, Ellen DeGeneres / event itself, period matches
+4:24.9	4.7	doc card	X_D_CAN	The sitcom was renewed for a fifth season, and then cancelled in 1998.	See NOTES: stills are frames from the matching period or document cards; no stock
+4:29.6	5.0	card	ch3	5.0 s card per STANDARD	n/a (title/reference card)
+4:34.6	6.7	still/frame mix	X_D_2003,X_S06b	In 2003 she came back in a different format. The Ellen DeGeneres Show premiered on the eighth of September.	See NOTES: stills are frames from the matching period or document cards; no stock
+4:41.3	8.4	still/frame mix	X_S14	The recipe was simple: a monologue, a dance, a game, a celebrity guest, and a studio audience in Burbank, Cali	See NOTES: stills are frames from the matching period or document cards; no stock
+4:49.7	17.8	REAL FOOTAGE	S06a 0-17s	original sound	YES, Ellen DeGeneres / event itself, period matches
+5:07.5	5.0	doc card	X_D_KIND	Over the years the sign-off became a slogan. Be kind to one another.	See NOTES: stills are frames from the matching period or document cards; no stock
+5:12.4	6.5	still/frame mix	X_S14	By the 2010s the show was a fixture on American television, running year after year with the same warm tone.	See NOTES: stills are frames from the matching period or document cards; no stock
+5:18.9	5.0	card	ch4	5.0 s card per STANDARD	n/a (title/reference card)
+5:23.9	6.7	still/frame mix	X_D_SUM,X_OWN	Then came the summer of 2020, and the same show was being described very differently by some of the people who	See NOTES: stills are frames from the matching period or document cards; no stock
+5:30.6	6.5	doc card	X_D_EXIT1	On the seventeenth of August, Warner Bros. confirmed that three of its top producers had parted ways with the 	See NOTES: stills are frames from the matching period or document cards; no stock
+5:37.1	5.9	doc card	X_D_EXIT2	They were executive producers Ed Glavin and Kevin Leman, and co-executive producer Jonathan Norman.	See NOTES: stills are frames from the matching period or document cards; no stock
+5:43.0	6.3	doc card	X_D_DENY	Leman and Norman denied the allegations. Glavin did not respond to BuzzFeed's request for comment.	See NOTES: stills are frames from the matching period or document cards; no stock
+5:49.3	5.6	doc card	X_D_LET	In a letter to staff, Ellen said she was disappointed to learn that the show had not been a place of happiness	See NOTES: stills are frames from the matching period or document cards; no stock
+5:54.9	9.3	doc card	X_D_WB	The Warner Bros. investigation concluded that not every allegation was confirmed, but it found deficiencies in	See NOTES: stills are frames from the matching period or document cards; no stock
+6:04.2	5.8	still/frame mix	X_D_S18,X_E18	On the twenty-first of September 2020, she opened season eighteen with an on-air apology.	See NOTES: stills are frames from the matching period or document cards; no stock
+6:10.0	7.0	doc card	X_D_APOL	She said she was sorry for things that should never have happened at the show. She took responsibility, citing	See NOTES: stills are frames from the matching period or document cards; no stock
+6:17.0	7.7	doc card	X_D_NYT	Ratings fell. According to the New York Times, season eighteen lost more than a million viewers, a drop of for	See NOTES: stills are frames from the matching period or document cards; no stock
+6:24.7	8.6	doc card	X_D_NYT2	Nielsen figures cited by the Times put the audience at about two point six million in September 2020, and one 	See NOTES: stills are frames from the matching period or document cards; no stock
+6:33.3	7.3	still/frame mix	X_D_END,X_E18	In May 2021, Ellen announced that the show would end. She has said that the allegations and the ratings were n	See NOTES: stills are frames from the matching period or document cards; no stock
+6:40.6	5.6	doc card	X_D_THR	In an interview with The Hollywood Reporter, she said she did not regret staying through the controversy.	See NOTES: stills are frames from the matching period or document cards; no stock
+6:46.2	7.1	still/frame mix	X_BUR1	A year later, the city of Burbank gave her a day of her own. May eighteenth became Ellen DeGeneres Day.	See NOTES: stills are frames from the matching period or document cards; no stock
+6:53.3	3.9	still/frame mix	X_BURM	The mayor read the proclamation from the stage of her own studio.	See NOTES: stills are frames from the matching period or document cards; no stock
+6:57.2	25.8	REAL FOOTAGE	BURa 0-25s	original sound	YES, Ellen DeGeneres / event itself, period matches
+7:23.0	5.5	still/frame mix	X_D_FIN,X_BUR2	The final episode aired on the twenty-sixth of May 2022, after nineteen seasons.	See NOTES: stills are frames from the matching period or document cards; no stock
+7:28.5	10.7	doc card	X_D_NFX	In September 2024 she returned to stand-up with a Netflix special called For Your Approval. In it, she joked a	See NOTES: stills are frames from the matching period or document cards; no stock
+7:39.2	6.5	doc card	X_D_NFX2	According to The Wrap, she also said she had been a very immature boss, a role she never wanted.	See NOTES: stills are frames from the matching period or document cards; no stock
+7:45.7	2.7	doc card	X_D_TWO	So the record shows two things at once.	See NOTES: stills are frames from the matching period or document cards; no stock
+7:48.3	9.1	still/frame mix	X_BUR2	A career that changed what could be said on American television. And a workplace that former employees say fai	See NOTES: stills are frames from the matching period or document cards; no stock
+7:57.4	5.0	card	close1	5.0 s card per STANDARD	n/a (title/reference card)
+8:02.4	5.0	card	refs	5.0 s card per STANDARD	n/a (title/reference card)
