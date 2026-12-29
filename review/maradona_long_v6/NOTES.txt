@@ -1,0 +1,27 @@
+DIEGO MARADONA LONG v6 - NOTES (29 Dec 2026). Replaces the blocked v3 upload (dwuLSgy1wbM). v3-v5 untouched. Not uploaded, not scheduled, nothing deleted.
+Title: Diego Maradona : The Hand Of God (approved). Music "Rising Tide" (approved). Narration, music and script unchanged; the PICTURE was rebuilt and the bed lowered (see below).
+
+WHAT CHANGED vs v5
+- Stills 18.5% -> 7.2%. Photo credits and all source/credit tags removed from the picture (credits are in the description and on the references card).
+- Schematic graphics 36.8% -> 2.8%: replaced by real footage wherever any exists. Only two short cards remain (video assistant referees 2018; the 2015 shirt gift in Tunisia) because no footage was found.
+- Cards 5.0 s: opening and four chapter cards. Closing card 7.0 s (voiced line is 5.2 s long) and references card 9.0 s (long list) are the only deviations from 5.0 s.
+- References card lists all sources, including the photo sources.
+- No FIFA/BBC match-action footage from the v3 claimed windows: BBC G1/G2/final video, NOS handball/goal clips and the FIFA TV 2018 clip are NOT in the picture. Pictures under the BBC commentary are BBC pre-match footage, 1986 laSexta footage or photos.
+- Music bed lowered: voice-to-bed gap 13.6 LU (v5 12.1) as the producer asked. Final mix -16.0 LUFS, sample peak -5.6 dBFS (measured on the mp4).
+
+NUMBERS (denominator = 497.6 s, the full film; computed from the shot plan)
+(a) real moving footage 413.8 s = 83.2%. Of this, visually matching the sentence 198.8 s = 40.0% (same person/place/period/event), partly matching 215.0 s = 43.2% (same match or period but not the moment, e.g. pre-kick-off pictures, or Maradona in another 1986 match; four such shots carry a small on-screen label).
+(b) still photographs 36.0 s = 7.2% (cap 10%). Photos: Boca 1981, Barcelona v Real Madrid 1983, Napoli champions 1987, Maradona-Platini 1987, the second goal, Maradona with the Cup x2, Maradona and Rummenigge.
+(c) cards made by the channel with facts: 13.9 s = 2.8%. (d) opening/chapter/closing/references cards 41.0 s = 8.2%.
+Strict >=70% real footage met on the "moving real footage" reading (83.2%) but only 40.0% is a strict picture-of-what-the-sentence-says match (the handball and the second-goal run have no cleared picture).
+Sources: 16 moving-image items (BBC pre-match/commentary, BBC final audio, BBC Archive, BBC studio programme, radio call, NOS x2, RTVE, Badia, FIFA gala, laSexta, 3 Falklands films, BBC match clip 4.8 s) + 8 photos = 24 listed items from ~14 originators. Target >=20 listed items met; no padding.
+
+CLAIM RISK (be honest)
+- Picture: BBC pre-match footage (BBC_PRE, ~100 s) and 4.8 s of BBC match footage (S17, Lineker period) come from the same BBC World Cup Classics broadcast whose match action was claimed in v3. v3 used BBC pre-match at 1:48-1:53, 2:51-3:06 and they were not in the claimed windows, but a new claim is possible. laSexta Heroes clip (~70 s) was used for 2.6 s in v3 and not flagged.
+- Audio: BBC live commentary is still under HOOK (17.5 s), second-goal call (29 s) and the final (22 s), ~69 s. If an audio claim appears, mute those three spans (the narrator does not cover them).
+- Photos: El Gráfico scans marked public domain on Commons (uploader assertion, not verified); low automated risk, possible manual claim. Napoli/Real Madrid photos same.
+Recommendation: upload as a new video, keep v3 until the new one shows no claim in Studio, then decide.
+
+COULD NOT BE SOURCED / OPEN
+(1) Human watch and ear check not done; audio built from the same clips as v5 (only the bed changed). (2) Pre-match shots of other Argentina players appear under some sentences (labelled in description, not on screen). (3) The handball itself, officials, Shilton/Lineker, the six defenders have no cleared picture; shown with partial matches (see ledger). (4) Facts on the two remaining cards (VAR first used 2018 World Cup; shirt gift 2015) from the script: fact-check before upload. (5) Chapters in the description are within +-1 s of the cards. (6) Opening warning names Falklands footage and death reports.
+Thumbnail unchanged (review/maradona_thumb_v1). Shorts unchanged (review/maradona_shorts_v2; no claims at last check).
