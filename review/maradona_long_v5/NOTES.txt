@@ -1,0 +1,34 @@
+DIEGO MARADONA LONG v5 - NOTES (29 Dec 2026). Built from v4 to follow the owner's SOP (29 Dec 14:54): when footage is short, use STILL IMAGES of the real thing; graphics only where nothing real exists. v3 and v4 stay untouched. Not uploaded, not scheduled, nothing deleted.
+Title: Diego Maradona : The Hand Of God (approved). Music "Rising Tide" (approved).
+
+WHAT CHANGED vs v4 (picture only; narration, timing, chapter cards, music, loudness identical)
+Audio stream = the v3 AAC copied bit for bit: -15.9 LUFS, true peak -5.8 dBFS (re-measured on the v5 mp4). Video and audio both 490.000 s (14,700 frames, 1920x1080). Chapters unchanged: 0:48, 1:53, 2:48, 6:18; closing line card 7:54; references card 8:01.
+Graphics replaced by real photographs (Ken-Burns pan/zoom, credit burned in bottom-left, every still used at most twice):
+ S01   (0:25-)  Maradona v Italy, 1986 World Cup (El Gráfico, 5 Jun 1986)
+ S16   (4:58-)  Maradona scoring against England, 22 Jun 1986 (El Gráfico) - also under the end of the goal-2 commentary (G2LIVE, second use)
+ S17b  (5:38-)  Maradona with the World Cup, Estadio Azteca (Carlo Fumagalli / El Gráfico, 29 Jun 1986) + Maradona with the Cup (El Gráfico, 29 Jun 1986)
+ TROPHY (5:55-6:18, BBC final audio) Maradona and Rummenigge before the final (El Gráfico) + the two cup photos again (2nd use each)
+ S23   (~7:41)  Stadio Diego Armando Maradona, Naples (Gaetano Capaldo, CC BY 4.0)
+ CALL1 magazine-scan still (archive.org maradona-1986) unchanged from v4.
+Kept as graphics (no real image of the thing exists / could be reached): the hook scoreboard, the three card/table blocks, the hand-ball diagram, officials, the run diagram (kept for the first 18 s of the goal-2 call, then the photo), run_start, defenders table, scorers tables, VAR card, S20/S20b/S21/S22b closing cards. These show things for which no photo was found: the handball itself, referee Ali Bin Nasser and linesman, Shilton/Lineker/Hodge, the six defenders, the final's scorers.
+
+NUMBERS (computed from the shot plan; denominator = 490.0 s)
+(a) real moving footage 181.8 s = 37.1% (v4 38.1%: a few seconds of real footage became photo stills). (b) excluding compilation re-uses (NOS 2020, Falklands documentaries) 100.3 s = 20.5%.
+Stills 90.9 s = 18.5% (65.7 s are 6 Commons photos, 25.2 s the magazine scan CALL1); 7 distinct images, all with on-screen credit. Schematic graphics 180.1 s = 36.8% (v4: 240.5 s, 49.1%). Cards 33.4 s. Gaps ~4 s.
+Strict >=70% real standard NOT met (real moving + stills = 55.6%). Graphics+cards are still 43.6%.
+Sources: 23 listed items (17 from v4 + 6 Commons photo files) from ~19 distinct originators (5 of the photos are El Gráfico). Target >=20 listed items met; no padding.
+
+STILL SOURCES AND CLAIM RISK
+- El Gráfico (Argentine sports weekly) scans on Wikimedia Commons: Maradona_pateando_v_inglaterra, Maradona_1986_vs_italy, Maradona_cup_azteca (Carlo Fumagalli), Maradona-Mundial_86_con_la_copa, Maradona_and_Rummenigge. Commons labels them "Public domain" (uploader assertion, Argentine press photos, 1986). Copyright status NOT independently verified; Argentine law could still protect them. Content ID risk low (not agency Getty/AP images), but a manual copyright claim from Editorial Atlántida / photographer is possible. Moderate legal-uncertainty, low automated-claim risk. Credit says "via Wikimedia Commons (public domain)".
+- Stadio Maradona (Gaetano Capaldo, CC BY 4.0): attribution given on screen and in the description. Low risk.
+- Magazine scan maradona-1986 (archive.org, uploader Parsanica): provenance unknown, as in v4. Moderate.
+- Unchanged from v4: BBC World Cup Classics commentary audio (HOOK, G2LIVE, TROPHY, ~71 s audio under graphics/stills), BBC interviews BBEND 29 s, radio call, BBC Archive Lineker, RTVE 1982, Badia 1987, FIFA gala 2000, NOS 2020, Falklands documentaries. If BBC audio is claimed, cut audio (no replacement narration).
+The watermark on the England-goal scan is faint "elgrafico" tint; no third-party logos/URLs burned in on any frame checked (24 frames across the film). Covers with El Gráfico masthead were NOT used.
+
+COULD NOT BE SOURCED
+Wikimedia API/downloads were throttled (HTTP 429) for >1 h; only standard thumbnail sizes (960/1280/1920 px) were fetched, nothing bypassed, no mirrors. Search candidates not yet downloaded: Napoli champions 1987, Maradona-Platini, Barcelona 1983-84, Maradona v Real Madrid; they would replace the NOS-heavy S04 table block. No photos found for the handball, officials, Shilton/Lineker/Hodge, Estadio Azteca pre-match; no 1990/1994 non-FIFA material found. Owner can supply licensed stills; they replace graphics 1:1.
+
+OPEN ISSUES
+(1) Human watch and ear check not done. (2) Facts on graphics from general knowledge (Shilton 185 cm, Maradona 165 cm; final scorers Brown 23', Valdano 56', Rummenigge 74', Voller 81', Burruchaga 83'; FIFA.com 2002 vote; VAR 2018): fact-check before upload. (3) Photo captions: "Maradona v Italy" is the 5 Jun 1986 group match; the England photo shows goal 2 (not the handball). (4) Closing references card is unchanged from v4 (does not list the Commons photos); the photo credits are on screen at each still and in DESCRIPTION.txt. (5) Opening warning names only Falklands footage.
+Thumbnail unchanged (review/maradona_thumb_v1).
+Upload plan (needs owner approval): upload as a new video; keep v3 until checked.
