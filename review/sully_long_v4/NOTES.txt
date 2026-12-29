@@ -1,0 +1,12 @@
+Sully long v4 (stills edition), 29 Dec 2026. Nothing uploaded or scheduled. Supersedes v3 (v3 kept until owner decides).
+Owner feedback 29 Dec: no unnecessary motion graphics, use stills when footage is short. v4 is v3 with 3 graphic spans replaced, audio untouched (copied bit-for-bit, so narration, music, chapters and timings are identical):
+ - 5:00.0-5:04.3 water-temperature graphic -> NTSB photo of the aircraft afloat with banner "Water 41 F / 5 C, wind chill 2 F" (still, slow zoom)
+ - 6:33.4-6:42.7 life-preserver pictogram -> NTSB photo, slow pan across the passengers, banner "2 of 155 people put on life preservers" (still)
+ - 7:09.0-7:44.4 three audio-waveform cards (ABC News Radio audio) -> continuous Coast Guard camera footage (from 335 s), labelled "Audio: ABC News Radio, 2009" (partial match: not a picture of the interview)
+Kept as graphics (they explain routes, runways and timings no photograph can show): the maps (hook, S01, S04, S07-S09b), thrust, QRH, crew, ferries timeline, simulator grid, touchdown side view. Say if you want any of these swapped too; the only real photographs reachable right now are the NTSB report figures (Wikimedia/Flickr returned HTTP 429 all afternoon, not circumvented).
+FILE: sully_long_v4_1080p.mp4 1920x1080 30 fps, video 499.867 s / audio 499.866 s (match), -16.0 LUFS integrated, TP -4.3 dBFS, 93 MB. Frames at the three splice points checked.
+REAL-FOOTAGE SHARE (strict, moving): v3 164.6 s + 35.4 s = 200.0 s of 499.9 s = 40.0% (v3: 32.9%). Stills 13.6 s (2.7%) on top = 42.7% real picture. Still below the 70% standard, not padded.
+Motion graphics + audio-over-graphic now about 173 s (34.7%), down from about 222 s. Remaining: document/quote cards 86.2 s, title cards 33.4 s.
+SOURCES: about 11-12 distinct (unchanged). Photo credit: NTSB Figure 2 prints none; US government report, rights treated as public domain, flagged in the description.
+Music: A "Heart of Nowhere" (in film), B preview "Atlantean Twilight", Kevin MacLeod CC BY 4.0. Not verified by human listening.
+OPEN: owner decision on accepting ~40% real footage; music A/B; swap remaining graphics for photos once Wikimedia is reachable.
