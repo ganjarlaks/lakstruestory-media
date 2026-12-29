@@ -1,0 +1,56 @@
+SHOT LEDGER v4 (from gen_plan_v4.py -> sh_plan.json; block start times in the master; 0.2 s cross-fades). Replaces every FIFA-claimed picture window of v3. Columns: kind, item, start s, length s | picture | visual-match (STANDARD-VISUAL-MATCH-2026-12-29): what the viewer sees | why it matches | rating
+
+CARD       open         0.0   7.0 |
+CLIP+SOUND HOOK         7.0  18.3 | GFX hook | audio BBG1 56.9-74.4 | Scoreboard card: Argentina v England, 0-0 flips to 1-0 at the 51st minute; BBC live commentary audio | The commentary calls the first goal; the card shows the match, the score change and the minute. Not a picture of the moment itself (no rights-clear match picture exists) | partial
+FOOT       S01         25.3  13.6 | GFX s01 | Match card: Argentina v England, World Cup quarter-final, 22 June 1986, Estadio Azteca | Names the match, date and stadium the sentence names | match
+FOOT       S01b        38.9   9.8 | GFX s01b | Card: the record in three parts (1982 war, 22 June 1986 two goals in four minutes, 2005 admission) | Mirrors the three things the sentence promises | match
+CARD       ch1         48.6   2.6 |
+FOOT       S02         51.2   8.9 | NEIND 26.0-30.4 ; NEIND 150.0-154.4 | NOS 2020 report: Villa Fiorito street, boy with ball (unchanged from v3) | Same place and period | match
+CLIP+SOUND POOR        60.1  15.4 | RTVE 218.0-232.6 | audio RTVE 218.0-232.6 | RTVE 1982 interview, real sound (unchanged) | Maradona himself | match
+FOOT       S03         75.5   5.6 | NEIND 54.0-59.6 | NOS 2020 archive of the young Maradona (unchanged) | Same person, early career | match
+CLIP+SOUND BOY         81.1  11.0 | NLIFEB 8.4-18.6 | audio NLIFEB 8.4-18.6 | NOS 2020 boy clip, real sound (unchanged) | Same person as a boy | match
+FOOT       S03b        92.1   7.0 | NLIFE 47.0-50.5 ; NLIFE 56.0-59.5 | NOS 2020 archive: young Maradona, Barcelona/Napoli years (unchanged) | Same person and period | match
+FOOT       S04         99.1   9.7 | GFX m1 ; NLIFE 65.0-67.9 | Five-dates table + NOS Napoli footage (unchanged) | Same career dates | match
+FOOT       S05        108.8   4.9 | FK20 6.0-10.9 | Crowd with flags in the Plaza de Mayo (Twentieth Century Battlefields, FK20 6.0-10.4 s) | Argentine public mood around the war that the sentence says made the match 'about more than football'. New in v4 (replaces BBC pre-match). | partial
+CARD       ch2        113.6   2.6 |
+FOOT       S06        116.2  12.7 | FKR 66.0-70.5 ; FKR 138.0-142.5 ; FKR 208.0-211.6 | Falklands War archive (unchanged) | Same event | match
+FOOT       S06b       128.9   2.7 | FKR 278.0-280.7 | Falklands archive (unchanged) | Same event | match
+FOOT       S07        131.6   7.8 | FKR 420.0-423.9 ; FK82 363.0-366.9 | Falklands archive (unchanged) | Same event | match
+FOOT       S07b       139.4   9.5 | GFX m2 ; FKR 523.0-525.5 | Falklands timeline table m2 + archive (unchanged) | Same dates and figures | match
+FOOT       S08        148.9   8.9 | RTVE 150.0-154.4 ; RTVE 190.0-194.4 | RTVE 1982 footage of Maradona (unchanged) | Same person and year | match
+FOOT       S09        157.8  11.1 | FK20 14.0-18.5 ; FK20 60.0-63.6 ; FK20 70.0-72.9 | FK20 14.0-18.6, 60.0-63.7, 70.0-73.0: British and Argentine political and street archive | Diplomatic freeze and the Falklands aftermath; replaces NOS 2020 insert. Period-correct but not a picture of 'restored relations in 1990' | partial
+CARD       ch3        168.9   2.6 |
+FOOT       S11        171.5   7.7 | GFX s11 | Card: kick-off at midday, venue, referee, linesman | Gives the facts of the sentence as text | match
+FOOT       S11b       179.2   7.3 | GFX s11b | Bar chart: Shilton 185 cm v Maradona 165 cm | Shows the height difference the sentence states (figures from general knowledge, verify) | match
+FOOT       S12        186.5  10.5 | GFX hand | Schematic pitch: Hodge, Shilton, Maradona, the looping clearance, 51st minute (labelled schematic) | Reconstruction of exactly the move the sentence narrates | match (reconstruction)
+FOOT       S12b       197.0   1.7 | GFX hand_end | Schematic: ball in the net, GOAL Argentina 1, England 0 | Same moment | match (reconstruction)
+CLIP+SOUND CALL1      198.8  25.2 | STILL magazine scan (maradona-1986) + zoom | audio VHM1 44.8-69.2 | Magazine scan still: Maradona in blue Argentina shirt at the 1986 World Cup (slow zoom); radio call audio, translated captions | The caption text carries the call; the still shows Maradona at that World Cup, not the specific moment (labelled) | partial
+FOOT       S13        224.0   8.0 | GFX officials | Schematic: referee and linesman positions, 'flag stays down' | Shows the two officials the sentence names | match (reconstruction)
+FOOT       S13b       231.9   8.7 | GFX s13b | Card: after the match, the referee (doubts; FIFA instruction; the goal stood) | Mirrors the sentence | match
+FOOT       S14        240.6  10.1 | GFX m4 | Quote card: 'A little with the head of Maradona, and a little with the hand of God.' | Shows the quote the sentence reports | match
+FOOT       S14b       250.7   1.5 | GFX s14b | Card | The phrase 'the name stuck' on the quote card | match
+FOOT       S15        252.3   5.1 | GFX run_start | Schematic: Maradona in his own half, 55th minute, near the centre circle | Shows the position described | match (reconstruction)
+FOOT       S15b       257.4  11.3 | GFX s15b | Table of the six defenders in order | Lists exactly the six names in the sentence | match
+CLIP+SOUND G2LIVE     268.7  29.8 | GFX run | audio BBG2 18.8-47.8 | Schematic run path with the six England players, GOAL Argentina 2, England 0; BBC live commentary audio | Draws the run the commentator calls (timed to the call). Not match picture | match (reconstruction)
+FOOT       S16        298.5   5.1 | GFX s16 | Card: Goal of the Century, FIFA.com fans, 2002 | Mirrors the sentence | match
+CLIP+SOUND LINEK      303.6  35.0 | BBCA 0.0-34.2 | audio BBCA 0.0-34.2 | BBC Archive: Lineker meets Maradona, real sound (unchanged) | Same two people | match
+FOOT       S17        338.6   9.7 | GFX m3 | Table of scorers: 51st, 55th Maradona, 81st Lineker, final 2-1 | Mirrors the sentence | match
+FOOT       S17b       348.3   7.1 | GFX s17b | Card: the final, 29 June 1986, 3-2, Maradona lifts the World Cup | Mirrors the sentence | match
+CLIP+SOUND TROPHY     355.4  22.8 | GFX trophy | audio BBFIN 56.0-78.0 | Scorers table for the final (Brown, Valdano, Rummenigge, Voller, Burruchaga); BBC final audio | The audio is the BBC trophy scene; the picture lists the goals. Not the trophy picture | partial
+CARD       ch4        378.2   2.6 |
+FOOT       S16b       380.8   6.9 | GFX s16b | Card: video assistant referees, 2018, first use | Mirrors the sentence | match
+FOOT       S18        387.8   5.2 | BBEND 104.0-109.2 | Bobby Robson, BBC interview (unchanged) | Same person | match
+CLIP+SOUND ROBSON     393.0  15.6 | BBEND 118.0-132.8 | audio BBEND 118.0-132.8 | Bobby Robson, BBC real sound (unchanged) | Same person | match
+CLIP+SOUND KEEGAN     408.6   9.8 | BBEND 222.0-231.0 | audio BBEND 222.0-231.0 | BBC studio, real sound (unchanged) | Same programme | match
+FOOT       S19        418.4   7.0 | M2000 240.0-247.0 | FIFA Player of the Century gala 2000 (unchanged) | Same year as the book; not the book | partial
+FOOT       S19b       425.3   6.7 | BADIA 580.0-586.7 | Badia y Cia 1987 (unchanged) | Argentine TV; v3 caveat: not the 2005 show | partial
+FOOT       S20        432.0   3.6 | GFX s20 | Card: Peter Shilton, reply: rejected the apology, too late | Mirrors the sentence | match
+FOOT       S20b       435.6   7.0 | GFX m5 | Table: after the match in dates (2005, 2015, 2020, 2022) | Lists the 2015 visit and the other dates | match
+FOOT       S21        442.6   8.4 | GFX s21 | Card: the shirt, swapped with Steve Hodge, auction May 2022, over seven million pounds | Mirrors the sentence | match
+FOOT       S22        451.0   5.3 | NEIND 98.0-103.3 | NOS 2020 Maradona footage (unchanged) | Same person | match
+FOOT       S23        456.3   5.1 | NEIND 90.0-92.5 ; NEIND 70.0-72.5 | NOS 2020 Napoli footage (unchanged) | Same club | match
+FOOT       S22b       461.4  12.6 | GFX s22b | Card: what the record shows (first goal a handball; officials saw no handball; cameras did; it stood; England went home) | Mirrors the sentence | match
+CARD       close1     474.0   7.0 |
+CARD       refs       481.0   9.0 |
+
+Narration text per item: see maradona_long_v4_script.txt (unchanged from v3).

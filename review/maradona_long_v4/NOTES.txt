@@ -1,0 +1,41 @@
+DIEGO MARADONA LONG v4 - NOTES (29 Dec 2026). Built from v3 for the two FIFA Copyright-Visual claims on the scheduled long (dwuLSgy1wbM). v3 stays untouched in review/maradona_long_v3. Not uploaded, not scheduled, nothing deleted.
+Title: Diego Maradona : The Hand Of God (approved 28 Dec; music option A "Rising Tide" approved 29 Dec 11:41). Owner approved replacing the claimed windows 29 Dec 14:54.
+
+WHAT CHANGED (picture only; narration, timing, chapter cards, music and loudness identical to v3)
+Audio stream = the v3 AAC stream copied bit for bit (-c:a copy): -15.9 LUFS, true peak -5.8 dBFS (ebur128 re-measured on the v4 mp4). Video and audio both 490.000 s (14,700 frames). All chapter times unchanged: 0:48, 1:53, 2:48, 6:18; closing line card 7:54 (7 s), references card 8:01 (9 s, text updated).
+Every picture window that came from the FIFA/BBC/NOS-1986/FIFA TV/1986-film match feeds was replaced (not only the claimed ones), per the owner's rule "no FIFA/BBC World Cup match footage anywhere".
+Claimed windows (YouTube Content ID, v3 timecodes) and what now sits there:
+ 0:07-0:48  BBC hook + S01 + S01b -> GFX hook (scoreboard 0-0 flips to 1-0 at the 51st minute, BBC live commentary AUDIO kept), GFX s01, GFX s01b (cards)
+ 3:06-3:52  S12, S12b, CALL1, S13 -> schematic pitch of the 51st-minute move (hand, hand_end), MAGAZINE-SCAN STILL under the radio call (slow zoom, translated captions, picture credit on screen), schematic officials
+ 4:12-4:17  S15 -> schematic: Maradona in his own half (run_start)
+ 4:28-4:58  G2LIVE (BBC live goal-2 commentary AUDIO kept) -> schematic run path timed to the call (gfx run, GOAL banner at the goal)
+ 5:55-6:18  TROPHY (BBC final audio kept) -> scorers table of the final (gfx trophy)
+ 6:20-6:27  S16b -> VAR card (2018, first use)
+Other windows from the same source families, also replaced: S01/S01b BBG1 (0:25-0:49), S05 BBPRE (1:49 -> now FK20 crowd, Plaza de Mayo), S11/S11b BBPRE (2:51-3:06 -> bar chart + card), S13b/S14/S14b NHAND (3:52-4:12 -> card, quote card, card), S15b M18 FIFA TV (4:17-4:28 -> table of the six defenders), S16 M86+HER (4:58-5:03 -> card), S17 BBLIN and S17b BBFIN (5:38-5:55 -> scorers table m3, final card), S20/S20b/S21/S22b BBEND and BBG2 inserts (7:12-7:41 -> cards and tables), S09 NLIFE insert (2:37 -> FK20 archive).
+Unchanged real footage: Falklands documentaries (FKR/FK82/FK20), RTVE 1982 interview, NOS 2020 childhood/Napoli reports (NEIND/NLIFE/NLIFEB), BBC Archive Lineker interview (LINEK), Badia 1987, FIFA gala 2000, BBC pitch-side/studio interviews S18/ROBSON/KEEGAN (BBEND 104, 118, 222).
+
+NEW MATERIAL
+Schematic graphics (mkgfx_v4.py, channel-made, every one labelled "schematic / positions approximate" on screen): hook, s01, s01b, s11, s11b, hand, hand_end, officials, s13b, m4 (quote card, text identical to S14), s14b, run_start, s15b, run, s16, m3, s17b, trophy, s16b, s20, m5, s21, s22b. m3/m4/m5 are regenerated with the same text as v3 (m5 keeps the v3 "touched the ball with his hand" wording).
+Still: ONE (magazine scan, archive.org item maradona-1986, uploader "Parsanica", public-domain mark by the uploader, original photographer and agency unknown, provenance unverified). It shows Maradona in the Argentina blue away shirt at the 1986 World Cup; it is labelled "Picture: magazine scan, photographer unknown" and is NOT claimed to be the 22 June goal. Used once (2 uses allowed). RIGHTS RISK: a magazine scan can still be someone's copyrighted photo; remove or swap if the owner prefers.
+Why graphics and not stills: no rights-clear photo of the 22 June 1986 match could be reached. Match photos are agency (Getty) only; commons.wikimedia.org returned HTTP 429 to the sandbox (logged, not bypassed); the archive.org image items searched were cartoons, screenshots or coupons. The owner photo assets/story_photos/diego_maradona.jpg shows Maradona in a Napoli shirt (late 1980s), so it was not used in the 1986 match windows. Owner may supply licensed 1986 match stills; they would replace the graphics 1:1.
+
+STRICT REAL-FOOTAGE SHARE (computed from the shot plan block by block; denominator = full runtime 490.0 s)
+(a) ALL real moving footage = 186.9 s -> 38.1%. The rest: schematic/table graphics 240.5 s (49.1%; includes 71.1 s under the three BBC-audio clips), cards 33.4 s, the magazine-scan still 25.2 s, gaps 4.0 s.
+(b) Excluding compilation re-uses (NOS 2020 NEIND+NLIFE+NLIFEB, Falklands documentaries FKR/FK82/FK20) = 100.3 s -> 20.5%.
+BOTH ARE FAR BELOW THE 70% STANDARD (v3 was 82.0% / 64.2%). This is the direct cost of removing the match feeds; the owner has to accept it or supply other pictures. Real footage by source: BBCA 34.2 s, BBEND 29.0, NEIND 24.8, RTVE 23.5, FKR 21.8, FK20 16.0, NLIFEB 10.2, NLIFE 9.9, M2000 7.0, BADIA 6.7, FK82 3.9.
+Sources: 13 Internet Archive video/image items + 4 text/book/auction references = 17 (v3: 21; below the >=20 standard because the FIFA TV, 1986 archive film, laSexta and two NOS 1986 items were dropped).
+Motion graphics share is ~49%: the owner already criticised "too many motion graphics" on the Jack Ma film; here they are the only claim-safe picture for the 1986 match, labelled as reconstructions (STANDARD-VISUAL-MATCH rule 3).
+
+REMAINING CONTENT ID RISK (per source)
+- BBC World Cup Classics, England v Argentina (HOOK 18.3 s, G2LIVE 30 s audio): the commentary AUDIO is still the BBC live broadcast. The two claims were Copyright-Visual, so audio may pass, but an audio match is possible. If it claims, cut the audio (no replacement narration exists for these 48 s).
+- BBC final audio (TROPHY, 22.8 s): same, audio only.
+- BBC pitch-side and studio interviews (S18 5.2 s, ROBSON 14.8 s, KEEGAN 9.0 s; 29.0 s of picture in total) are still BBC World Cup Classics picture and sound from the claimed item's family; the v3 claims did not name these windows, but they come from the same upload and can be claimed.
+- Radio call (CALL1, 25.2 s): Argentine radio audio over the magazine scan. Low-to-moderate.
+- BBC Archive Lineker interview (LINEK 35 s): unchanged, no claim found in v3 scan.
+- RTVE 1982, Badia 1987, FIFA gala 2000, NOS 2020 reports, Falklands documentaries: unchanged from v3; no claim reported on v3 for these.
+- FIFA claim sources "World Cup Rematch: Argentina 2-1 England" and "ALL-TIME Best Celebrations In World Cup History": no picture from either match feed remains. Whether YouTube clears the claim can only be seen after a (private/unlisted) test upload.
+
+OPEN ISSUES
+(1) Human watch of the whole film and ear check of the music (not human-reviewed). (2) S19 autobiography wording and the new graphics facts (Shilton 185 cm, Maradona 165 cm; final scorers Brown 23', Valdano 56', Rummenigge 74', Voller 81', Burruchaga 83'; FIFA.com 2002 vote; VAR first used at the 2018 World Cup) come from general knowledge, not a source read in this session: fact-check before upload. (3) Graphic positions are approximate and the run path/timing is a schematic fitted to the commentary. (4) Real share 38.1% and 17 sources do not meet the standard (see above). (5) Opening-card warning names only the Falklands War footage (unchanged from v3).
+Thumbnail unchanged (review/maradona_thumb_v1).
+Upload plan (needs owner approval): upload v4 as a NEW video; keep the claimed v3 long (dwuLSgy1wbM) until v4 is checked, then delete it; the two Shorts stay as they are.
