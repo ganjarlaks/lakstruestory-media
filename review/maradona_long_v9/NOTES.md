@@ -1,0 +1,7 @@
+# Maradona long v9 (with goals) - 30 Dec 2026
+File: maradona_long_v9_1080p.mp4, 481.9 s (8:01.9), -16.0 LUFS, TP -5.2 dBFS. Narration/audio mix identical to v8 (same block lengths); only pictures changed.
+Owner feedback fixed: (1) every picture re-matched to its narration line; (2) real goal footage is the hook and sits under the goal lines; (3) data/quote/date/VAR graphics removed (only open, 4 chapter cards, closing, 2 refs cards remain).
+Goal footage: HOOK = BBC live (BBC_G1 33-39 s), S12/S12b = first goal, NOS_LIFE 82-95 s (jump 90.5, ball in net ~91.3), CALL1 = BBC replays 54-61 + Argentine TV (VHM1 0-4.2), S15/S15b/G2LIVE = second goal run NOS_GOAL 0-23.4, S16 FIFA TV (M201808) 6-11.5, S16c Argentine radio-call video VHM2 52-60, S17 Lineker goal BBC_LIN 3-12.8.
+Rights: all of the above is 1986 world-feed / FIFA-claimable. Approx. match-feed seconds in film: ~248 s of 482 (incl. some NOS biography clips); goal-action blocks ~83.5 s. See SHOT_LEDGER.tsv (block, film time, source, source start, duration) to check Studio claim timestamps after a PRIVATE upload.
+Known small points: S20bn re-uses BBG1 44-51 (overlaps 49-51 celebration also in CALL1); S12b/S16b include short appeals/celebration frames; BBC score bug visible on some BBG1/BBLIN frames; honest strict-match not re-measured for v9 (needs producer QA).
+Short A v8 (review/maradona_shorts_v8): 25.14 s, -16.1 LUFS, TP -4.8; hook = goal footage (BBC_G1 33-38 s) with first caption at 0.00 s; no title card; standard combined closing card 3.4 s.
