@@ -8,7 +8,7 @@ Limit of this QA: the ASR tool (faster-whisper) is broken in this sandbox (PyAV 
 The v2 blocker is fixed. No new mismatch, burned tag or third-party mark found. Waivers below need the owner's yes before scheduling. Nothing was uploaded or scheduled.
 
 ## 1. Hook man (the v2 blocker): FIXED
-- Long 4.9-15.7 s: full-res frames at 5, 7, 9, 11, 13 s show the same man throughout: clean-shaven, thin face, green John Deere cap, checked collar under a green sweater (porch footage, then the smiling at-home take at 13 s). The moustached red-cap man is gone. 15 s is the snowed-in lodge, then the 1:43... chapter flow is unaffected.
+- Long 4.9-15.7 s: full-res frames at 5, 7, 9, 11, 13 s show the same man throughout: clean-shaven, thin face, green John Deere cap, checked collar under a green sweater (porch footage, then the smiling at-home take at 13 s). The moustached red-cap man is gone. 15 s is the snowed-in lodge.
 - Short A 0-5.4 s: frames at 0.5, 2, 3.5, 5 s show the same clean-shaven green-cap man (KIMA interview face), captions "THAT'S MY LIFE." / "SPIRIT LAKE AND MOUNT ST. HELENS IS MY LIFE, FOLKS." / "I'VE LIVED THERE 50 YEARS." / "IT'S A PART OF ME." The face is soft and enlarged (VHS source) but legible.
 - Honest note: the picture is other takes of Truman, not lip-synced to the hook words (disclosed in NOTES). Several long frames are motion-blurred in the source (7 s). Acceptable.
 
