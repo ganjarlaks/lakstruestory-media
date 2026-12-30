@@ -1,0 +1,7 @@
+Maradona Short A v6 (97vaSbf_tdM replacement). 27.14 s, 1080x1920, -16.1 LUFS, true peak -4.8 dBFS.
+Order: hook 5.2 s -> 3 narration lines -> 2.0 s silent TITLE CARD -> 3.4 s voiced closing card (as per owner rule).
+Hook: Argentine radio call audio (VHM1) over cleared Badia 1987 interview footage. No BBC / world-feed match picture anywhere in the Short.
+Picture: BBC Archive interview (BBCA), Falklands films (FKR) and Badia interview only; no match footage, no stills.
+Burnt captions: translated radio call in 4-word chunks over the hook; narration captions aligned by word timing (faster-whisper word timestamps matched to the script text), 3-word chunks. Not proportional-by-characters any more.
+No human watch/listen pass; checked frames at 1.5/4/8/15/22.5/23.8/25.5/26.5 s.
+Caveat: closing card itself already prints the title, so title card and closing card show the title back to back (as specified).
