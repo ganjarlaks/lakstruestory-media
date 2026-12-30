@@ -1,0 +1,5 @@
+Shorts for "Harry Truman : Mount St. Helens Eruption" (same title as the long).
+Short A (24.5 s): real Truman interview audio hook (frame 0 = his face), then narration. Slot 08:00 JKT YT+TikTok.
+Short B (26.8 s): "Fifty-seven people died." first, Johnston's last radio message in narration. Slot 23:00 JKT YT only.
+No opening card; yellow key words; footer A TRUE STORY + title; 3.4 s voiced closing card. Loudness about -16 LUFS, peak -2.3 dBFS.
+Flags: Truman interview and footage are KIMA 240p TV capture (Content ID risk); Johnston identified from USFS narration; short B shows Johnston/crater frames from the USFS film while narration reads the radio line.
