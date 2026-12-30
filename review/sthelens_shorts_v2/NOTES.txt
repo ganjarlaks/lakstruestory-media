@@ -1,0 +1,6 @@
+Shorts v2 (QA fixes + owner rule 30 Dec 09:54). Order: content -> 2.0 s silent title card -> 3.4 s voiced closing card (locked closing voice, starts 0.5 s in).
+A: 26.7 s. B: 28.9 s. 1080x1920, picture y0-1344 crop-to-fill, black below, Poppins Bold 95.3 white captions via ASS (no outline, 2 lines), footer A TRUE STORY + title.
+Captions checked against ASR word timestamps of the final voice track (cue starts within about 0.2 s of the spoken words).
+A: north-face slide now shows the NARA arc.13364 slide sequence (996-1005 s). B: Vancouver line over the eruption blast.
+Loudness A -16.3 LUFS / TP -2.4; B -16.5 / TP -2.4 (limiter ceiling about -2.1).
+Flags: hook man wears a red cap; the audio identifies him as Truman ("a part of Truman, and I'm a part of it") but the cap differs from the green cap elsewhere. Confirm. Johnston on camera is identified from the USFS narration only; the film states some scenes are re-created.
