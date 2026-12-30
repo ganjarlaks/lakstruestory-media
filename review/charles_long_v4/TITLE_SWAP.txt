@@ -1,0 +1,9 @@
+TITLE VARIABLE: single source of truth = TITLE.txt (line 1). Current: King Charles : The Affair That Shook The Crown
+Plain-text files containing the title (replace with sed, one pass):
+  review/charles_long_v2/TITLE.txt, DESCRIPTION.txt, NOTES.txt, SCRIPT.md (heading)
+  review/charles_shorts_v2/TITLE.txt, SHORT_A_DESCRIPTION.txt, SHORT_B_DESCRIPTION.txt
+Rendered into pixels (must be re-rendered, cannot be sed-ed):
+  Long film: opening card (0:00-0:08), closing card "close1" (7:48-7:58), (refs card has no title); chapter cards have none.
+  Thumbnail: review/charles_thumb_v1/LTS_charles_long_thumb_v1.jpg
+  Shorts A and B: the footer "A TRUE STORY / <title>" on every frame, and the 3.3 s closing card (last 3.3 s).
+Re-render plan if the title changes: re-make the 3 long-film card segments and Short footer/closing layers with the card template (no template changes), then patch in place as done for v2 (overlay + one re-encode). Audio does not contain the title.
