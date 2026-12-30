@@ -63,7 +63,7 @@ Upload as a NEW video now, private/unlisted first; do not schedule public until 
 - W2 residual claim risk: 10 s second-goal run, 4 s Cup kiss, about 31 s FIFA gala footage, BBC pictures about 102 s plus BBC audio 10.6 s; if Studio flags a claim the fix is a Studio trim of the named window.
 - W3 Wikimedia public-domain status of the El Gráfico scans rests on the uploader's assertion.
 - W4 radio audio over interview pictures at HOOK and CALL1 (labelled in the narration and captions only).
-If the owner will not accept W2: replace 4:16-4:26 with the gala/Badia footage and cut S15/S15b to the narration without footage; this fails nothing more (visual match already waived) but cuts about 1:00 of runtime? No: replacing picture only keeps the runtime. It is a 30-minute rebuild; I would not hold the upload for it.
+If the owner will not accept W2: replace the picture at 4:16-4:26 with gala/Badia footage under the same narration (runtime unchanged, visual match already waived). About a 30-minute rebuild; I would not hold the upload for it.
 
 ## F. Short A v6 (27.14 s, 1080x1920)
 | # | Item | Result | Evidence |
