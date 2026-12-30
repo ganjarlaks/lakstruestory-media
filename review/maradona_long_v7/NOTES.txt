@@ -1,0 +1,35 @@
+MARADONA LONG v7 - build notes (fork of Ed, 30 Dec 2026). NOT uploaded, NOT scheduled. Nothing posted.
+Response to producer QA of v6 (review/maradona_qa_v6/QA.md, verdict FIX FIRST).
+
+STATUS OF THE MP4: a pre-fix render was built first (strap visible at the end of the TROPHY shot). A server restart interrupted the rebuild; it is re-queued. See STATUS at the bottom for which mp4 is in this folder.
+
+NUMBERS (SHOT_LEDGER.txt, rated shot by shot, honest)
+- Runtime 8:00.7 (480.7 s), video = audio. Loudness -16.0 LUFS integrated, true peak -5.8 dBFS (first render).
+- Exact visual match (strict): 291.0 s = 60.5%  (v6: 40.0%). GOAL OF 70% NOT MET.
+- Partial match (right subject, wrong moment or other match): 114.9 s = 23.9%
+- Cards/graphics made by the channel (VAR card, dates card, referee card, Maradona quote card): 32.7 s = 6.8%
+- Stills (photos): 40.2 s = 8.4% of runtime (limit 10%)
+- Opening/chapter/closing/references cards: 42.0 s = 8.7% (not counted as stills)
+- Why 70% was not reached: the only clean 1986 England picture available is NOS 2020 NLIFE 81-117 and NEIND 108-115. It is reused several times (65 overlap warnings, treated as replays). There is no cleared picture of the referee, Dochev, Shilton, Lineker's header or the press conference, so those lines are rated partial or card.
+
+AGAINST THE 7-POINT FIX LIST
+1. laSexta Heroes (Korea match) removed completely. BBC pre-match footage removed. Pictures for the match now come from NOS 2020 compilations (NLIFE, NEIND), BBC studio retrospective, RTVE, Badia, FIFA gala, Falklands films, photos. Ch.3 handball/Shilton/linesman: handball and linesman have on-point NOS pictures; Shilton and Dochev are honest partials.
+2. BBC commentary audio: hook 5.0 s (was ~8), second goal 11.2 s (was ~18), final 8.6 s (was ~12). Total about 25 s (v6 about 69 s). Picture and audio cut together.
+3. BBC line-up cards, Ulloa linesman card, Lineker strap, striped bug: none remain. Robson/Keegan are full-bleed (BBC studio crop 900x560).
+4. Other-match shots: the Korea/Italy-type shots are gone; shots from other matches are rated partial in the ledger and none carries a source tag.
+5. Closing card 5.0 s ("A handball, and a masterpiece. Both are in the record."). References split in two 6.0 s cards at larger type; third Falklands film added.
+6. Wording: opening warning now reads "news reports on Maradona's death" and matches the description. VAR card: "Review of clear errors in key decisions". 2015: FourFourTwo (15 Nov 2022) says Maradona visited Bin Nasser's HOME and gave him a signed shirt; it does NOT say Tunisia, so the film says "at his home". Shilton: MercoPress 2 Feb 2008 reports him calling the apology "too little, too late"; the film says that, dated 2008.
+7. Sources: counted as items AND originators. Moving-image items listed: 12 (BBC x3 [WCC England, WCC final, BBC Archive Lineker/studio], radio call, NOS x2, RTVE, Badia, FIFA gala, Falklands x3). Distinct originators for moving images: 8 (BBC, Argentine radio, NOS, RTVE, Badia y Cia, FIFA, plus the Falklands films from 3 producers). Photos: 9 files from Wikimedia Commons, about 5 photographers/outlets (El Gráfico, Chprintzer, Fumagalli, others) -> one hosting source. Articles/books: FourFourTwo, MercoPress, Sotheby's, the autobiography.
+
+NEW FACTS ADDED (from my own knowledge, NOT web-verified this session; please check): England needed a Lineker hat trick v Poland; Argentina won group A; Burruchaga scored the 83rd-minute winner after a Maradona pass; Maradona won the 1986 Golden Ball with 5 goals; Víctor Hugo Morales's "barrilete cósmico" call. 2005/2008 items on the dates card are from web sources noted above.
+
+CLAIM RISK
+- Picture source for 1986 England match is now NOS's own 2020 edit, which still contains world-feed images. Risk medium-low, lower than laSexta/BBC. Content ID may still match; no automated check done.
+- BBC commentary audio is 25 s. BBC studio retrospective pictures (Robson, Keegan, post-match) remain; no BBC graphics.
+- NOS "Maradona 2020" strap exists at NLIFE 269+; avoided.
+- Wikimedia photos: "public domain" is the uploader's assertion (Argentine press); not independently verified. st_goal2b uses the repo file v5 c_goal_clean.jpg, which I believe is a cleaned copy of Maradona_pateando_v_inglaterra.jpg (same size); unverified.
+
+NOT DONE / OPEN
+- No human watch/listen pass; producer QA re-run is the coordinator's.
+- No full decode-error scan of the final mp4 beyond the loudness pass.
+- Keep v3 up until Studio shows no claim on the new upload; nothing uploaded.

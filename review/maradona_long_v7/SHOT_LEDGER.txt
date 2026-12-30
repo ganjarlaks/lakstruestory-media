@@ -1,0 +1,58 @@
+SHOT LEDGER v7 (gen_plan_v7.py -> sh_plan_v7.json; 0.2 s cross-fades). Columns: kind, item, start s, length s | picture | visual-match note | rating
+CARD       open          0.0   5.0 |
+CLIP       HOOK          5.0   5.8 | NLIFE 90.0-96.0 | NOS 2020 edit of the England match: the jump for the ball and the England appeals, under BBC commentary audio "Maradona handled it in" (5 s) | match
+NAR        S01          10.8  13.6 | NLIFE 83.0-88.7 ; NEIND 109.0-112.0 ; NLIFE 99.0-104.1 | England v Argentina in play, 22 June 1986 (NOS 2020 edit of archive film) | match
+NAR        S01b         24.4   9.8 | NLIFE 115.0-117.0 ; NEIND 64.0-67.5 ; NLIFE 104.0-108.5 | Goal two run and Maradona after the goals; no picture of the war or of the press conference in this shot | partial
+CARD       ch1          34.1   5.0 |
+NAR        S02          39.1   8.9 | NEIND 26.0-30.5 ; NEIND 150.0-154.5 | NOS 2020 report: Villa Fiorito street | match
+CLIP       POOR         48.0  15.4 | real clip with sound | POOR | match
+NAR        S03          63.4   5.6 | NEIND 54.0-59.8 | NOS 2020 archive: young Maradona | match
+CLIP       BOY          69.0  11.0 | real clip with sound | BOY | match
+NAR        S03b         80.0   7.0 | STILL st_boca 2.5s ; STILL st_barca 2.5s ; NLIFE 47.0-49.2 | Photos: Boca 1981, Barcelona v Real Madrid 1983 (Chprintzer); NOS 2020 archive footage | match
+NAR        S04          87.0   9.7 | STILL st_team87 3.4s ; STILL st_platini 3.4s ; NLIFE 65.0-68.1 | Photos: Napoli champions 1987, Maradona-Platini 1987; NOS 2020 footage | match
+NAR        S05          96.7   4.9 | NLIFE 100.0-105.1 | England v Argentina in play (NOS 2020 edit) | match
+CARD       ch2         101.5   5.0 |
+NAR        S06         106.5  12.7 | FKR 66.0-70.6 ; FKR 138.0-142.6 ; FKR 208.0-211.7 | Falklands archive | match
+NAR        S06b        119.2   2.7 | FKR 278.0-280.9 | Falklands archive | match
+NAR        S07         121.9   7.8 | FKR 420.0-424.0 ; FK82 363.0-367.0 | Falklands archive | match
+NAR        S07b        129.7   9.5 | FKR 523.0-527.9 ; FKR 560.0-564.9 | Falklands archive | match
+NAR        S08         139.2   8.9 | RTVE 150.0-154.5 ; RTVE 190.0-194.5 | RTVE 1982 footage of Maradona | match
+NAR        S09         148.1  11.1 | FK20 14.0-18.6 ; FK20 60.0-63.7 ; FK20 70.0-73.0 | British/Argentine street and political archive, period-correct | partial
+CARD       ch3         159.2   5.0 |
+NAR        S11         164.2   7.7 | NLIFE 81.0-88.9 | England v Argentina in play, wide shots of the Azteca pitch (NOS 2020 edit) | match
+NAR        S11a        171.9   6.7 | STILL st_italy 6.7s | Photo of Maradona in Argentina v Italy, 1986 group stage (El Gráfico, Commons PD); no picture of England v Poland | partial
+NAR        S11b        178.6   7.3 | NEIND 108.0-111.4 ; NLIFE 89.0-93.1 | Goalmouth and Maradona in blue, same match; no picture of the height comparison | partial
+NAR        S12         185.9  10.5 | NLIFE 92.5-99.1 ; NLIFE 98.6-102.7 | The jump for the ball and the appeals at the goalmouth (NOS 2020 edit); the contact itself is not clear in the wide shots | match
+NAR        S12b        196.4   1.7 | NEIND 112.0-113.9 | Maradona and a linesman with a flag, same match | partial
+CLIP       CALL1       198.2  25.2 | NLIFE 92.0-97.0 ; NEIND 40.0-44.0 ; NEIND 110.0-115.0 ; NLIFE 96.5-102.0 ; NEIND 42.0-47.7 | Goalmouth shots of the first goal and Argentina fans (NOS 2020 edit); radio call audio with translated captions | partial
+NAR        S13         223.4   8.0 | NEIND 111.5-115.1 ; NLIFE 96.0-100.6 | A linesman with a flag and play in the same match; the two officials are not named in the picture | partial
+NAR        S13b        231.3   8.7 | GFX s13b 8.7s | Card: the referee's words years later (no cleared footage of him) | card
+NAR        S14         240.0  10.1 | GFX m4 10.1s | Card: Maradona's words after the match (no cleared footage of the press conference) | card
+NAR        S14b        250.1   1.5 | NEIND 114.0-115.7 | Maradona arms out, same match | partial
+NAR        S15         251.7   5.1 | NLIFE 102.0-107.3 | Maradona starts the run near the centre circle (NOS 2020 edit) | match
+NAR        S15b        256.8  11.3 | NLIFE 107.1-117.2 ; NEIND 69.0-70.4 | The run past the England players to the goal (NOS 2020 edit) | match
+CLIP       G2LIVE      268.1  12.0 | NLIFE 246.0-258.2 | The second goal run, a second NOS 2020 cut of it, under BBC commentary audio (11 s) | match
+NAR        S16         280.1   5.1 | STILL st_goal2b 5.1s | Photo of the goal, 22 June 1986 (El Gráfico, Commons PD) | match
+NAR        S16c        285.2   7.7 | NLIFE 109.3-117.2 | The run and the goal again (NOS 2020 edit), under the radio-call sentence | match
+CLIP       LINEK       292.9  35.0 | real clip with sound | LINEK | match
+NAR        S17         327.9   9.7 | STILL st_pat 4.8s ; NLIFE 86.0-91.1 | Photo of Maradona against England (El Gráfico, Commons PD) and play in the same match; no picture of Lineker's header | partial
+NAR        S17b        337.6   7.1 | NLIFE 130.0-133.6 ; NEIND 106.0-109.7 | The 1986 final: pitch invasion and the Cup (NOS 2020 edit) | match
+CLIP       TROPHY      344.7   9.4 | NLIFE 262.0-269.0 ; NLIFE 133.6-136.2 | The Cup presented by officials and lifted (NOS 2020 edit) and the pitch after the final, under BBC commentary audio (8.6 s) | match
+NAR        S17c        354.1   7.3 | STILL st_rum 7.3s | Photo: Maradona and Rummenigge before the final; no picture of the Burruchaga goal | partial
+NAR        S17d        361.5   4.5 | STILL st_cupc1 4.5s | Photo: Maradona with the Cup (El Gráfico, Fumagalli); no picture of the Golden Ball | partial
+CARD       ch4         366.0   5.0 |
+NAR        S16b        371.0   6.9 | GFX s16b7 6.9s | Card: video assistant referees, 2018 (no cleared footage) | card
+NAR        S18         377.9   5.2 | BBEND 104.0-109.4 | Bobby Robson, BBC studio programme | match
+CLIP       ROBSON      383.1  15.6 | real clip with sound | ROBSON | match
+CLIP       KEEGAN      398.7   9.8 | real clip with sound | KEEGAN | match
+NAR        S19         408.5   7.0 | M2000 240.0-247.2 | FIFA gala 2000 | partial
+NAR        S19b        415.5   6.7 | BADIA 580.0-586.9 | Argentine TV 1987 | partial
+NAR        S20n        422.1   3.2 | BBEND 2.0-5.4 | BBC studio retrospective archive of fans in 1986; no picture of Shilton | partial
+NAR        S20bn       425.3   7.0 | GFX m57 7.0s | Card: after the match, in dates (no cleared footage of the 2015 visit) | card
+NAR        S21         432.3   8.4 | BBEND 56.0-64.6 | Post-match scenes on the pitch (BBC studio retrospective); no picture of the shirt itself | match
+NAR        S22         440.7   5.3 | NEIND 98.0-103.5 | NOS 2020: archive of Maradona; no picture of the death or the news | partial
+NAR        S23         446.0   5.1 | NEIND 92.0-97.3 | NOS 2020: Maradona at Napoli | match
+NAR        S22b        451.1  12.6 | NEIND 108.0-111.9 ; BBEND 72.0-76.4 ; NEIND 134.0-138.4 | The goal-one shots (NOS 2020) and post-match pitch (BBC retrospective) | match
+CARD       close1      463.7   5.0 |
+CARD       refs1       468.7   6.0 |
+CARD       refs2       474.7   6.0 |
