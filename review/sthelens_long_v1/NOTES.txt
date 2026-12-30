@@ -1,0 +1,11 @@
+NOTES - Harry Truman : Mount St. Helens Eruption (v1)
+Suggested slot: Thu 14 Jan 2027 (no better date found).
+Runtime 8:03. Voice -16 LUFS; final mix -16.0 LUFS, sample peak -3.1 dBFS. Music bed A: Heart of Nowhere (Kevin MacLeod, CC BY 4.0). Bed B preview: Long Note Four.
+Honest issues:
+- Distinct real moving sources: 5 (USFS film [same film as the NARA item], KIMA-TV, Keeper of the Fire, KSPS, Huber 8mm). Far below the 20-source target; not padded. Reference-only sources add ~8 more.
+- Content ID risk: KIMA, Keeper of the Fire, KSPS are TV/documentary captures. KIMA is 240p.
+- Johnston on camera is identified from the USFS narration, not a caption.
+- Chapter 3 (C1 uses KSPS 1320-1330 black-and-white eruption plume) may be an older/other eruption; verify or swap before publishing.
+- Troopship and Prohibition stills are labelled generic illustrations. Red-zone card is a motion graphic (no footage exists).
+- Pronunciation: Reid Blackburn/Landsburg heard as Reed/Landsberg by ASR; Tootle/Cowlitz spelled phonetically.
+- Visual-match audit done on contact sheets, not frame-by-frame for every second.

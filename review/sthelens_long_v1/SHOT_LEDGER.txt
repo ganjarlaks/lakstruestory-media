@@ -1,0 +1,95 @@
+SHOT_LEDGER - Harry Truman : Mount St. Helens Eruption (v1)
+Visual-match: sentence | what viewer sees | why it matches
+
+[H1] On a Sunday morning in May, nineteen eighty, a mountain in Washington State lost thirteen hundred feet of its summit in seconds. Fifty-seven people died.
+    SEES: KIMA-TV @248s (5.5s); KIMA-TV @272s (5.0s)
+
+[H2] One of them was an old man who had been told, again and again, to leave.
+    SEES: USFS film @360s (3.0s); KIMA-TV @188s (3.0s)
+
+[H3] His name was Harry Truman. Not the president. An innkeeper on Spirit Lake. And this is how one stubborn man and one restless volcano met on the same morning.
+    SEES: motion graphic 'still_portrait' (5.5s); USFS film @365s (4.0s); USFS film @395s (3.5s)
+
+[A1] Harry R. Truman was born in West Virginia, around eighteen ninety-six. He never knew his exact birthday, so he picked one himself: October thirtieth.
+    SEES: motion graphic 'map_a0' (10.5s)
+
+[A2] In nineteen seven his family moved west to Washington State. In the First World War he served as an Army aeromechanic, and his troopship was torpedoed off the coast of Ireland.
+    SEES: motion graphic 'map_a1' (6.5s); motion graphic 'still_troop' (8s)
+
+[A3] Then came Prohibition. By his own telling, he smuggled liquor up from California. And in nineteen twenty-six, he said, he hid from gangsters at a quiet lake at the foot of Mount Saint Helens.
+    SEES: motion graphic 'still_prohib' (7s); motion graphic 'map_b' (6s)
+
+[A4] There he leased about fifty acres from the Northern Pacific Railway, and built the Mount Saint Helens Lodge. By nineteen forty-eight it had twenty-one cabins, rowboats, and a launch that gave lake tours for a dollar.
+    SEES: USFS film @141s (4.0s); KIMA-TV @152s (4.0s); KIMA-TV @196s (3.0s); KIMA-TV @204s (3.0s); USFS film @150s (3.0s)
+
+[A5] He ran it for more than fifty years, with his wife Edna, until she died of a heart attack in nineteen seventy-five. After that, the lodge sagged. He had his boats, his cats, by one count sixteen of them, and a reputation for whiskey.
+    SEES: USFS film @375s (4.0s); USFS film @380s (2.0s); USFS film @382s (4.0s); KIMA-TV @200s (4.0s)
+
+[B1] On March twentieth, nineteen eighty, a magnitude four point two earthquake shook Mount Saint Helens. A week later, steam and ash burst from the summit, the first eruption there in more than a century.
+    SEES: USFS film @314s (3.5s); Keeper of the Fire @120s (5.0s); Keeper of the Fire @270s (4.0s)
+
+[B2] Scientists measured the north side of the mountain swelling outward by about five feet a day. By mid-May, about ten thousand earthquakes had been recorded. Among the people watching was David Johnston, a volcanologist with the United States Geological Survey.
+    SEES: Keeper of the Fire @210s (4.0s); Keeper of the Fire @240s (4.0s); Keeper of the Fire @420s (3.0s)
+
+[B3] On April thirtieth, the governor drew a red zone around the volcano. Anyone inside without a pass risked a five hundred dollar fine, or six months in jail.
+    SEES: motion graphic 'redzone' (10.5s)
+
+[B4] Spirit Lake sat inside the danger area. Most of its residents left. Harry Truman did not.
+    SEES: USFS film @84s (4.0s); USFS film @370s (3.5s)
+
+[B5] Reporters climbed the road to his lodge. The Today show filmed him. Newspapers across the country printed his name.
+    SEES: KIMA-TV @160s (4.0s); KIMA-TV @1322s (4.0s)
+
+[B6] Schoolchildren wrote to him, begging him to go. Deputies and pilots offered rides out. He told reporters, I don't have any idea whether it will blow, but I don't believe it to the point that I'm going to pack up. Another line of his is remembered more: if the mountain goes, I'm going with it.
+    SEES: KIMA-TV @192s (3.5s); KIMA-TV @1310s (4.0s); KIMA-TV @1314s (4.0s)
+
+[B7] On May fourteenth, National Geographic paid for a helicopter to take him to meet schoolchildren in Oregon. Then he went home to the lodge. On Saturday, May seventeenth, the state patrol chief and others made one last plea. He said no.
+    SEES: Keeper of the Fire @330s (4.5s); KIMA-TV @1318s (4.0s); KIMA-TV @164s (4.5s)
+
+[C1] At eight thirty-two on Sunday morning, a magnitude five point one earthquake struck beneath the volcano. Within about twenty seconds, the entire north face began to slide.
+    SEES: KSPS @1320s (5.0s); KSPS @1330s (5.0s)
+
+[C2] It was the largest landslide in recorded history: about two-thirds of a cubic mile of rock and ice, moving at up to a hundred and fifty miles an hour.
+    SEES: KIMA-TV @254s (5.0s); KIMA-TV @259s (4.5s)
+
+[C3] With that weight gone, the pressure inside burst out sideways. A blast of at least three hundred miles an hour flattened forest across two hundred and thirty square miles.
+    SEES: USFS film @930s (4.0s); USFS film @1170s (4.0s); Keeper of the Fire @1230s (4.0s)
+
+[C4] Six miles north, at an observation post called Coldwater Two, David Johnston was on watch. His last radio message was, Vancouver, Vancouver, this is it.
+    SEES: Keeper of the Fire @960s (5.0s); Keeper of the Fire @990s (5.0s)
+
+[C5] The blast overran his ridge. His remains were never recovered.
+    SEES: USFS film @840s (5.5s)
+
+[C6] At Spirit Lake, the slide threw a wave about six hundred feet up the hillside. The water that fell back raised the lake by roughly two hundred feet. Harry Truman's lodge was buried under an estimated hundred and fifty feet of debris.
+    SEES: USFS film @1110s (5.0s); USFS film @1140s (5.0s)
+
+[C7] He was in his eighties. No one ever found his body.
+    SEES: motion graphic 'still_portrait' (5.5s)
+
+[D1] Within fifteen minutes, the ash column reached eighty thousand feet. By midday it was dark as night in Yakima, and ash fell as far as Montana. Spokane, two hundred and fifty miles away, went completely black.
+    SEES: USFS film @450s (3.5s); KSPS @395s (3.0s); KSPS @405s (3.0s); Huber 8mm Colfax @40s (3.5s)
+
+[D2] Mudflows poured down the Tootle and Cow-lits rivers, damaging twenty-seven bridges and nearly two hundred homes. The shipping channel of the Columbia River shrank from forty feet deep to fourteen, trapping ships upstream.
+    SEES: USFS film @510s (3.5s); USFS film @540s (3.5s); Keeper of the Fire @1110s (3.0s); KSPS @953s (3.0s); KSPS @974s (3.0s)
+
+[D3] Fifty-seven people died, most of them from suffocation in hot ash and gas. Among them were two photographers. Reid Blackburn, who worked for National Geographic and The Columbian, was about eight miles away. Robert Landsburg shielded his film with his own body. The film survived.
+    SEES: USFS film @654s (4.0s); USFS film @658s (4.0s); USFS film @662s (4.0s); USFS film @666s (3.0s)
+
+[D4] Three days later, President Carter flew over the blast zone.
+    SEES: Keeper of the Fire @1050s (5.0s)
+
+[D5] Why did Harry stay? His niece, Shirley Rosen, said he thought no one expected a volcano to blow sideways, and that helicopters would pluck him off the mountain if it came to that.
+    SEES: KIMA-TV @1352s (7.5s); USFS film @390s (2.5s)
+
+[D6] A memorial service was held in Longview on June fifteenth. To many, he became a folk hero. To others, a warning. More than four decades later, rafts of floating logs still drift on Spirit Lake.
+    SEES: USFS film @30s (5.0s); USFS film @1146s (5.0s)
+
+[D7] No one can say exactly how Harry Truman died. The record shows only that the man, the lodge, and the shoreline were all in the path of the blast. The mountain he said would never hurt him had taken thirteen hundred feet off its own top in a single morning.
+    SEES: Keeper of the Fire @1380s (4.0s); Keeper of the Fire @1350s (4.0s); USFS film @1260s (5.0s)
+
+[CL] He said the mountain would never hurt him.
+    SEES: (see clip/stills block)
+
+Clips with real sound: HOOK KIMA Truman interview; JOHN USFS Johnston on camera; PORCH KIMA Truman on porch; RADIO USFS ham-radio eruption transmission; CARTER KIMA President Carter statement; RANGER USFS ranger at the lodge site.
+Numbers (timeline 483.5 s): cards 30 s; moving real footage ~391 s (80.8% of runtime; 86% of non-card time); graphics (maps+red zone) ~34 s; stills ~25 s (5.2%; owner portrait, 2 LOC illustrations).
