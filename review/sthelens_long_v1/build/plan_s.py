@@ -8,7 +8,7 @@ for k in list(SRC): SRC[k+'c']=SRC[k]
 PRECROP={'KM':'crop=iw:ih*0.94:0:ih*0.02'}
 MODE={k:'p' for k in SRC}
 LAB={}
-CLIPS={'HOOK':('KM',177.8,10.2),'JOHN':('U',268.1,25.3),'RADIO':('U',692.0,20.0),'PORCH':('KM',1341.0,11.0),'CARTER':('KM',871.5,7.0),'RANGER':('U',1129.3,10.7)}
+CLIPS={'HOOK':('KM',177.8,10.2),'JOHN':('U',268.1,45.4),'RADIO':('U',688.5,30.0),'PORCH':('KM',1327.7,23.8),'CARTER':('KM',871.8,13.1),'RANGER':('U',1129.3,10.7)}
 ORDER=[('card','open',5.0),('clip','HOOK'),('nar','H1'),('nar','H2'),('nar','H3'),
 ('card','ch1',5.0),('nar','A1'),('nar','A2'),('nar','A3'),('nar','A4'),('nar','A5'),
 ('card','ch2',5.0),('nar','B1'),('nar','B2'),('clip','JOHN'),('nar','B3'),('nar','B4'),('nar','B5'),('nar','B6'),('clip','PORCH'),('nar','B7'),
