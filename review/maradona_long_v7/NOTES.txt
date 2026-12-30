@@ -1,7 +1,7 @@
 MARADONA LONG v7 - build notes (fork of Ed, 30 Dec 2026). NOT uploaded, NOT scheduled. Nothing posted.
 Response to producer QA of v6 (review/maradona_qa_v6/QA.md, verdict FIX FIRST).
 
-STATUS OF THE MP4: a pre-fix render was built first (strap visible at the end of the TROPHY shot). A server restart interrupted the rebuild; it is re-queued. See STATUS at the bottom for which mp4 is in this folder.
+MP4: final render includes the TROPHY fix (NOS 'Maradona 2020' strap removed; frames 346-353 s checked). Verified: 1920x1080 h264 + aac, video = audio = 480.700 s, -16.0 LUFS, true peak -5.8 dBFS. 87 MB (GitHub warns over 50 MB, limit 100 MB).
 
 NUMBERS (SHOT_LEDGER.txt, rated shot by shot, honest)
 - Runtime 8:00.7 (480.7 s), video = audio. Loudness -16.0 LUFS integrated, true peak -5.8 dBFS (first render).
