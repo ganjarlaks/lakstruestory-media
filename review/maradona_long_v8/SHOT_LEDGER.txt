@@ -1,0 +1,59 @@
+SHOT LEDGER v8 (gen_plan_v8.py -> sh_plan_v8.json; 0.2 s cross-fades). Columns: kind, item, start s, length s | picture | visual-match note | rating
+CARD       open          0.0   5.0 |
+CLIP       HOOK          5.0   6.0 | BADIA 520.0-526.2 | Maradona on Argentine TV 1987 under the Argentine radio call of the first goal (captions translated); no picture of the goal | partial
+NAR        S01          11.0  13.1 | NLIFE 83.0-87.5 ; BADIA 540.0-544.4 ; RTVE 400.0-404.4 | One wide shot of the Azteca pitch (NOS 2020 edit) then Maradona interview footage (Argentine TV 1987, RTVE 1982): none shows the radio call itself | partial
+NAR        S01b         24.1   9.8 | FKR 150.0-153.5 ; BADIA 620.0-623.3 ; BADIA 700.0-703.3 | Falklands film for the war; Maradona on Argentine TV 1987 for the rest; no picture of the two goals or of the confession | partial
+CARD       ch1          33.8   5.0 |
+NAR        S02          38.8   8.9 | NEIND 26.0-30.5 ; NEIND 150.0-154.5 | NOS 2020 report: Villa Fiorito street about 4.5 s, then Maradona as a boy and a young man | partial
+CLIP       POOR         47.7  15.4 | real clip with sound | POOR | match
+NAR        S03          63.1   5.6 | NEIND 54.0-59.8 | NOS 2020 archive: young Maradona | match
+CLIP       BOY          68.7  11.0 | real clip with sound | BOY | match
+NAR        S03b         79.7   7.0 | STILL st_boca 2.5s ; STILL st_barca 2.5s ; NLIFE 47.0-49.2 | Photos: Boca 1981, Barcelona v Real Madrid 1983 (Chprintzer); NOS 2020 archive footage | match
+NAR        S04          86.7   9.7 | NLIFE 50.0-53.7 ; NLIFE 54.0-57.1 ; NLIFE 65.0-68.1 | NOS 2020 archive: Napoli mural, crowds and training | match
+NAR        S05          96.4   4.9 | FKR 300.0-305.1 | Falklands film under "more than football"; no match picture | partial
+CARD       ch2         101.2   5.0 |
+NAR        S06         106.2  12.7 | FKR 66.0-70.6 ; FKR 138.0-142.6 ; FKR 208.0-211.7 | Falklands archive | match
+NAR        S06b        118.9   2.7 | FKR 278.0-280.9 | Falklands archive | match
+NAR        S07         121.6   7.8 | FKR 420.0-424.0 ; FK82 363.0-367.0 | Falklands archive | match
+NAR        S07b        129.4   9.5 | FKR 523.0-527.9 ; FKR 560.0-564.9 | Falklands archive | match
+NAR        S07c        138.9   9.7 | FK82 1930.0-1935.0 ; FK82 2090.0-2094.9 | Falklands film (British troops); no picture of the junta, of Alfonsin or of the election | partial
+NAR        S08         148.6   8.9 | RTVE 150.0-154.5 ; RTVE 190.0-194.5 | RTVE 1982 interview with Maradona; no picture of the 1982 match | partial
+NAR        S09         157.5  11.1 | FK20 14.0-18.6 ; FK20 60.0-63.7 ; FK20 70.0-73.0 | British/Argentine street and political archive, period-correct | partial
+CARD       ch3         168.6   5.0 |
+NAR        S11         173.6   7.7 | STILL st_cupb1 2.5s ; NLIFE 81.0-86.4 | Photo of Maradona at the Azteca and one wide shot of the pitch (NOS 2020 edit); no picture of the kick-off or the sun | partial
+NAR        S11a        181.3   6.7 | STILL st_italy 6.7s | Photo of Maradona in Argentina v Italy, 1986 group stage (El Gráfico, Commons PD); no picture of England v Poland | partial
+NAR        S11b        188.0   7.3 | NEIND 108.0-111.4 ; BADIA 800.0-804.1 | Maradona in blue (NOS 2020 edit) and Maradona on Argentine TV 1987; no picture of the height comparison | partial
+NAR        S12         195.3  10.5 | GFX s12g 10.5s | Card: the first goal, 51st minute (no cleared footage; the contact itself is not shown) | card
+NAR        S12b        205.8   1.7 | NEIND 112.0-113.9 | Maradona and a linesman with a flag (NOS 2020 edit) | partial
+CLIP       CALL1       207.6  20.2 | BBCA 52.0-57.3 ; BADIA 600.0-605.3 ; RTVE 410.0-415.3 ; M2000 130.0-134.6 | Maradona interview footage (BBC Archive, Argentine TV 1987, RTVE 1982, FIFA gala 2000) under the radio call, captions translated; no picture of the match | partial
+NAR        S13         227.8   8.0 | NEIND 111.5-115.1 ; BADIA 640.0-644.6 | A linesman with a flag (NOS 2020 edit) and Maradona on Argentine TV 1987; the two officials are not named in the picture | partial
+NAR        S13b        235.7   8.7 | GFX s13b 8.7s | Card: the referee's words years later (no cleared footage of him) | card
+NAR        S14         244.4  10.1 | GFX m4 10.1s | Card: Maradona's words after the match (no cleared footage of the press conference) | card
+NAR        S14b        254.5   1.5 | NEIND 114.0-115.7 | Maradona arms out (NOS 2020 edit) | partial
+NAR        S15         256.1   5.1 | NLIFE 102.0-107.3 | Maradona starts the run near the centre circle (NOS 2020 edit) | match
+NAR        S15b        261.2  11.3 | NLIFE 107.1-112.1 ; BADIA 650.0-656.5 | The first half of the run (NOS 2020 edit), then Maradona on Argentine TV 1987 | partial
+CLIP       G2LIVE      272.5   6.2 | M2000 160.0-166.4 | Maradona at the FIFA gala 2000 under BBC commentary audio about the second goal (5.4 s); no goal picture | partial
+NAR        S16         278.7   5.1 | M2000 108.0-113.3 | FIFA Player of the Century gala 2000, Maradona on stage; no picture of the 2002 vote | partial
+NAR        S16c        283.8   7.7 | BBCA 58.0-65.9 | Maradona on BBC Archive interview under the radio-call sentence; no picture of the radio booth | partial
+CLIP       LINEK       291.5  35.0 | real clip with sound | LINEK | match
+NAR        S17         326.5   9.7 | BBCA 36.0-45.9 | BBC Archive: Lineker and Maradona interview; no picture of the header | partial
+NAR        S17b        336.2   7.1 | STILL st_cupb1 3.2s ; NLIFE 265.1-269.2 | Photo of Maradona with the Cup and the Cup-kiss shot (NOS 2020 edit) | match
+CLIP       TROPHY      343.3   6.0 | STILL st_cupc1 6.0s | Photo of Maradona with the Cup under BBC commentary audio (5.2 s) about receiving the Cup | match
+NAR        S17c        349.3   7.3 | STILL st_rum 4.5s ; M2000 200.0-203.0 | Photo: Maradona and Rummenigge before the final; Maradona gala footage; no picture of the Burruchaga goal | partial
+NAR        S17d        356.7   4.5 | M2000 150.0-154.7 | FIFA gala 2000 footage of Maradona; no picture of the Golden Ball | partial
+CARD       ch4         361.2   5.0 |
+NAR        S16b        366.2   6.9 | GFX s16b7 6.9s | Card: video assistant referees, 2018 (no cleared footage) | card
+NAR        S18         373.1   5.2 | BBEND 104.0-109.4 | Bobby Robson, BBC studio programme | match
+CLIP       ROBSON      378.3  15.6 | real clip with sound | ROBSON | match
+CLIP       KEEGAN      393.9   9.8 | real clip with sound | KEEGAN | match
+NAR        S19         403.7   7.0 | M2000 240.0-247.2 | FIFA gala 2000 | partial
+NAR        S19b        410.7   6.7 | BADIA 580.0-586.9 | Argentine TV 1987 | partial
+NAR        S20n        417.3   3.2 | BBEND 2.0-5.4 | BBC studio retrospective archive of fans in 1986; no picture of Shilton | partial
+NAR        S20bn       420.5   7.0 | GFX m57 7.0s | Card: after the match, in dates (no cleared footage of the 2015 visit) | card
+NAR        S21         427.5   8.4 | BBEND 56.0-60.1 ; BADIA 740.0-744.5 | Post-match pitch (BBC studio retrospective) and Maradona on Argentine TV 1987; no picture of the shirt | partial
+NAR        S22         435.9   5.3 | NEIND 98.0-103.5 | NOS 2020: archive of Maradona; no picture of the death or the news | partial
+NAR        S23         441.2   5.1 | NEIND 92.0-97.3 | NOS 2020: Maradona at Napoli | match
+NAR        S22b        446.3  12.6 | BBEND 72.0-78.1 ; BADIA 860.0-866.7 | Post-match pitch (BBC retrospective) and Maradona on Argentine TV 1987; not a picture of the officials or of the handball | partial
+CARD       close1      458.9   5.0 |
+CARD       refs1       463.9   9.0 |
+CARD       refs2       472.9   9.0 |
