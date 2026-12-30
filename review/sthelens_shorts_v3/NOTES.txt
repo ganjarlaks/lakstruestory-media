@@ -1,0 +1,7 @@
+Shorts v3 (Producer re-QA 465f8b0). Short A only changed in picture; Short B re-mixed.
+A (26.7 s): the hook (0-5.4 s) now shows Truman on camera (green cap, KIMA interview face at 1353 s) instead of the red-cap bystander. Audio unchanged. Added caption "It's a part of me." at 4.95-5.8 s (was a gap).
+B (28.9 s): picture unchanged. Level lifted 0.25 dB (v2 was -16.5 LUFS at the edge).
+Both: music bed is faded out during the 2.0 s title card (title card has no voice and no music), back under the closing card.
+Loudness A -16.1 LUFS / TP -2.4 dBFS; B -16.2 LUFS / TP -2.1 dBFS. Decode clean, video and audio durations equal.
+Order unchanged: content -> 2.0 s title card -> 3.4 s voiced closing card (locked closing voice). 1080x1920, picture y0-1344, black below, Poppins Bold 95.3 captions, footer A TRUE STORY + title.
+Flags: hook audio is the KIMA interview; the Truman picture is from another take (not lip-synced to those words). Johnston on camera (Short B) is identified from the USFS narration only.
