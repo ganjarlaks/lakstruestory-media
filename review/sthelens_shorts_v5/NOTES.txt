@@ -1,0 +1,4 @@
+St. Helens Shorts v5 (A 24.70 s, B 26.93 s)
+Picture-only rebuild of v4 Shorts from the improved masters (deinterlace, cast removal, levels, denoise, Lanczos, sharpen). Same shot timings, same audio (copied untouched), same captions/footer, same single combined closing card. No motion graphics.
+Loudness: A -16.0 LUFS / TP -2.4 dBFS; B -16.2 LUFS / TP -2.1 dBFS. Decode clean.
+Limit: KIMA shot in A is 320x240 source (soft). Not uploaded.

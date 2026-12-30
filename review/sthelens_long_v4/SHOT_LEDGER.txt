@@ -1,0 +1,9 @@
+SHOT_LEDGER v4 - replaced pieces (all others as v3 sources, re-graded). N=USFS arc.13364, U=USFS arc.13504, KM=KIMA
+A1 Truman born WV: N@503 (Truman porch), U@160.5 (lodge interior), N@216.5 (window view of the mountain)
+A2 moved west/WWI: N@48 forest, Truman photo (owner-supplied), N@56 forest
+A3 Prohibition/lake 1926: U@80 Spirit Lake, N@208 lake, N@168 water
+B3 red zone: N@256 ROAD CLOSED, N@260, N@264 sheriff, U@320 sheriff truck at barricade
+C4 Coldwater II: N@405 Johnston (narration-identified), N@1090 and N@1096.5 instrument station
+D3 deaths/photographers: N@650 helicopter search, N@736 ash-covered car, U@576 officer in mask, N@1152 wrecked vehicle, N@704 helicopter, N@1040 blowdown
+CARTER clip picture (6:57): N@1160, U@790, N@912 aerial blast zone and Spirit Lake (audio unchanged)
+Rule check: each source shot used once; no burned-in third-party text visible.
