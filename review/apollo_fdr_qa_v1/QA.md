@@ -102,3 +102,22 @@ All five measured: 1080x1920, 30 fps, -16.0 LUFS, TP between -5.5 and -4.8 dBFS 
 3. FDR Short A: re-cut from the fixed long.
 4. FDR Short A and B old descriptions: switch Zabriskie credit to the 4.0 block.
 5. Optional: Apollo long trim of the silent black tail of the Genesis block (about 203.5-208 s); remove "PBS American Experience; Nixon Presidential Library" from the Apollo SOURCES line.
+
+
+# Round 3 (1 Jan 2027)
+
+Read-only check of fdr_long_v1 (d43d752) and fdr_shorts_v1 (Short A rebuilt, descriptions A and B). Method: frames every 0.5 s over 259-274 s of the long, 2 fps contact sheet of Short A, ffprobe, full-file decode, ebur128, faster-whisper small.en, sample-level click check at the splices.
+
+| Item | Verdict |
+|---|---|
+| 1. Long, Infamy chapter and file technicals | PASS |
+| 2. "Four battleships sunk" narration | PASS |
+| 3. FDR Short A | PASS |
+| 4. Short A and B descriptions | PASS |
+
+1. PASS. Frames 259-274 s: aircraft close-up, Infamy chapter card (about 261-265.5 s), dissolve into smoke over the harbor, then ship and hangar wreckage. No Castle Films "PEARL HARBOR" lettering, no "DECEMBER 7" art or bugler anywhere in the window. Splices at 265.4 s and 270.5 s: no picture glitch; audio max sample step 0.033 at 265.4 (quiet) and 0.084 at 270.5 (mid-speech, below the 0.098 p99.9 of the surrounding 12 s), no click. Whole file decodes with no errors; 528.30 s, 1920x1080, 30 fps; -16.1 LUFS, TP -4.8 dBFS. Duration unchanged, Infamy card still at about 4:21, so description chapters (0:50, 2:50, 4:20, 6:48, closing 8:38) still match.
+2. PASS. ASR at 316-323 s: "The Navy counts four battleships sunk and 188 aircraft destroyed." Sentence follows "1,178 were wounded" and precedes "Japan lost 29 planes" with no gap. Waveform around 318-322 s is continuous (largest steps 0.22-0.24, same as normal speech peaks in that stretch), level steady 0.15-0.18 RMS against 0.15-0.20 around it, so no click or level jump. The line was regenerated as a whole sentence with the same locked narrator, so voice matches; a listen is still the final word on prosody, but nothing measurable is off.
+3. PASS. 27.03 s, 1080x1920, 30 fps, -16.0 LUFS, TP -5.2 dBFS (limit -2.0), decodes clean. Frame 0 is the hook ("A date which will live in infamy", real address) over harbor footage, no opening card. Footer "A TRUE STORY" + title on every content frame. No Oahu map, no "December 7" title art, no 1945 San Francisco shot: shots are harbor shoreline, smoke and burning ships, Congress chamber, Roosevelt at the podium. All shots are moving film; none is a still held over 3 s. One voiced closing card from about 23.6 s (3.4 s): title, LTS icon, "Watch the full video at our channel"; ASR confirms the spoken line at 24-27 s. Captions match ASR in all five phrases ("AT 12:30 THE NEXT DAY, DECEMBER 8," etc.) and change with the words. No logos or third-party marks seen. Short B unchanged: 23.24 s, -16.1 LUFS, TP -4.6.
+4. PASS. Both descriptions carry the exact block: title, "From the album Thoughtless", "Licensed under Creative Commons Attribution 4.0", https://creativecommons.org/licenses/by/4.0/, https://chriszabriskie.com. Both name "US National Archives and the Franklin D. Roosevelt Presidential Library" as the source of the 8 Dec address. Title line and hashtags consistent with the long.
+
+Remaining before the owner sees it: nothing blocking. Standing note only: the Castle/Universal public-domain status rests on Internet Archive labels (low to moderate Content ID risk), unchanged from Round 2.
