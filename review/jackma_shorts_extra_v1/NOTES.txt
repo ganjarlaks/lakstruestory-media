@@ -4,3 +4,4 @@ B (29.50 s, revised after producer QA): narration long 80.7-106.8; picture re-ti
 D (25.30 s): long 107.3-129.2. NYSE listing 19 Sep 2014, Davos 2017.
 Known: picture inherited from the long (NOS logos already removed there). Angles differ from existing A and B.
 Title same as the long. Not uploaded, not scheduled.
+B revision (owner feedback 31 Dec 20:54): the opening Ma clip now ends at long 87.15, before the shot boundary at 87.25 (it previously ran 0.15 s into the next shot and cut off mid-gesture); first-8s cut verified frame by frame, no ghost frames. Duration 29.50 s, -16.0 LUFS.
