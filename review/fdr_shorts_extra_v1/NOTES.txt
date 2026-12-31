@@ -1,0 +1,5 @@
+FDR EXTRA SHORTS v1 (new B 08:00, new D 01:00 next day), 1 Jan 2027
+Method: recut from the FIXED long (review/fdr_long_v1 rev 2); Fraser narration + Zabriskie bed are the long's own; 9:16 blur-fit; no opening card, hook on frame 0; captions aligned to ASR word times; footer + ONE 3.4 s voiced closing card; -16 LUFS with limiter (TP below -2).
+B (27.3 s incl. card): narration long 341.8-365.7 (Tully message, "infamy", Capitol, six-minute speech). Picture: newsreel/FDR Library footage; some frames are naturally dark.
+D (27.3 s incl. card): narration long 436.0-459.9 (nine inquiries, "Most historians reject that", no decoded message named Pearl Harbor). Picture: Castle Films Pearl Harbor damage footage.
+Checked contact sheets: no burned supers, maps or credits. Footage is 4:3 SD letterboxed over a blurred copy. Not uploaded, not scheduled.
