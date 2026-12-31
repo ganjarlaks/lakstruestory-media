@@ -1,0 +1,5 @@
+FDR / Pearl Harbor Shorts v1 (31 Dec 2026), current Shorts template: hook on frame 0 with real audio, no opening card, captions aligned to spoken words, footer "A TRUE STORY" + title, one combined voiced closing card (3.4 s), same title as the long.
+Short A 27.46 s: real hook "a date which will live in infamy" (8 Dec 1941 address), narration, real war declaration "a state of war has existed between the United States and the Japanese Empire". -16.2 LUFS / TP -4.8 dBFS.
+Short B 23.24 s: real hook "I regret to tell you that very many American lives have been lost", narration on the attack and casualties (353 aircraft, Arizona 1,177 dead, 2,403 dead). -16.1 LUFS / TP -4.6 dBFS.
+Footage: Castle Films / Universal Newsreel / US government film, reused from the long's cuts with the branded title cards removed. Hook A opens on the Oahu map title of the News Parade film (no logo).
+4-Shorts rule (31 Dec) not applied: only A and B built; C and D await owner decision. Not QA'd by producer. Nothing uploaded.

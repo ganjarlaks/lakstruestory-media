@@ -1,0 +1,10 @@
+# FDR / Pearl Harbor long v1: build notes (31 Dec 2026)
+Runtime 8:52.3 (532.3 s). 1920x1080 30 fps, two-pass x264 1250k + AAC 192k. -16.1 LUFS, true peak -4.2 dBFS (mix limiter -1.8 dBTP before AAC). Decode clean.
+Title: Franklin D. Roosevelt : The Pearl Harbor Story (owner message wrote "Rosevelt"; spelled correctly here).
+Narration: Chatterbox Turbo Fraser clone, seed 7. ASR pronunciation checks with small.en and medium.en: all lines 0.73-1.0 with differences only digits-vs-words (and "chuichi"/"jeannette" spelling); Roosevelt, Yamamoto, Nagumo, Kimmel, Akagi heard correctly.
+Music: bed A, Chris Zabriskie "There's a Special Place for Some People" (Thoughtless), CC BY 3.0. Voice-to-bed gap A 15-17 dB, K 11-14 dB for most blocks; bed is quiet in B4-B7 (K gap 16-20 dB) and C6-C7: dynamics of the track.
+Real-sound moments: 5 (8 Dec address hook, 1933 oath, 1940 arsenal-of-democracy address, regret statement, war declaration; 114 s).
+Chapters: 0:50 The President, 2:50 The Road To Hawaii, 4:20 Infamy, 6:48 The War He Led; closing 8:38; references 8:43 (9.0 s).
+Footage: 22 distinct source films (all US government or public-domain newsreels via the Internet Archive); 84 shots, no stills, no graphics. Target of 20+ met.
+Burned-in branding removed in this build: Castle Films "Europe's Total War" intertitle (A5), Universal Newsreel "Japan's Treachery" title (B7) and Universal Newsreel opening logo (WAR clip) were re-cut away. Remaining film-native graphics: Oahu / Pearl Harbor map title at the start of the hook footage (Castle Films News Parade, no logo) and a Japanese-language intertitle; flag for producer.
+Known visual mismatches: the hook, regret and war-declaration audio run over illustrative footage (no film of the 8 Dec 1941 session exists); the war-declaration clip's second shot is 1945 San Francisco (UN conference); some Yalta close-ups stand in for dictation. Japanese captured-film shots at B7 are overexposed in the source. SD sources (320-640 px) letterboxed over blurred backgrounds. Producer QA not yet run. Nothing uploaded.
