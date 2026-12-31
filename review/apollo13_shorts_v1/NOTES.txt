@@ -3,3 +3,5 @@ Short A 24.81 s: real call "Okay, Houston, we've had a problem here" (hook), nar
 Short B 27.29 s: Lovell's real press-conference line (hook), narration on Aquarius and the carbon dioxide adapter. -16.2 LUFS / TP -4.8 dBFS.
 Footage is 4:3 standard definition (NASA/NARA public domain), letterboxed over a blurred copy. Music "Floating Cities" (CC BY 4.0). 4-Shorts rule (31 Dec) not applied yet: only A and B built; Shorts C and D slots/times await owner decision.
 Not QA'd by producer. Nothing uploaded.
+
+REVISION 1 Jan 2027 (producer QA): Short A rebuilt from the FIXED long (rev 2) so the Haise-caption shot is gone. Narration/audio: real call "Okay, Houston..." (long 17.3-19.6), narration 27.0-37.4, flight-director line 289.8-294.2, splashdown 439.0-446.3; 27.8 s incl. 3.4 s card, -16.0 LUFS, TP below -2. Contact sheet checked: no burned supers/credits. Short B (old, = new C 23:00) unchanged. Not uploaded.
