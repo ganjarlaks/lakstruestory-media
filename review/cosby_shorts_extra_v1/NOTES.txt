@@ -1,0 +1,7 @@
+COSBY EXTRA SHORTS v1 (new Short B 08:00 and new Short D 01:00 next day), 31 Dec 2026
+Method: recut from the finished long review/cosby_long_v4 (picture, Fraser narration and the Stay the Course bed are the long's own, already cleared); 9:16 blur-fit as the existing Cosby Shorts; no opening card, hook on frame 0; Poppins Bold captions aligned to faster-whisper small.en word times; footer A TRUE STORY + title; ONE 3.4 s closing card from tools/shorts_closing_card.py with the voiced line (Fraser clone, seed 7, SHORT_CL.wav, lightly compressed) over a music-only stretch of the bed.
+B: long 206.85-233.15 (Buress 2014 stand-up, video spreads, women come forward, NBC/Netflix/TV Land). 26.30 s body + 3.4 = 29.70 s. -16.0 LUFS, TP -4.9 dBFS (encoded).
+D: long 125.15-128.45 (hook) + 105.35-124.8 (A Different World, Fatherhood, lectures, Spelman). Reordered once (hook first), one hard join at the cut. 22.75 s body + 3.4 = 26.17 s. -16.0 LUFS, TP -5.1 dBFS.
+Chosen to avoid the long's data graphics and print page (no timeline tables in either Short). No third-party real-sound clips are used (narration only).
+Angles differ from existing A (Troiani hook, verdict) and existing B (Wyatt hook, reversal).
+Title same as the long. Not uploaded, not scheduled.
