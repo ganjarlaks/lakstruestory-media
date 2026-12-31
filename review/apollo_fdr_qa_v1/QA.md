@@ -45,3 +45,60 @@ Both: structure as above (no opening card, hook on frame 0, footer, 3.4 s voiced
 - A: PASS. Note the first 5 s are the film's Hawaiian Islands / Oahu map and the "December 7" title art from News Parade (no logo). Acceptable; optional swap to live footage. Real audio "a date which will live in infamy" and "a state of war has existed ..." are verbatim; ASR confirms.
 - B: PASS. "I regret to tell you that very many American lives have been lost" is verbatim from the 8 Dec address; figures correct.
 Not built: Shorts C and D (4-Shorts rule).
+
+
+# Round 2 (1 Jan 2027)
+
+Method: contact sheets every 2 s of both whole longs (255 and 264 frames), plus 1 fps OCR of both longs outside the cards, blackdetect/ebur128/ffprobe, faster-whisper small.en on both longs and on the five new or rebuilt Shorts (medium.en re-check of FDR 308-344 s), 1.5 s sheets of every new Short. Nothing modified, uploaded or posted.
+
+## Verdicts
+| Item | Verdict |
+|---|---|
+| Apollo 13 long (rev 2, 525ce98) | PASS (two minor notes: Genesis black, description source line) |
+| Apollo Short A (rebuilt 512eff0) | PASS |
+| Apollo Short B old (= C, unchanged) | PASS |
+| Apollo Short B new | PASS |
+| Apollo Short D new | PASS |
+| FDR long (rev 2, fab1018) | FIX FIRST (one burned-in Castle Films title, one fact) |
+| FDR Short A (unchanged) | FIX FIRST (still has the map, December 7 title art and the 1945 shot that the long dropped) |
+| FDR Short B old (unchanged) | PASS |
+| FDR Short B new | PASS |
+| FDR Short D new | PASS |
+
+## Apollo 13 long (8:28.6)
+Earlier fixes verified by frames and OCR: Haise and Lovell "VOICE OF ASTRONAUT" supers gone (0:30 now a press conference with no super, 4:55-5:01 control-room shots); end-credit cards gone (7:50-7:58 is cabin and equipment footage); no Coca-Cola can (0:33 is the Moon); Swigert super still gone; no ABC or network windows; no burned-in NASA text anywhere except the NASA biographical-data document, which is a deliberate still (0:43-0:56). OCR on all non-card frames found no other lettering.
+Measures: -16.0 LUFS, TP -4.5 dBFS, 508.6 s, 1920x1080. Chapter cards at 38.2, 218.4, 339.9, 424.3 s match the description (0:38, 3:38, 5:39, 7:04); closing 8:18.6 matches "8:18"; refs card 503.6-508.6 = 5.0 s. Description 1,949 chars.
+Gemini lines: Gemini 7 line (60.8-67.7 s) now plays over Gemini capsule footage in orbit; Gemini 12 line (67.7-73.4 s) over a Titan launch and the spacewalk; Apollo 8 line over a Saturn V liftoff, then lunar orbit. Match is good. The ASR text matches the script (names Swigert, Haise, Cortright are only ASR mishears; builder's TTS check covers them). Facts unchanged and correct.
+Genesis block (87-210 s, 2:03): real Apollo 8 audio with on-topic Apollo 8 lunar footage. It carries black picture from source: 87.4-90.4 s (3.0 s, while "We are now approaching lunar sunrise" plays, which suits it), 116.0-117.9 s (1.9 s mid-reading) and 206.2-210.0 s (3.9 s, of which about 6 s from 203.5 to 209.5 is silent, so it is dead air over black). Total about 9 s black, not 12. Judgement: acceptable in the long, but trimming the tail (203.5 to about 208 s) is a cheap polish; not a blocker. No Short uses the Genesis picture (Short B new only uses the narration line).
+Source count (10 film sources vs the 20 target): partly justified, not fully. The real constraint is that the public-domain film record of Apollo 13 is a small pool: HQ-200, F.A.C.T.S. B/C/D, the Kranz press conference, Gemini XII, Apollo 8 Genesis, Go for TLI, crew departure and 25 Years of Progress are used, and the picture varies well (control room, launch, lunar surface, Earth, recovery, press conferences, documents). The unused items are marginal: Part E is 320x240, "Views of the Moon" is computer-generated, the Apollo 12/13 onboard 16 mm is dark and ambiguous between missions. The Mercury-Gemini-Apollo HD resource reel parts 5/11/12 are scouted as clean and could add three more families, so 13 is reachable but 20 is not without watermarked or commercial copies. Suggested wording for the owner: "Apollo 13 has about 10 clean public-domain films; we used all of them that are usable; asking you to waive the 20 target for this video." Owner decision.
+Minor: DESCRIPTION SOURCES lists "PBS American Experience; Nixon Presidential Library", which are not footage sources in SOURCES.md or on the references card; remove or reword as background facts. Rights wording is honest: all NASA works and archive copies; no commercial material in the cut.
+Music: Floating Cities, CC BY 4.0 credit correct.
+
+## FDR long (8:48.3)
+Earlier fixes verified: headline "JAPANESE ATTACK" gone (5:35-5:40 now Roosevelt at the desk); Japanese-language map intertitle and Nanking card gone (3:00-3:20 live ships and Panay footage); Oahu map gone (0:04 opens on the harbor shoreline); no Castle, Universal or United News logos or end credits; no 1945 San Francisco shot (the 8 Dec clips at 6:04-6:26 are Congress and Roosevelt at the podium); no stills.
+FIX FIRST 1: Castle Films title graphic still in the cut at the start of the Infamy chapter. The chapter card dissolves out of the film's own "PEARL HARBOR" lettering (265.5 s) and then the animated "DECEMBER 7" with the bugler (about 266-268 s) is on screen. It is a burned-in newsreel title graphic of the kind you asked to be removed. Fix: start that shot about 2.5 s later (smoke and burning ships follow immediately); audio unaffected.
+FIX FIRST 2 (fact): the narration says "The Navy counts five battleships sunk" (script C3). Standard accounts say four battleships were sunk (Arizona, Oklahoma, West Virginia, California) and four damaged; five only if the target ship Utah is counted. Change to "four battleships sunk" (or "five ships, counting the old battleship Utah"). The audio is a regeneration of one line; flag to voice-editor. All other figures check (2,403 dead, 1,178 wounded, 188 aircraft, 29 Japanese planes, 353 aircraft, Arizona 1,177, six minutes, EO 9066, 12 April 1945).
+Measures: -16.1 LUFS, TP -4.8 dBFS, 528.3 s, 1920x1080. Chapter cards 49.7, 170.2, 260.9, 408.5 s vs description 0:50, 2:50, 4:20, 6:48 (4:20 card starts at 4:20.9, fine); closing 518.3 s = 8:38; refs card 523.3-528.3 = 5.0 s. Description 2,820 chars, 8 hashtags.
+Music bed 4:20-6:48: measured on 3 s short-term and 400 ms momentary loudness. In the narration-only stretch 4:26-5:28 the bed floor (10th percentile momentary) is -28 LU against -28 in chapter 1 and -26 in chapters 2 and 4, so it is not quieter than elsewhere; short-term means are -16.8 to -17.8 against -16.4 to -16.9. The lower minima in 5:28-6:48 come from deliberate ducking around the real address clips. PASS. The bed is still faint in places (voice-to-bed gap 12-15 dB per the builder); a listen at 6:30-6:48 is worthwhile but not required.
+Zabriskie credit: matches the artist's own "How to credit" block at chriszabriskie.com/use (title; From the album Thoughtless; Licensed under Creative Commons Attribution 4.0; creativecommons.org/licenses/by/4.0/; chriszabriskie.com), with https:// prefixes. PASS. The old FDR Shorts A and B descriptions still say "By Attribution 3.0" in the old format: FIX (text only), the new B and D descriptions are right.
+Rights notes: honest. Description says the US government films and the FDR Library, National Archives and Navy material are federal works, names NARA/FDR Library as the origin of the 8 Dec address audio, and says Castle Films News Parade and Universal and United News were commercial releases that the Internet Archive lists as public domain, with no claim of our own. What remains true: the public-domain status of the Castle and Universal reels rests on the Internet Archive's labels and has not been verified against renewal records, so Content ID or claim risk is low to moderate for the Pearl Harbor chapter; the offer to remove on request is in the description. Nazi flags appear in the Reichstag declaration footage (6:54-7:02) in a historical context; fine, but expect nothing worse than age-neutral review.
+Visual match: the 8 Dec audio clips sit on Congress and podium footage; the 1941 audio no longer meets a 1945 shot. The long holds on single shots in places (the inauguration eagle shot 1:24-1:42, 18 s) but that is acceptable.
+ASR spot checks (small.en, with a medium.en re-check of 308-344 s because small.en looped): narration matches the script; the real "I regret to tell you" and "state of war has existed" lines are verbatim; the loop at 318-331 s in small.en was a decoder artifact, not a duplicate in the audio.
+
+## New and rebuilt Shorts
+All five measured: 1080x1920, 30 fps, -16.0 LUFS, TP between -5.5 and -4.8 dBFS (limit -2.0), one 3.4 s voiced closing card (title, LTS icon, "Watch the full video at our channel"), spoken closing line present in ASR, no opening card, hook on frame 0, footer A TRUE STORY + title, titles identical to the long, captions aligned with ASR (spot-checked every phrase), no third-party marks on any 1.5 s frame, no stills (the service-module shot in Apollo D 7.0-10.8 s is moving film, frame difference 13-21), no real audio other than Apollo A's NASA calls (public domain).
+- Apollo A (27.8 s, rebuilt): Haise caption shot gone. Hook "Okay, Houston, we've had a problem here" over a control-room close-up, then narration, flight-director line, splashdown. PASS.
+- Apollo B new (29.2 s, Gemini 12 and Apollo 8 to Apollo 13 as his fourth mission): facts correct (Gemini 12 November 1966, Apollo 8 first crew to leave Earth orbit, Genesis on Christmas Eve, three missions by 1970). Hook is narration, not real sound, but frame 0 has voice and a launch. PASS.
+- Apollo D new (25.2 s, cause of the explosion): matches the review board (wiring in tank 2, 65 V heaters through 28 V switches). ASR heard "20" for 28; caption reads 28. PASS.
+- FDR B new (27.3 s, writing "infamy"): facts correct (Tully dictation, "world history" crossed out for "infamy", 12:30 on 8 December, James Roosevelt in uniform, about six minutes). Hook ("His aide Harry Hopkins could not believe it") assumes the viewer knows the attack, softer than ideal but the title and footer carry it. PASS.
+- FDR D new (27.3 s, did he know): nine inquiries, no decoded message named Pearl Harbor, warnings did not say where. Correct as the mainstream finding. PASS.
+- Angles differ from the existing Shorts (Apollo A explosion hook, old B CO2 adapter; FDR A infamy plus declaration, old B casualties).
+- FDR Short A (old, unchanged): FIX FIRST for consistency. It still opens on the Hawaiian Islands / Oahu map (0-3.5 s) and the animated "December 7" title art (4-5.5 s), and its "a state of war has existed" clip is over the 1945 San Francisco conference shot (19.5-22.5 s). These are the three defects removed from the long. Re-cut from the fixed long.
+- FDR Short B old and Apollo Short B old: no change from Round 1, PASS (Apollo B frames re-checked: no supers).
+
+## Minimum fixes before the owner sees them
+1. FDR long: trim the start of the Infamy shot by about 2.5 s (Castle Films PEARL HARBOR and DECEMBER 7 lettering).
+2. FDR long: "five battleships sunk" to "four battleships sunk" (regenerate that line, re-mix).
+3. FDR Short A: re-cut from the fixed long.
+4. FDR Short A and B old descriptions: switch Zabriskie credit to the 4.0 block.
+5. Optional: Apollo long trim of the silent black tail of the Genesis block (about 203.5-208 s); remove "PBS American Experience; Nixon Presidential Library" from the Apollo SOURCES line.
