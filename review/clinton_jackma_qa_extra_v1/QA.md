@@ -69,3 +69,41 @@ NYSE facade, BABA ticker screen (on-screen market data, but it is the footage it
 - Clinton D: new clean Senate frame 0; remove CNN/C-SPAN graphics ranges; replace still documents with moving footage; add discretion line.
 - Jack Ma B: shorten held photo and use moving footage; stronger frame 0; reorder Taobao/Alipay pictures; confirm closing line timing.
 - Jack Ma D: none required.
+
+---
+
+# Round 2 (re-check of commits e57bfdf Clinton B/D and 14f880e Jack Ma B), 31 Dec 2026
+
+Read-only. Method: contact sheets at 1 fps for all three revised Shorts, full-resolution crops of the picture area (Clinton B at 1/6/12/16/21 s, Clinton D at 0/4/8/13 s), Tesseract OCR of the picture area every 0.5 s (search for abc, NOS.nl, LIVE, CNN/C-SPAN graphics, .com), faster-whisper ASR against the burnt captions, ffmpeg ebur128 for loudness and peak.
+
+## Verdicts
+| Short | Verdict |
+|---|---|
+| Clinton B (Tripp tapes, Starr, Whitewater) | PASS |
+| Clinton D (Senate trial and vote) | PASS (one optional polish note) |
+| Jack Ma B (30 rejections to Alipay) | PASS |
+| Jack Ma D (NYSE 2014, Davos 2017) | PASS, unchanged (md5 6fc77528... identical to the QA round 1 file d4cee61) |
+
+## Round 1 fixes, verified
+- Clinton B: no "abc" bug, no NOS.nl logo anywhere (OCR zero hits, full-res frames at 1/6/12/16/21 s clean). Double-exposure at the old 5 s spot is gone (frozen clean frame). Viewer-discretion line now in the description. Remaining: one ordinary cross-dissolve from the Lewinsky headshot to the street shot at about 1 s (source edit, 0.3 s, not a defect).
+- Clinton D: frame 0 is the C-SPAN2 Senate trial (speaker at a lectern with an exhibit board), matching "The trial began in the Senate". No C-SPAN2 LIVE bug, no CNN "SENATE VOTE" graphic or CNN LIVE logo (OCR hits on VOTE/ACQUITTED at 18 to 24 s are only our own captions). Constitution and roll-call stills gone; picture is all moving footage (chamber, vote handshake with Rehnquist, Lott, Rehnquist presiding). Viewer-discretion line now in the description.
+- Jack Ma B: opens on the tight Ma close-up. The 1999 group photo is held 3.0 s (about 5.2 to 8.2 s; judged acceptable under the 2 to 3 s allowance, with a gentle push). Then Alibaba building, Alibaba sign, Ma at Davos. Taobao line: building then a phone app shot (about 16 to 18 s); Alipay line: Alipay sign (about 21 to 23 s) exactly with "launched Alipay". Order now matches narration. Voice says "Alibaba grew quickly" over Ma at Davos, fine.
+- Spoken closing line: Clinton B 24.0 s, Clinton D 24.0 s, Jack Ma B 26.4 s (card starts at 26.1 s), all inside their closing cards and not clipped.
+
+## Technical, all four
+- 1080x1920, 30 fps. Durations: Clinton B 26.98 s, Clinton D 27.73 s, Jack Ma B 29.50 s, Jack Ma D 25.30 s (all <= 30.0).
+- Loudness -16.0 / -16.1 / -16.0 / -16.1 LUFS (limit -16 +/- 0.5). Peak -5.3 / -5.1 / -5.5 / -5.4 dBFS (limit -2.0). Pass.
+- Closing card intact on all (title, LTS icon, caption "Watch the full video at our channel", nothing else).
+- Captions vs ASR after the recut: aligned within about 0.3 s on all three, no gaps or missing phrases. (Jack Ma B ASR splits "from his / apartment" across a pause; caption follows the speech.)
+- Descriptions: Clinton B and D include the viewer-discretion line, #lakstruestory present, end with #Shorts. Jack Ma B and D end #lakstruestory-containing tag lists with #Shorts. Footage credit lines present.
+- Frame 0 matches narration: Clinton B (Lewinsky headshot under "At the Pentagon, she confided"), Clinton D (Senate trial), Jack Ma B (Ma speaking about his 30 rejected jobs).
+
+## Judgement on the builder's known issues
+- Zoom softening (1.2 to 1.45x): acceptable. Archive footage was already SD; faces and the Senate floor remain clearly readable at phone size. The heaviest zoom is Clinton D at about 4 to 6 s (see note), the only place where it visibly hurts.
+- Partly cut source labels (left end of "ABC News, 20/20", "...age, via NOS (Dutch TV)", "...y, "Scandals in the White House""): acceptable. The labels are our own attribution text, not a third-party mark, and the full credits are in the descriptions. Cosmetic only; if there is a rebuild, shift the label 40 px right.
+
+## Optional polish (not blocking)
+- Clinton D, about 4 to 6 s: under "Chief Justice William Rehnquist presiding" the picture is a heavy zoom into the exhibit board (statute text, "18 United States Code Section 1512"), not Rehnquist, who appears later (about 14 s onward). It is live footage, not a still, and soft, so it passes, but a Rehnquist or chamber shot would match better.
+- Clinton D, about 7 to 11 s: Senate chamber wide shot under "grand jury tape" (known, builder notes it).
+- Clinton B, about 14 s: Hillary Clinton close-up under "Tripp gave the tapes" (a shot of Starr arrives at 15 s). Low impact.
+- Clinton B Capitol dome under Whitewater/Attorney General remains the only available picture; acceptable.
