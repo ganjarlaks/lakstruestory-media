@@ -65,6 +65,22 @@ fo=int(1.5*SR); env[Tn-fo:Tn]*=np.linspace(1,0,fo); env[Tn:]=0
 act=np.convolve(np.abs(voice),np.ones(int(0.5*SR))/int(0.5*SR),'same')>2e-3
 vv=voice[act[:len(voice)]]; bb=(mus*env)[act[:len(mus)]]
 print('voice K',round(lufs(voice[act]),1),'voice A',round(dba(vv),1),'bed A under voice',round(dba(bb),1),'-> A gap',round(dba(vv)-dba(bb),1),'bed K',round(lufs(bb),1),'K gap',round(lufs(voice[act])-lufs(bb),1))
+
+# per-segment bed lift: where bed sits >14.3 dB (K) under the voice, lift it toward 14.0 (max +8 dB), smooth across segments
+pts=[]
+for it in tl:
+    if it['kind']!='nar': continue
+    a=int(it['t0']*SR); b=int((it['t0']+it['d'])*SR); v=voice[a:b]; bd=(mus*env)[a:b]
+    if len(v)<SR*2: continue
+    a2=np.convolve(np.abs(v),np.ones(int(0.5*SR))/int(0.5*SR),'same')>2e-3
+    if a2.sum()<SR: continue
+    gk=lufs(voice[a:b][a2])-lufs(bd[a2]); lift=float(np.clip(gk-14.0,0,8)) if gk>14.3 else 0.0
+    pts.append((it['t0']+it['d']/2,lift)); 
+xs=[p[0] for p in pts]; ys=[p[1] for p in pts]
+tt=np.arange(N)/SR; lg=np.interp(tt,xs,ys)
+from scipy.ndimage import uniform_filter1d
+lg=uniform_filter1d(lg,int(1.5*SR)); print('LIFT',[(round(x),round(y,1)) for x,y in pts if y>0])
+env=env*10**(lg/20)
 mix=(voice+clipt+mus*env)[:Tn]
 print('mix LUFS',lufs(mix),'peak',20*np.log10(np.abs(mix).max()))
 mix.astype(np.float32).tofile('mix_raw.f32')
