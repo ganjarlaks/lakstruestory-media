@@ -1,0 +1,5 @@
+Apollo 13 Shorts v1 (31 Dec 2026). Built with the current Shorts template: hook on frame 0 with real NASA audio, no opening card, captions aligned to spoken words (ASR word timing), footer "A TRUE STORY" + title, one combined voiced closing card (3.4 s, owner template 30 Dec), same title as the long.
+Short A 24.81 s: real call "Okay, Houston, we've had a problem here" (hook), narration, real flight-director line "Let's solve the problem, but let's not make it any worse by guessing", splashdown. -16.2 LUFS / TP -4.6 dBFS.
+Short B 27.29 s: Lovell's real press-conference line (hook), narration on Aquarius and the carbon dioxide adapter. -16.2 LUFS / TP -4.8 dBFS.
+Footage is 4:3 standard definition (NASA/NARA public domain), letterboxed over a blurred copy. Music "Floating Cities" (CC BY 4.0). 4-Shorts rule (31 Dec) not applied yet: only A and B built; Shorts C and D slots/times await owner decision.
+Not QA'd by producer. Nothing uploaded.
