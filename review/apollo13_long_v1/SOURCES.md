@@ -1,12 +1,12 @@
 # Apollo 13 / Jim Lovell: source inventory (build v1, 29 Dec 2026). All archive.org items fetched over HTTPS from the allowed host; none restricted.
 Originator = US government (NASA/NARA) works; PD. Items marked WM carry a third-party watermark and are NOT used (or only re-windowed).
-1. NASA Film HQ-200 "Apollo 13: Houston, We've Got a Problem" (JSC-548 copy, 640x480, 29:00; NARA copy gov.archives.arc.1155023 CC0). Contains ABC bulletin (421-446 s) and network clips: AVOID those windows.
+1. NASA Film HQ-200 "Apollo 13: Houston, We've Got a Problem": picture now taken from the National Archives copy gov.archives.arc.1155023 (CC0, 28:20, 720x480 transcode). Burned-in supers to avoid on that copy: 315-321, 340-346, 455-460 (VOICE OF ASTRONAUT), 585-590, 670, 805, 870-885, 1015-1022 (name cards), 385-392 (titles), 400-415 and 520-525 (network newsman), 1585-1590 (Honolulu card), 1640+ (credits). The earlier JSC-548 mirror (29:00) has different timecodes: do not mix.
 2. NASA Apollo 13 audio highlights (archive.org/details/Apollo13Highlights, 35 min mp3) real air-ground audio.
 3. NASA/JSC Apollo 13 F.A.C.T.S. Part B: crew 16mm onboard film (colour, 640x480, 60 min).
 4. NASA/JSC Apollo 13 F.A.C.T.S. Part C: recovery/splashdown TV pool feed and crew arrival on USS Iwo Jima (61 min).
 5. NASA/JSC Apollo 13 F.A.C.T.S. Part D: crew post-flight press conference, Lovell, Swigert, Haise speaking (76 min, colour).
 6. NASA/JSC Apollo 13 F.A.C.T.S. Part E: press conference (84 min), Part F, Part A (to scout).
-7. NASA/JSC press conference with Gene Kranz Part 2 of 2 (jsc2014m007972-L804039_FR_8318).
+7. NASA/JSC press conference with Gene Kranz Part 2 of 2 (jsc2014m007972-L804039_FR_8318): USED (B5 close-up, clean blue background).
 8. NASA Gemini XII Mission film (archive.org/details/gemini_xii_mission, 640x480, 25:38), no watermark.
 9. NASA JSC-790 Apollo 8 Genesis Reading (720x480, 2 min).
 10. NASA JSC-500 Apollo 8 "Go for TLI" (720x480, 22 min).

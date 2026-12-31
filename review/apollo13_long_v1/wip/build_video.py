@@ -39,6 +39,7 @@ def run(i,it):
     elif it['kind'] in('rc','mc'):
         s,ss,du=(RC if it['kind']=='rc' else MC)[it['name']]
         pre=PRE if it['kind']=='rc' else 0
+        ss=RCPIC.get(it['name'],ss) if s=='HQ' else ss
         st=ss-pre-(F if i>0 else 0); pad=max(0.0,-st)
         fc=vfrag(0,s,L,SL[s]).replace(f"trim=duration={L:.3f},setpts=PTS-STARTPTS[v0]",f"setpts=PTS-STARTPTS[o]")
         fc=fc.replace(f"tpad=stop_mode=clone:stop_duration=2,","tpad=start_duration=%.3f:start_mode=clone:stop_duration=3:stop_mode=clone,"%pad)
