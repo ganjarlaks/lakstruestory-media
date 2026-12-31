@@ -107,3 +107,13 @@ Read-only. Method: contact sheets at 1 fps for all three revised Shorts, full-re
 - Clinton D, about 7 to 11 s: Senate chamber wide shot under "grand jury tape" (known, builder notes it).
 - Clinton B, about 14 s: Hillary Clinton close-up under "Tripp gave the tapes" (a shot of Starr arrives at 15 s). Low impact.
 - Clinton B Capitol dome under Whitewater/Attorney General remains the only available picture; acceptable.
+
+## Round 2b (Jack Ma B, commit 6d7b6ae): owner feedback on the opening laughing clip, 31 Dec 2026
+
+Verdict: Jack Ma B PASS. Read-only; all frames (30 fps) and audio of the first 10 s extracted and inspected.
+
+- Opening clip is one continuous take from 0.00 to 4.93 s (scene detector fires only at 4.93, 8.20 and 11.17 s, the three real shot changes). The smile/laugh is at about 2.0 to 3.5 s: Ma smiles, settles and starts speaking by about 3.6 s, so the laugh ends naturally inside the clip, not at the cut. The hand sweep with motion blur at 1.37 to 1.47 s is Ma's own gesture in the same take (no cut, frame diff rises only over four frames).
+- Cut at 4.93 s: hard cut on a single frame (frame difference spike of 55 on exactly one frame, neighbours calm). No dissolve, no ghost or double-exposure frame on either side. The last Ma frames (4.80 to 4.90) show the raised finger already lowered and Ma mid-sentence. This is a hard cut during his speech, but his own audio is not used (the sound is Fraser narration plus the bed), so no word is audibly chopped. Same cut exists in the long; acceptable.
+- Audio at the cut: no pop or click. Largest sample step within +/-20 ms of 4.93 s is 1007 (about 15 percent of the Short's maximum speech step of 6588, at 0.6 s); at 8.20 s 446. Waveform shows continuous narration across the cut.
+- 29.50 s, -16.0 LUFS. Description includes "Sources are credited in this description."
+- Optional polish only: if the owner still dislikes the cut, end the clip about 0.3 s earlier (about 4.6 s), where the raised finger is held and Ma pauses between gestures, or add a 4-frame dissolve; I do not consider either required.

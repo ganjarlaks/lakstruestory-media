@@ -66,3 +66,17 @@ Read-only review of review/kobe_shorts_extra_v1 (4a9f9f4), review/maradona_short
 1. Kobe B: re-pick footage (no Finals graphic, no game-feed Boston shots, ceremony or relevant Kobe clips), remove #ntsb.
 2. Maradona D: replace the trophy shot under "Boca Juniors".
 3. All six: correct the footage line in the descriptions ("labelled on screen"); Kobe D add crash warning and Google Earth credit; Maradona B move the war warning to the top.
+
+## Round 2 (fixes eefe1ab), read-only re-check, 31 Dec 2026
+
+| Short | Verdict |
+|---|---|
+| Kobe B (rebuilt) | PASS (two notes) |
+| Kobe D (description) | PASS |
+| Maradona D (Boca shot replaced) | PASS |
+| Maradona B (description) | PASS |
+
+- Kobe B: 25.67 s (<= 30), -16.1 LUFS. 2 fps contact sheet of the whole Short: no NBA Finals broadcast graphic, no ABC board, no TD Garden or Boston-arena shots. Picture order matches the lines: #8 Bulls v Lakers 1997 under "number eight", the 2010 clip under "switched to 24", Dec 2017 Lakers/UCLA Health press-table footage under "retired both numbers" and Kobe's own words. Captions follow the speech (keyword highlights change with each phrase, no gaps except pauses). Closing card intact. Notes (not blocking): (1) the 2010 clip still shows Celtics players in green and a small fragment of the floor logo ("Th...") at the left edge for about 2 s; it is Staples Center, not Boston, and no TBS/ESPN mark is visible; (2) the ceremony footage is a Lakers/UCLA Health sponsor backdrop with a sliver of the burned source label ("...y, December 2017") at the top edge. Both acceptable: descriptive, small, and the sponsor board is unavoidable. The "ceremony" picture is a press-table scene, not the on-court retirement, which the line "retired both numbers in a single ceremony" tolerates because the same 2017 event is shown and credited.
+- Kobe D description: crash content warning present, Google Earth credited, "ABC News" removed, no "labelled on screen" wording, "Sources are credited in this description." present, #ntsb relevant here. Kobe B description: #ntsb gone, #lakers added, same sentence present.
+- Maradona D: 28.48 s, -16.0 LUFS. Boca line now shows a Boca yellow-and-blue shirt scene (ledger block S03b, long 79.7 s, source NEIND 9), no trophy. All D ranges (38.97-47.3, 79.15-95.9) still lie outside the claimed windows (5-11, 195-244, 256-278, 326-349, 366-373, 420-427 s); ledger blocks S02, POOR/BOY, S03b, S04 only. Barcelona line shows a pitch with a player on the ground (loose but acceptable). Danone, Immobiliare and AGFA are stadium hoardings only.
+- Maradona B description: Falklands content warning is now the second line; "Sources are credited in this description." present.
