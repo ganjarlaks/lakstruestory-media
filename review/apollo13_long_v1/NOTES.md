@@ -25,3 +25,5 @@ Picture for the new block: real moving NASA footage only (NASA JSC-500 "Apollo 8
 Method: v1 picture spliced (0-87.2 s and from 210.2 s), new blocks xfaded in (0.2 s), new audio mix; opening card re-rendered with the new title and crossfaded in (single two-pass encode). Runtime 500.17 s (8:20.2), was 508.6 s. 1920x1080 30 fps, two-pass 1250k H.264 (under GitHub 100 MB limit: file 90.6 MB) + AAC 192k. Loudness -16.0 LUFS, true peak -4.5 dBFS, decode clean.
 Chapters: 0:00 Opening, 0:38 The Navy Pilot, 3:30 Apollo 13, 5:31 The Lifeboat, 6:55 Home, 8:10 Closing and references (card frames checked).
 Build scripts in wip/v2/. Producer QA not yet run on v2. Nothing uploaded.
+
+REVISION 1 Jan 2027 (QA fixes): description chapter 4 now 6:56; NASA photographs added to the description sources list. Known minor mismatch: the end references card (burned into the video) lists NASA photographs but omits the Kranz press conference; the description lists both. Long not re-encoded for this. v1 long and the old-title thumbnail moved to old/.
