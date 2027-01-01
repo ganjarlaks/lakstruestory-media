@@ -27,3 +27,6 @@ Chapters: 0:00 Opening, 0:38 The Navy Pilot, 3:30 Apollo 13, 5:31 The Lifeboat, 
 Build scripts in wip/v2/. Producer QA not yet run on v2. Nothing uploaded.
 
 REVISION 1 Jan 2027 (QA fixes): description chapter 4 now 6:56; NASA photographs added to the description sources list. Known minor mismatch: the end references card (burned into the video) lists NASA photographs but omits the Kranz press conference; the description lists both. Long not re-encoded for this. v1 long and the old-title thumbnail moved to old/.
+
+## Revision (1 Jan 2027 13:50, owner complaint on card layout)
+References card (last 5.0 s) rebuilt in the standard single-column layout (logo y=150, title y=300, Poppins 28 px lines from y=400, grey note), replacing the two-column refs2 layout. Card now lists Kranz press conference and NASA photographs, matching DESCRIPTION.txt. Only the last 5.4 s of video re-encoded (from keyframe 494.77 s); all earlier video and the entire audio stream copied unchanged. Duration 500.17 s (15005 frames), -16.0 LUFS, TP -4.5 dBFS. Closing card (490.2-495.2 s) verified identical in geometry to Cosby v4 (logo, rule, text rows).
