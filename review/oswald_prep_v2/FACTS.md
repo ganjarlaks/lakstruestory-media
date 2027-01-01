@@ -1,0 +1,8 @@
+# Oswald FACTS (1 Jan 2027)
+Verified (en.wikipedia Lee_Harvey_Oswald, Jack_Ruby, HSCA pages; second sources still to add where flagged in script):
+- Born 18 Oct 1939 New Orleans; enlisted 24 Oct 1956; hardship discharge to Reserve 11 Sep 1959; Moscow 16 Oct 1959; renounced citizenship 31 Oct 1959 at US embassy; Minsk Jan 1960; met Marina Prusakova Mar 1961, married ~6 weeks later; arrived Hoboken 13 Jun 1962.
+- Arrested 9 Aug 1963 New Orleans after scuffle over pro-Castro leaflets; leafleted again 16 Aug 1963 outside International Trade Mart, filmed by WDSU-TV; hired at TSBD 16 Oct 1963 as order filler $1.25/h.
+- 22 Nov 1963: ticket clerk called police ~1:40 pm; arraigned for Tippit's murder 7:10 pm; for Kennedy's murder shortly after 1:30 am 23 Nov; "I'm just a patsy!" said to reporters in a hallway soon after arrest.
+- 24 Nov 1963, 11:21 am CST: Ruby shot him, single shot into abdomen; died 1:07 pm at Parkland; age 24. Ruby immediately arrested; convicted 14 Mar 1964, death sentence; overturned 5 Oct 1966; died 3 Jan 1967 (pulmonary embolism secondary to lung carcinoma).
+- HSCA 1979: Oswald fired three shots at Kennedy (2nd and 3rd hit, 3rd fatal); acoustic evidence "high probability that at least two gunmen fired"; could not identify other gunmen or extent of conspiracy; the acoustic analysis is now widely considered discredited. NAS Committee on Ballistic Acoustics 1982: "reliable acoustic data do not support a conclusion that there was a second gunman".
+- Warren Commission created 29 Nov 1963 by LBJ, chaired by Earl Warren; reported Sep 1964 (conclusions as in script) — to double-check with warren commission summary.
