@@ -20,7 +20,7 @@ Blocking fixes:
 | True peak <= -1.5 | PASS | Final file -4.2 dBFS (NOTES quote -1.8 for the mix wav; the delivered file is -4.2, so NOTES is stale but harmless) |
 | Warning card | PASS | 0:00-0:05, card with title, dateline, warning text. Card wording matches description |
 | 4 chapter cards 5.0 s | PASS | 0:30.6, 1:09.2, 3:28.0, 4:31.7, each 5.0 s per ledger; frames confirmed |
-| Refs card 5.0 s, single centred column, no grey note | PASS (layout) | 7:57-8:02, 20 lines, centred. Weakness: last line baseline at y~1040 of 1080 (about 3.7 percent bottom margin), tight against the edge; the Clinton template left about 15 percent. Consider dropping to 2 columns of text is NOT allowed, so shorten 3 Wikipedia lines into one line or reduce line pitch |
+| Refs card 5.0 s, single centred column, no grey note | PASS (layout) | 7:57-8:02, 20 lines, centred. Weakness: last line baseline at y~1040 of 1080 (about 3.7 percent bottom margin), tight against the edge; the Clinton template left about 15 percent. Fix by merging the 3 Wikipedia lines into one line or reducing line pitch (keep the single centred column) |
 | Closing card standard | PASS with note | 7:52-7:57 (5.0 s), two-line voiced closing text plus logo, voiced line present ("A pouch of pebbles. A court weighing a war."). Order is closing then refs, same as the Clinton long precedent; SOP section 3 lists refs then closing. Owner to confirm order (no change made) |
 | Hook | PASS | 0:05-0:30, Naomi on frame 5 s |
 | Chapter timestamps in description | PASS | 0:31, 1:09, 3:28, 4:32, 7:52 match the cards (7:52 label says "Closing and references", accurate) |
@@ -69,7 +69,7 @@ Mismatches with a real-person or implication risk (timestamps are long-video tim
 
 Footage of Taylor (strict, Hague) at 3:12-3:18 and 4:52 is correct.
 
-Clip audio: McKinley (2:51-3:12) says "a little handful of diamonds ... enriches their lives ... extraordinary, pervasive corruption": neutral to the story, and it is the general Sierra Leone context. Moh clip (7:36-7:58... actually clip 455.7-472 s = 7:36-7:52) is the documentary's Mohammed describing no schools in the camps: fine. The RUF, Kimberley and local-leader clips are the documentary's own narration; their wording was read against the V10 ASR transcript and is accurate to it. Note the documentary makes its own claim ("rebels earned as much as 400 million dollars") used in Short C; it is a documentary claim, not the court's.
+Clip audio: McKinley (2:51-3:12) says "a little handful of diamonds ... enriches their lives ... extraordinary, pervasive corruption": neutral to the story, and it is the general Sierra Leone context. Moh clip (455.7-472 s of the film, 7:36-7:52) is the documentary's Mohammed describing no schools in the camps: fine. The RUF, Kimberley and local-leader clips are the documentary's own narration; their wording was read against the V10 ASR transcript and is accurate to it. Note the documentary makes its own claim ("rebels earned as much as 400 million dollars") used in Short C; it is a documentary claim, not the court's.
 
 ## D. Burned-in third-party marks
 
