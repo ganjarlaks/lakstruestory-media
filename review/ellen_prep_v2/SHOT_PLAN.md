@@ -1,0 +1,3 @@
+# Ellen — SHOT PLAN
+The shot plan already exists as a ledger: ../ellen_long_v1/SHOT_LEDGER.txt (58 timeline blocks, planned length 8:07.4, rebuilt for producer rules: no burned-in source tags, 5.0 s cards, no third-party logos, no credit stamps).
+Rebuild needs: the blocks (old 2.6-9 s cards and burned labels replaced), audio remix at K-gap 13 for S09b, S11, S12, S15b, 2-pass 1250k encode, two-model ASR, Shorts A (Oprah 1997 hook) and B (NBC 2006 "Be kind to one another") with the 3.4 s closing card per standard. Workspace /home/claude/work_ellen (508 MB) holds the built clips and audio; move it to the Mac only after the owner's decision.

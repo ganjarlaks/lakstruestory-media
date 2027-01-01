@@ -1,0 +1,1 @@
+Calendar shorthand was "Air Jordan 1 (NBA Fine)". Research today shows the fine is the undocumented part of the legend (see FACTS.md). Proposed title: "Air Jordan 1 : The NBA Ban Story" (neutral, true either way). Alternative: "Air Jordan 1 : Banned Or Myth". Owner to confirm. Thumbnail hook currently "[Banned] Or [Myth]?".
