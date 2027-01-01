@@ -1,0 +1,115 @@
+    0.0-    8.6 Monday, the 13th of April, 1970.
+    8.6-   13.8 Apollo 13 is coasting toward the moon, nearly 200,000 miles from Earth.
+   13.8-   16.4 In Houston, the mood is relaxed.
+   16.4-   20.4 Okay Houston, we've had a problem here.
+   20.4-   21.4 Five guns.
+   21.4-   22.4 Go ahead.
+   22.4-   23.4 We've had a hardware race time.
+   23.4-   24.4 I don't know what it was.
+   24.4-   25.4 Okay.
+   25.4-   26.4 Houston, we've had a problem.
+   27.3-   30.9 An oxygen tank in the service module had just exploded.
+   30.9-   32.7 The moon landing was gone.
+   32.7-   36.7 The only question left was whether the commander Jim Lovell and his two crewmates could get
+   36.7-   43.4 home alive.
+   43.4-   48.8 James Lovell was born in Cleveland, Ohio on the 25th of March, 1928.
+   48.8-   54.2 He graduated from the Naval Academy in 1952 and later trained as a Navy test pilot at
+   54.2-   56.4 Tuxent River in Maryland.
+   56.4-   60.8 In September 1962, NASA chose him as an astronaut.
+   60.8-   67.7 In December 1965, he flew Gemini 7 with Frank Borman, a flight that lasted more than 13 days.
+   67.7-   73.4 In November 1966, he commanded Gemini 12, the last flight of the Gemini program with
+   73.4-   74.9 Buzz Aldrin.
+   74.9-   79.8 In December 1968, he flew on Apollo 8, the first crew to leave Earth orbit and circle
+   79.8-   81.1 the moon.
+   81.1-   85.9 On Christmas Eve, the three astronauts read from the Book of Genesis in a broadcast from
+   85.9-   87.5 lunar orbit.
+   87.5-   90.4 Lovell had not been the first choice for Apollo 8.
+   90.4-   94.9 The original command module pilot, Michael Collins, needed an operation on his neck
+   94.9-   98.7 in July 1968, and Lovell took his place.
+   98.7-  101.0 The mission changed as well.
+  101.0-  106.4 In August 1968, NASA told the crew to train for a flight to the moon.
+  106.4-  111.5 The decision was made official in November before any crew had flown the lunar module.
+  111.5-  118.4 Apollo 8 lifted off from Florida on the 21st of December 1968 on a Saturn V rocket.
+  118.4-  123.4 Frank Borman was in command, Lovell was command module pilot, and Bill Anders was lunar
+  123.4-  124.9 module pilot.
+  124.9-  129.8 Less than three hours after liftoff, the rocket's third stage fired a second time
+  129.8-  133.2 and sent them out of Earth orbit toward the moon.
+  133.2-  137.9 As command module pilot, Lovell was also the navigator, using a sextant to fix the
+  137.9-  140.0 spacecraft's position.
+  140.0-  144.6 Three days later, on Christmas Eve, they fired their main engine behind the moon for about
+  144.6-  148.0 four minutes and slipped into lunar orbit.
+  148.0-  151.6 Over the next 20 hours, they circled the moon ten times.
+  151.6-  156.4 On the fourth orbit, as the spacecraft came around from behind the moon, Anders photographed
+  156.4-  159.3 the Earth rising above the lunar horizon.
+  159.3-  162.2 The picture became known as Earthrise.
+  162.2-  167.2 That evening, on the ninth orbit, the crew broadcast to Earth on television, showing pictures
+  167.2-  169.3 of the Earth and the moon.
+  169.3-  174.3 They took turns reading, Anders first, then Lovell, then Borman, who ended the broadcast
+  174.3-  176.3 with this message.
+  176.3-  185.1 And from the crew of Apollo 8, we close with good night, good luck, a merry Christmas,
+  185.1-  189.9 and God bless all of you, all of you on this good Earth.
+  189.9-  194.7 Apollo 8 splashed down in the Pacific Ocean on the 27th of December, after six days and
+  194.7-  196.9 three hours in space.
+  196.9-  201.9 Human beings had seen the far side of the moon with their own eyes for the first time.
+  201.9-  205.2 By 1970, he had flown three missions.
+  205.2-  209.0 Apollo 13 was to be his fourth, and the first on which he expected to walk on the
+  209.0-  215.1 moon.
+  215.1-  219.5 Apollo 13 lifted off on the 11th of April 1970.
+  219.5-  224.2 Lovell was commander, Fred Hayes was the lunar module pilot, and Jack Swieger, the command
+  224.2-  225.2 module pilot.
+  225.2-  228.2 Swieger was a late substitute.
+  228.2-  232.4 Ken Mattingly had been grounded days before launch after a backup crewman exposed him to
+  232.4-  233.4 German measles.
+  233.4-  236.7 For two days, the flight went smoothly.
+  236.7-  241.9 On the 13th, Houston asked the crew to stir the oxygen tanks, a routine job.
+  241.9-  246.8 The review board later concluded that damaged wiring inside tank number two sparked and
+  246.8-  249.2 that the fire ruptured the tank.
+  249.2-  273.1 The crew heard a bang, and the warning lights came on.
+  273.1-  278.0 Within minutes, controllers saw the spacecraft losing electrical power and oxygen.
+  278.0-  297.6 The flight director told his team to stay calm.
+  297.6-  301.5 The only way home was to treat the lunar module, Aquarius, as a lifeboat.
+  301.5-  308.1 When I looked up and saw both oxygen pressures, one absolutely zero and the other one going
+  308.1-  315.0 down, it dawned on me, and I'm sure Jack and Fred about the same time, that we were indeed
+  315.0-  318.0 in serious trouble.
+  318.0-  323.7 It was apparent, and the ground told us so, and they were right on the ball all the
+  323.7-  336.6 time, that the only way to survive the situation was to transfer to the LEM.
+  336.6-  340.3 Aquarius was built to carry two men to the moon's surface and back.
+  340.3-  343.6 Now it had to keep three men alive for about four days.
+  343.6-  348.6 First, Houston had them fire its descent engine to put the ship back on a path around the
+  348.6-  350.6 moon and home.
+  350.6-  357.1 On the moon, they were farther from Earth than any humans had ever been, 248,000 miles.
+  357.1-  363.6 So the first thing the ground told us to do was to firm the DIPPS engine, the Descent
+  363.6-  369.2 Propulsion Engine, to get us back on that free return trajectory, which I remember correctly
+  369.2-  372.1 was going to get us into what, the Indian Ocean, wasn't it?
+  372.1-  373.1 Yes.
+  373.1-  375.9 I think I lost track of oceans after a while.
+  375.9-  379.7 Yes, it was an Indian Ocean at about 155 hours.
+  380.3-  385.6 Two hours after passing the moon, they fired the engine again for about four and a half
+  385.6-  388.0 minutes to speed the return.
+  388.0-  389.8 Then came the air.
+  389.8-  393.9 Carbon dioxide was building up, and the square filters from the command module did not fit
+  393.9-  396.5 the round openings in the lunar module.
+  396.5-  401.8 On the ground, engineers built an adapter from items the crew had on board, plastic bags,
+  401.8-  405.1 cardboard, a hose from a spacesuit, and tape.
+  405.1-  409.6 They talked the crew through building it, and the carbon dioxide level fell.
+  409.6-  414.2 Before reentry, Swigert had to power up the command module again, following a procedure
+  414.2-  416.0 written on the ground.
+  421.0-  426.1 On the 17th of April, the crew released the service module and photographed the damage.
+  426.1-  430.7 Then they let Aquarius go, and Odyssey began its fall into the atmosphere.
+  430.7-  435.8 The command module splashed down in the Pacific near Samoa, about four miles from the recovery
+  435.8-  438.6 ship USS Iwo Jima.
+  438.6-  441.4 The flight had lasted almost six days.
+  441.4-  445.5 The next day, President Nixon gave the Presidential Medal of Freedom to the mission operations
+  445.5-  447.1 team in Houston.
+  447.1-  450.5 In Honolulu, he gave it to the three astronauts.
+  450.5-  456.1 A review board, chaired by Edgar Courtright, reported in June 1970.
+  456.1-  460.3 It found that the tank had been damaged on the ground, and that heaters had run at 65
+  460.3-  463.2 volts through switches built for 28.
+  463.2-  468.7 NASA redesigned the oxygen system, and the next mission, Apollo 14, was delayed until
+  468.7-  471.4 January 1971.
+  471.4-  473.4 Lovell never walked on the moon.
+  473.4-  479.4 He retired from the Navy, and from NASA in 1973, and in 1994 he told the story in
+  479.4-  483.0 a book, Lost Moon, written with Jeffrey Kluger.
+  483.0-  488.6 James Lovell died on the 7th of August, 2025, in Lake Forest, Illinois, at the age
+  488.6-  491.0 of 97.
+  491.0-  493.9 He never reached the moon's surface, but he brought three men home.
