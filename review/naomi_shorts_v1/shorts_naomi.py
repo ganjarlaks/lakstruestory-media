@@ -80,11 +80,16 @@ def wrap(d,text,f,mw):
         if d.textlength(x,font=f)<=mw: c=x
         else: lines.append(c); c=w
     lines.append(c); return lines
+KEY={'witness','defendant','diamonds','diamond','stones','war','children','convicted','sentenced','fifty','eleven','court','rebels','testified','taylor','campbell','accused','guilty','verdict','fight','1997','2010','2012','400','million','years','thousand','prison','counts'}
 def caption_png(text,out):
     im=Image.new('RGBA',(1080,300),(0,0,0,0)); d=ImageDraw.Draw(im); f=pf('Poppins-Bold.ttf',58)
-    lines=wrap(d,text,f,900); y=150-len(lines)*35
+    lines=wrap(d,text,f,900); y=150-len(lines)*35; sp=d.textlength(' ',font=f)
     for ln in lines:
-        d.text((540,y),ln,font=f,fill=(255,255,255),anchor='mt',stroke_width=3,stroke_fill=(0,0,0)); y+=72
+        ws=ln.split(); wd=[d.textlength(w,font=f) for w in ws]; tot=sum(wd)+sp*(len(ws)-1); x=540-tot/2
+        for w,wl in zip(ws,wd):
+            k=w.strip('.,;:!?"\'').lower(); col=(255,212,0) if k in KEY else (255,255,255)
+            d.text((x,y),w,font=f,fill=col,anchor='lt',stroke_width=3,stroke_fill=(0,0,0)); x+=wl+sp
+        y+=72
     im.save(out)
 def static_png(out):
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
@@ -203,12 +208,13 @@ def L(k): return ''
 if __name__=='__main__':
     import sys as _s; _s.path.insert(0,'/home/claude/lakstruestory-media/tools'); from shorts_closing_card import closing_card; closing_card(TITLE,'sk/sh/close.png'); title_card('sk/sh/title.png')
     def S(key,i,*shots): return dict(key=key,i=i,shots=[(('blur',f'{k}_{j}',0.0),1) for k,j in shots])
-    H=lambda key,i,*shots: dict(src=None,key=key,i=i,shots=[(('blur',f'{k}_{j}',1.0 if (k,j)==('H1',0) else 0.0),1) for k,j in shots])
+    H=lambda key,i,*shots: dict(src=None,key=key,i=i,shots=[(('blur',f'{k}_{j}',0.0),1) for k,j in shots])
+    TAY=('blur','TAY6',0.0)
     PLANS={
      'A':(H('H1',0,('H1',0),('H1',1)),[S('H2',0,('H2',0),('H2',1)),S('H3',0,('H3',0),('H3',1),('H3',2))]),
      'B':(H('C3',0,('C3',0),('C3',1)),[S('C4',0,('C4',0),('C4',1)),S('C5',0,('C5',0),('C5',1)),S('C8',1,('C8',0),('C8',1))]),
-     'C':(H('B4',1,('B4',0),('B4',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The rebels seized control of the diamond fields and earned as much as 400 million dollars.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
-     'D':(H('D7',0,('D7',0),('D7',1),('D7',2)),[S('D10',0,('D10',0),('D10',1),('D10',2))]),
+     'C':(H('C8',0,('C8',0),('C8',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The documentary says the rebels earned as much as 400 million dollars from diamonds.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
+     'D':(H('D4',0,('D4',1)),[dict(key='D7',i=0,shots=[(TAY,2),(('blur','D8_0',0.0),1)]),S('D10',0,('D10',1),('D10',2))]),
     }
     for w in sys.argv[1:]:
         hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v1_1080x1920.mp4')
