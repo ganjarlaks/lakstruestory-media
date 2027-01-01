@@ -1,4 +1,4 @@
-# Jim Lovell : Apollo 13 Mission, narration v1 (29 Dec 2026)
+# Jim Lovell : Apollo 13 Survival Mission, narration v1 (29 Dec 2026)
 Real-sound clips planned: HQ-200 319-349 s (calls "we've had a problem", Haise "large bang"), HQ-200 483-499 s (flight director "not make it any worse by guessing"; Lovell "I wonder if we can get back home again"), Apollo 8 Genesis reading (JSC-790), press-conference clips (F.A.C.T.S. Part D, pending ASR).
 
 **H1** Monday, the thirteenth of April, 1970. Apollo 13 is coasting toward the Moon, nearly two hundred thousand miles from Earth. In Houston, the mood is relaxed.

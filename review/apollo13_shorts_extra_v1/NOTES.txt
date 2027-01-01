@@ -3,3 +3,5 @@ Method: recut from the FIXED long (review/apollo13_long_v1 rev 2); Fraser narrat
 B (29.2 s incl. 3.4 s card): narration long 67.5-74.0 + 74.8-86.6 + 210.2-217.7 (Gemini 12, Apollo 8, "expected to walk on the Moon"). Picture: Gemini XII and Apollo 8 film, then Houston control room.
 D (25.2 s incl. card): narration long 245.1-260.6 + 464.4-470.7 (stirring the oxygen tank, review-board cause, 65 V / 28 V). Picture: crew and control-room footage, lunar module, service-module damage photographed by the crew.
 No burned lower-thirds, credits or name cards in either (checked frame by frame). Existing A (hook "we've had a problem") and C (old B, Lovell press conference + CO2 adapter) differ in angle. Footage is 4:3 SD letterboxed over a blurred copy. Not uploaded, not scheduled.
+
+REVISION 1 Jan 2027 (title change): B and D rebuilt with the new title "Jim Lovell : Apollo 13 Survival Mission" (footer and closing card). B 29.2 s (-16.0 LUFS, TP -5.0), D 25.2 s (-16.0 LUFS, TP -4.9). Same cuts, cut from long v1 timecodes (all before the changed block or after it; none uses Genesis audio).
