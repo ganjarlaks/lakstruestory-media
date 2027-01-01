@@ -1,0 +1,6 @@
+# Samudra / Bali FACTS (1 Jan 2027)
+- 12 Oct 2002 ~23:05; Paddy's Pub suicide device then Sari Club van bomb ~20 s later; remote device near US consulate Denpasar injured one; 202 dead, 209 injured; nationalities AUS 88, IDN 38, UK 23, US 7, DE 6, SE 5, FR 4, NL 4, DK 3, CH 3 … 22 countries + 3 unknown; youngest Australian victim 13; ≥66 seriously injured flown to Darwin (largest aero-medical evacuation since Vietnam, NMA) — en.wikipedia 2002_Bali_bombings; SBS "202 people died…".
+- Responsible: Jemaah Islamiyah; >30 arrested (SBS). Amrozi arrested 5 Nov (SBS), sentenced to death 8 Aug 2003; Samudra arrested 21 Nov 2002 (ferry to Sumatra), trial opened 2 Jun 2003, told court bombing "justifiable" (Jul 2003), sentenced to death 10 Sep 2003; Mukhlas death 1 Oct 2003; Ali Imron life 18 Sep 2003; executed by firing squad 00:15 on 9 Nov 2008 on Nusakambangan with Amrozi and Mukhlas (Samudra 38) — Al Jazeera timeline, en.wikipedia Imam_Samudra, wiki Bali bombings.
+- Samudra born 14 Jan 1970 Serang; autobiography "Aku Melawan Teroris" sold for US$3 — wiki.
+- Azahari killed 9 Nov 2005; Dulmatin 9 Mar 2010; Patek arrested Abbottabad 2011, 20 years, paroled 2022 — wiki.
+- Government banned calling the convicted men "heroes" — wiki.
