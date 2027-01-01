@@ -1,8 +1,47 @@
-DRAFT — not final (chapter times TBD)
-Content note: discusses a broadcast exposure incident; it is never shown.
-On 1 February 2004, for nine-sixteenths of a second, something happened on live television that the US government would spend more than eight years fighting over. This film follows what the record shows: the singer, the show, the fallout, and a $550,000 fine that the courts threw out.
-Chapters: 00:00 Nine-sixteenths of a second / [TBD] The singer / [TBD] The halftime / [TBD] The fallout / [TBD] The fine
+Content note: this film discusses a broadcast indecency case. The exposure moment is never shown. Viewer discretion is advised.
+
+On 1 February 2004, for nine-sixteenths of one second, something happened on live television that the US government would spend more than eight years fighting over. This film follows what the record shows: the singer, the show, the fallout, and a $550,000 fine that the courts threw out.
+
+CHAPTERS
+0:00 Opening
+0:26 The Singer
+2:00 The Halftime
+3:24 The Fallout
+4:13 The Fine
+7:47 Closing and references
+
 Sources are credited in this description.
-Sources: FCC Notice of Apparent Liability 04-209; Third Circuit opinions (21 Jul 2008; 2 Nov 2011); Public Law 109-235; SCOTUSblog (29 Jun 2012); ESPN; Yahoo Entertainment; PBS NewsHour, CBS News, NBC News (12 Feb 2021); C-SPAN House Energy and Commerce hearing (11 Feb 2004), via archive.org (CC0 metadata).
-Credits: narration AI voice clone. Music: Long_Note_Four and Gathering_Darkness by Kevin MacLeod (CC BY 4.0) [confirm per build]. Photograph supplied by the channel owner.
-#lakstruestory #janetjackson #superbowl #justintimberlake #fcc #truestory
+
+SOURCES
+C-SPAN, House Energy and Commerce subcommittee hearing "Broadcast Decency Rules", 26 February 2004 (Internet Archive, org.c-span.180722-1)
+C-SPAN, Third Circuit oral argument, CBS v. FCC, September 2007 (Internet Archive)
+C-SPAN, Third Circuit oral argument, CBS v. FCC, February 2010 (Internet Archive)
+CBS broadcast, Super Bowl XXXVIII halftime show, 1 February 2004 (short excerpts from before the incident; Internet Archive)
+ARTE documentary "The Dressing Down of Janet Jackson" (short picture-only excerpts)
+"Hey Hey It's Saturday", Australian television, 1995 (Internet Archive)
+"The Rhythm Nation Compilation", music videos by Janet Jackson (Internet Archive)
+Janet Jackson "Damita Jo" era television and promotional clips, 2004 to 2005 (Internet Archive)
+FCC Notice of Apparent Liability, FCC 04-209 (22 September 2004)
+FCC Forfeiture Order, 2006
+CBS Corp. v. FCC, 535 F.3d 167 (3d Cir. 2008)
+CBS Corp. v. FCC, 663 F.3d 122 (3d Cir. 2011), docket 11-1240 at the Supreme Court
+Public Law 109-235 (Broadcast Decency Enforcement Act of 2005)
+SCOTUSblog, 29 June 2012
+Clerk of the House of Representatives, roll call 55 (11 March 2004, H.R. 3717)
+CBS News, House vote on broadcast indecency fines (March 2004)
+ESPN, coverage of the fallout
+Yahoo Sports, interview with Michael Powell (2014)
+PBS NewsHour, Justin Timberlake's apology (February 2021)
+Billboard, Janet Jackson chart history
+
+ABOUT THE PICTURES
+The halftime excerpts are short clips from before the incident in the broadcast. The incident itself is never shown, in any form. Footage of the appeals-court arguments is a set of C-SPAN caption cards with the real audio, so those stretches are stills. Documentary excerpts are used picture-only, and dates and figures in the narration come from the documents listed above. The narration is softened where a claim is reported rather than documented. Some archival footage was digitally enhanced for clarity (denoised, sharpened and upscaled to HD). No footage was colourised.
+
+CREDITS
+Narration: Fraser voice (AI voice clone).
+Music: "There's a Special Place for Some People" by Chris Zabriskie (https://chriszabriskie.com), from the album Thoughtless, licensed under Creative Commons Attribution (https://creativecommons.org/licenses/by/3.0/).
+Thumbnail photograph supplied by the channel owner.
+
+Rights note: the C-SPAN recordings are published on the Internet Archive with a CC0 public-domain dedication. The broadcast, documentary and music-video excerpts are short, used for commentary and criticism, and we claim no rights in them. If you hold a rights claim on any shot, tell us and we will remove it.
+
+#lakstruestory #janetjackson #superbowl #fcc #justintimberlake #2004 #truestory #history #documentary
