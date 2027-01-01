@@ -1,4 +1,15 @@
 from cards_lib import *
+def refs_two(out,lines,fs=25):
+    im=Image.new('RGB',(W,H),(0,0,0)); d=ImageDraw.Draw(im)
+    logo(im,85,80)
+    spaced(d,185,'RESEARCH REFERENCES',font('Poppins-Medium.ttf',26),GOLD,10)
+    rule(d,222,140,(120,100,0),2)
+    f=font('Poppins-Regular.ttf',fs); step=int(fs*1.95); y0=290
+    for i,t in enumerate(lines):
+        col=i//10; row=i%10
+        x=70+col*940
+        d.text((x,y0+row*step),t,font=f,fill=(225,225,225))
+    im.save(out)
 def refs_dense(out,lines,fs=21):
     im=Image.new('RGB',(W,H),(0,0,0)); d=ImageDraw.Draw(im)
     logo(im,105,96)
@@ -12,10 +23,11 @@ opening('cards/open.png','Janet Jackson','Super Bowl Controversy','HOUSTON AND W
 for i,(l,t) in enumerate([('CHAPTER ONE','The Singer'),('CHAPTER TWO','The Halftime'),('CHAPTER THREE','The Fallout'),('CHAPTER FOUR','The Fine')]):
     chapter(f'cards/ch{i+1}.png',l,t,f'{i+1}  /  4')
 closing('cards/close1.png',['It lasted nine-sixteenths of one second.','The case lasted more than eight years.'])
-L=['C-SPAN: House hearing on broadcast decency, 26 Feb 2004',
+L=['C-SPAN: House hearing on broadcast decency, 11 Feb 2004',
+'C-SPAN: House hearing on broadcast decency, 26 Feb 2004',
 'C-SPAN: Third Circuit argument, CBS v. FCC, 2007',
 'C-SPAN: Third Circuit argument, CBS v. FCC, 2010',
-'CBS: Super Bowl XXXVIII halftime broadcast, 2004 (excerpts)',
+'Super Bowl XXXVIII halftime show, CBS broadcast (re-upload, excerpts)',
 'ARTE: The Dressing Down of Janet Jackson (excerpts)',
 'Hey Hey It\'s Saturday: Janet Jackson interview, 1995',
 'Janet Jackson: The Rhythm Nation Compilation (LaserDisc)',
@@ -27,7 +39,6 @@ L=['C-SPAN: House hearing on broadcast decency, 26 Feb 2004',
 'Public Law 109-235: Broadcast Decency Enforcement Act (2006)',
 'SCOTUSblog: Court declines FCC appeal, 29 June 2012',
 'Clerk of the House: Roll call 55, 2004',
-'CBS News: House votes to raise indecency fines, 2004',
 'ESPN: Super Bowl halftime show fallout',
 'Yahoo Sports: Michael Powell interview, 2014',
 'PBS NewsHour: Timberlake apology, February 2021',

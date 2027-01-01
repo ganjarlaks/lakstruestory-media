@@ -11,5 +11,7 @@ P = verified in the 29 Dec fork against primary documents (FCC NAL 04-209, Third
 9. X — 2009 Timberlake "biggest regret of the decade" (EW): NOT verified; cut.
 10. X — Good Morning America interview date (31 Mar 2004 from archive metadata only): cut unless used as footage.
 11. X — NFL chose Jackson Sept 2003; Jackson's birth (16 May 1966, Gary), early career (Good Times 1977, Fame, Control 1986, Rhythm Nation 1814 in 1989, "seven top-five singles"): carried from v1 notes, not re-read today. Re-check with a biography before recording; "seven top-five singles" is a well-known claim — needs a source.
-12. Correction note: owner's earlier "2020 documentary" = Malfunction (FX/Hulu/NYT Presents, 19 Nov 2021); not used.
+12. Correction: ARTE 'Malfunction' material IS used in v2 (short excerpts, about 80 s, 17% of runtime); it embeds clips from other broadcasters (ET/abc, Fox News, CNN, Olbermann, CBS). The owner's earlier "2020 documentary" = Malfunction (FX/Hulu/NYT Presents, 19 Nov 2021).
+13. v2 script changes: removed 'both called it a wardrobe malfunction' and 'under the impression'; phrase credited to Timberlake (ESPN); decision after final rehearsal without MTV's knowledge, red undergarment meant to stay (ESPN); Jackson 'apologized after the event'; Oprah 2006 regret; DeBarge marriage 1984, annulled 1985 (Wikipedia); Rhythm Nation seven top-five singles dropped; born 16 May 1966 Gary (Wikipedia).
+14. Still to listen-check: 'Damita Jo', 'Reliant', Viacom 'owned'.
 Exposure moment is never shown or described beyond what the court record says.

@@ -157,7 +157,7 @@ def build(name,hook,parts,out):
                 caps.append((s_['t0']+st[c[0]],s_['t0']+en[c[-1]]+0.12,' '.join(tw[q] for q in c))); c=[]
     caps=[list(c) for c in caps]
     for j in range(len(caps)-1):
-        if caps[j+1][0]-caps[j][1]<0.45: caps[j][1]=caps[j+1][0]
+        if caps[j+1][0]-caps[j][1]<0.8: caps[j][1]=caps[j+1][0]
     for j,(a,b,ch) in enumerate(caps):
         p=f'sk/sh/{name}_cap{j}.png'; caption_png(ch,p); ins+=['-i',p]
         fc.append(f"[{prev}][{n}:v]overlay=0:1370:enable='between(t,{a:.3f},{b:.3f})'[c{j}]"); prev=f'c{j}'; n+=1
@@ -199,13 +199,13 @@ if __name__=='__main__':
     H=lambda key,i,b=None: dict(src=None,key=key,i=i,shots=bl(b or key))
     PLANS={
      'A':(H('H2',0),[S('D5',0),S('D4',0)]),
-     'B':(H('B6',0),[S('B7',0),S('C1',0)]),
-     'C':(H('CL',0,'H2'),[S('CL',1,'D7'),S('D9b',0),S('D11',0)]),
-     'D':(H('C4',0),[S('C5',0),S('D14',0)]),
+     'B':(H('B6',0),[S('B7',0),S('B8',0),S('C1',0),S('C1',1)]),
+     'C':(H('CL',0,'H2'),[S('CL',1,'D1b'),S('D11',0,'D10')]),
+     'D':(H('D13',0),[S('D14',0),S('D14',1)]),
     }
     KEYSETS={'A':{'nine-sixteenths','second','eight','years','complaints','ninety-one','twenty-two','house','voted'},
-             'B':{'five-second','delay','audio','video','wardrobe','malfunction','planned','not'},
-             'C':{'nine-sixteenths','eight','years','second','thrown','threw','cbs','declined','gone'},
-             'D':{'mtv','vh1','sales','slump','number','two','accident','kept','reported'}}
+             'B':{'five-second','delay','audio','video','wardrobe','malfunction','planned','statement'},
+             'C':{'nine-sixteenths','eight','years','second','supreme','declined','gone'},
+             'D':{'ten','percent','blame','apologized','accident','oprah','regretted'}}
     for w in sys.argv[1:]:
-        KEYS.clear(); KEYS.update(KEYSETS[w]); hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/janet_SHORT_{w}_v1_1080x1920.mp4')
+        KEYS.clear(); KEYS.update(KEYSETS[w]); hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/janet_SHORT_{w}_v2_1080x1920.mp4')
