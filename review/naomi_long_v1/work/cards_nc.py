@@ -7,8 +7,7 @@ closing('cards/close1.png',['A pouch of pebbles.','A court weighing a war.'])
 L=['INA: Naomi Campbell interview on French television (Thierry Ardisson)',
 "Journeyman Pictures: The Mercenaries Profiting From Sierra Leone's Civil War (2000)",
 'Documentary: Cry Freetown (Internet Archive)',
-'Documentary on blood diamonds and Sierra Leone (Internet Archive)',
-"Documentary: The Child Soldier's New Job (Internet Archive)",
+'EuropeAid: Blood diamonds, the international response (2004)',
 'The Global Report: Charles Taylor at the Special Court',
 'AP via Washington Times: the 1997 South Africa dinner (6 Aug 2010)',
 'Al Jazeera: Campbell, White and Farrow testimony (Aug 2010)',
@@ -17,13 +16,14 @@ L=['INA: Naomi Campbell interview on French television (Thierry Ardisson)',
 'Human Rights Watch: Prosecutor v. Charles Taylor chronology',
 'Open Society Justice Initiative and IJ Monitor: the Taylor trial',
 'The Irish Times: Taylor appeal (27 Sep 2013)',
-'Daily Maverick: Campbell and Ratcliffe reports (2010, 2011)',
+'Daily Maverick: Campbell and Ractliffe reports (2010, 2011)',
 'TheJournal.ie: Taylor verdict and Campbell (26 Apr 2012)',
 'Sowetan: Mandela man quits over Naomi diamonds (19 Aug 2010)',
 'Biography.com: Naomi Campbell',
-'Wikipedia: Sierra Leone Civil War',
-'Wikipedia: Charles Taylor (Liberian politician)',
-'Wikipedia: Kimberley Process Certification Scheme']
+'The Irish Times: Ex-charity head cleared of diamond charge (16 Jun 2011)',
+'NZ Herald: The testimonies of Campbell, White and Farrow',
+'London Review of Books: Dirty-looking stones (Aug 2010)',
+'Wikipedia: Sierra Leone Civil War; Charles Taylor; Kimberley Process']
 refs('cards/refs.png',L,[],nsize=22)
 # graphic cards (dateline / testimony / verdict), same palette as templates
 def gcard(out,label,big,sub,ws=96):

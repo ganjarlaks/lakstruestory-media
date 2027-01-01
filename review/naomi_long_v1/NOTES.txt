@@ -1,6 +1,40 @@
-Runtime 8:02 (481.97 s). 1080p H.264 2-pass 1250k. Loudness -16.2 LUFS integrated, true peak -1.8 dBFS (mix wav), -4.2 in final.
-Footage (of 482 s): strict-match moving 201 s (INA Naomi interview 72; Cry Freetown war footage 51; Journeyman Sierra Leone diamonds 47+20 clip; Taylor 11);
-related moving B-roll 207 s (blood-diamond documentary 121+80 clips; child-soldier doc 2.5; clip padding 4).
-Moving total 404 s = 83.8% of runtime. Photo stills 15 s (3.1%). Document stills 0. Graphics 24 s (5.0%). Cards 35 s (7.3%).
-Original-audio clips: 4 from the blood-diamond documentary (Kimberley, RUF, local leader, Moh) + 1 Journeyman (former British attache).
-Not verified shot by shot: which V10 scenes are Sierra Leone vs other diamond regions. Nothing uploaded or scheduled.
+NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V2 (1 Jan 2027, after producer QA review/naomi_qa_v1/QA.md). Not uploaded, not scheduled.
+
+File: naomi_long_v2_1080p.mp4, 1920x1080 30 fps H.264 2-pass 1250k + AAC, 88 MB, 8:03 (483.47 s).
+Loudness -16.1 LUFS integrated, true peak -4.2 dBFS in the delivered file (mix wav peak -1.8 dBFS before AAC). Music bed and mix unchanged (SOP v3).
+Card order: opening warning, 4 chapter cards, closing card, references card (same order as the approved Apollo v2 long).
+Chapters: 0:31 The Supermodel, 1:09 The War, 3:28 The Dinner, 4:34 The Verdict, 7:53 closing + references.
+
+Footage (of 483.5 s):
+ strict = same subject or event: INA interview, Naomi on screen only (host shots removed, checked frame by frame) 116.9 s; Cry Freetown war footage 47.3 s; Journeyman Sierra Leone report 46.4 s + 20.1 s original-audio clip (McKinley); Taylor at The Hague 12.7 s  => 243.4 s (50.3%)
+ related B-roll = EuropeAid 2004 film "Blood diamonds: the international response" (Sierra Leone post-war illustration) 90.8 s + 79.8 s in four original-audio clips, + 4.0 s clip padding => 174.6 s (36.1%). v1 used about 200 s of this film.
+ moving total 418.0 s = 86.5% (SOP about 80%)
+ photo stills 13.6 s (2.8%), document stills 0, graphics (dateline, testimony, verdict and sentence cards) 16.9 s (3.5%, v1 24.1 s), cards 35.0 s (7.2%). Sum 483.5 s.
+ Distinct sources on the refs card: 20 (card and DESCRIPTION list the same).
+
+QA fixes applied:
+ 1 Wrong person on screen: no Sierra Leone official or meeting delegate is shown over the Ractliffe lines any more. C3-C8, D3b-D6 now show only Naomi on the INA interview, Taylor footage, neutral landscapes/mining, or cards. Checked on 5 s contact sheets of the final file.
+ 2 Spelling "Ractliffe" (Wikipedia, Irish Times) in script, captions, refs card and descriptions. C5, D5, D6 re-voiced (Fraser, seed 7, tts lock), plus C3, C6, C7, D3b, D4 (text changes below).
+ 3 Short hooks: all four Shorts open on Naomi (INA) on frame 0, and all four have Naomi on screen in the body.
+ 4 Captions: yellow key words on all four Shorts.
+ 5 Journeyman lower third (McKinley) cropped out (clip crop removes the bottom 17% of the frame).
+ 6 Freetown crowd (Jan 1999) no longer used for Taylor's Aug 2003 exit; D1 now Taylor footage plus a river scene; the crowd appears once (B6).
+ 7 Envelope and SECURITY shots removed from D10; diamond ring, jewellery and green-stone shots removed everywhere. Stones are never pictured; H2-H3, D10 use mining and landscape.
+ 8 V10 black edge stripes: 5 px side crop (470x352) before the blurred pillarbox.
+ 9 Refs card: last line now ends at y=990 (8.3% bottom margin), 20 lines, single column; Wikipedia merged into one line. 
+ 10 Graphics 16.9 s (3.5%), headroom under the 5% ceiling.
+ 11 NOTES peak figure corrected (-4.2 dBFS delivered).
+
+Script changes (SCRIPT-V3.md, 1,009 words):
+ C3: "the guesthouse where she was staying" (LRB; NZ Herald: Campbell was woken by a knock at her bedroom door; White: the guesthouse). Was "guest villa".
+ C6: White testified Taylor promised Campbell diamonds at the dinner, Campbell knew they were diamonds, two men brought them to the guesthouse (NZ Herald). Was "hotel room".
+ C7: Farrow testified Campbell told her she had been given a single, large diamond from Taylor (NZ Herald; the page adds Farrow later conceded Campbell had not used the word "huge"). "Over breakfast" and "very large" dropped.
+ D3b: adds that accounts differed: Campbell two, maybe three stones; White five or six; Farrow one (NZ Herald).
+ D4: "feared for her family's safety" cut: not found in LRB, Wikipedia or NZ Herald.
+ D5: "Shortly after she testified, Jeremy Ractliffe gave the stones to South African police" (Wikipedia: handed over shortly after her August 2010 testimony); "to be authenticated" kept from the earlier AP reading.
+ D6: charged with illegally keeping uncut diamonds, found not guilty in June 2011: verified, Irish Times 16 Jun 2011 ("you are not guilty and discharged").
+ D9 (Global Witness absence claim) cut.
+Still from earlier source reading (not re-fetched today): AP/Al Jazeera wording of "to be authenticated" and the Global Witness verdict briefing.
+
+Description: summary sentence 1 rewritten as testimony; ABOUT THE PICTURES discloses that the EuropeAid film is 2003-2005 Sierra Leone post-war illustration (Kono mining, Freetown, Kimberley Process meeting rooms, a Kimberley certificate, an airport) and that no person shown is the person named; RIGHTS_LOG.txt lists the claim risk per item. V10 owner identified: EuropeAid, "Blood diamonds: the international response" (2004 video news release, archive.org item Videoplayback10_201902, creator EuropeAid - EU in the world).
+Music credit: CC BY 4.0 per the artist's page (the archive.org sibling item says 3.0); authoritative page recorded in RIGHTS_LOG.txt.

@@ -50,7 +50,7 @@ def refs(out,lines,note,nsize=22):
     logo(im,150,120)
     spaced(d,300,'RESEARCH REFERENCES',font('Poppins-Medium.ttf',26),GOLD,10)
     rule(d,340,140,(120,100,0),2)
-    n=len(lines); fs=28 if n<=9 else 25; step=min(fs*1.62,(1040-400)/max(1,n-1))
+    n=len(lines); fs=28 if n<=9 else 25; step=min(fs*1.62,(975-400)/max(1,n-1))
     y0=400
     for i,t in enumerate(lines):
         center(d,int(y0+i*step),t,font('Poppins-Regular.ttf',fs),(215,215,215))
