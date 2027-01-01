@@ -1,0 +1,2 @@
+# Janet Jackson prep v2 (1 Jan 2027)
+Slot Sat 9 Jan (empty). Gate: NO-GO / waiver (hearing+documents ~40 %). Script v1.1 ~840 words, 4 lines cut/softened; open X items in FACTS.md (bio, Damita Jo date). Thumbnail exists ../janet_thumb_v1/thumbnail.png (owner photo). Graphics built earlier but not delivered (in /home/claude/work_janet). Correction found: SCOTUS docket is 11-1240 (old notes say 11-698).
