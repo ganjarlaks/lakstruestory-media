@@ -3,7 +3,7 @@ Nothing uploaded or scheduled. Slot: Sat 9 Jan 05:00. v2 replaces v1 (v1 files l
 Raw base: https://raw.githubusercontent.com/ganjarlaks/lakstruestory-media/main/review/janet_prep_v2/
 
 ## Files
-- Long: janet_long_v3_1080p.mp4 (v3; supersedes v2) - 1920x1080, 486.4 s (8:06.4), -16.1 LUFS, true peak -4.3 dBFS (measured; the earlier -1.6 figure was wrong). Cards: opening 5.0, chapter cards 5.0 each, closing 5.0, references 5.0.
+- Long: janet_long_v4_1080p.mp4 (v4; supersedes v3; v3 only differed in the Houston mask) - 1920x1080, 486.4 s (8:06.4), -16.1 LUFS, true peak -4.3 dBFS (measured; the earlier -1.6 figure was wrong). Cards: opening 5.0, chapter cards 5.0 each, closing 5.0, references 5.0.
 - Thumbnail: thumbnail.png (1920x1080, text "Janet Jackson" / "Super Bowl [Controversy]"); also ../janet_thumb_v2/thumbnail.png
 - Shorts 1080x1920: shorts/janet_SHORT_A_v3 (25.8 s), B_v3 (28.2), C_v3 (16.9), D_v3 (18.9); all -16.2/-16.3 LUFS, TP -4.6/-4.7.
 - Chapters: 0:00 Opening, 0:25 The Singer, 1:59 The Halftime, 3:19 The Fallout, 4:17 The Fine, 7:56 Closing+refs (DESCRIPTION.txt updated).
@@ -46,3 +46,19 @@ Sources on refs card/description: 20.
 4. True peak corrected (-4.3 dBFS). SCRIPT-V1.md refreshed to the voiced text (1055 narrated words, chapter order as in the film).
 5. Optional: last caption held to the closing card in all four Shorts (no empty band). Not done: clipped C-SPAN card edges (D2), left-edge line (D3); the 2:51 'pixelated patch' was looked at and no patch is visible in the frame at 2:50.5.
 Listen-checks still open: 'Damita Jo', 'Reliant', Viacom 'owned' (3:56-4:02).
+
+## v4 changes (after QA v3, 517e072; one fix only)
+Defect: long ~132.5-134.5 s, the v3 mask over the burned-in 'Houston, Texas' caption left a vertical-streak smear at the base of the central towers.
+Fix (that shot only, ARTE clip B1_0, source 1640 s): no other caption-free daytime skyline of that length exists in the ARTE material (the shot is caption-free for about 1 s only), and a crop cannot drop the caption because it sits in the middle of the skyline. So the caption is now removed with a tight text-shaped mask instead of the old box mask:
+- build/houston_mask_probe_v4.py: white top-hat on the 720p source frames, median over the steady frames gives the exact caption glyph mask (antenna line excluded); saved as build/houston_caption_med_v4.npy.
+- build/houston_fix_cut_v4.py: glyph mask dilated 7 px ellipse, OpenCV Telea inpaint (radius 4), applied to frames 0.6-3.9 s of the clip only (the original, unmasked cut is the input; not the v3 masked cut). Re-encoded x264 crf 16 like every other cut.
+- Block B1 rebuilt with build_video_t.py (B1 only); all other blocks untouched.
+- build/final_v4.py: same xfade chain and x264 2-pass settings as final_fdr.py, video only (new pass-1 log), then the v3 AAC audio stream is muxed with `-c copy`, so the audio is the v3 audio bit for bit.
+Checks:
+- Frames every 0.5 s from 130.0 to 137.0 s at full size: frames_v4_fix/ (15 PNGs). No caption and no streak at 132.5, 133.5, 134.5 s; slight softness only at 3x zoom.
+- Length 486.433 s (8:06.4), 1920x1080, 30 fps, 14593 frames, same as v3.
+- Audio: ffmpeg md5 of the decoded audio stream identical to v3 (850aaaf6...). Sync unchanged.
+- Loudness (ebur128): -16.1 LUFS, LRA 3.7, true peak -4.3 dBFS. loudnorm pass: input -16.1 LUFS, TP -4.3 dBTP, LRA 3.8.
+- Rest of the picture: PSNR v3 vs v4 (Y) 43.9 dB for 0-128 s and 43.3 dB for 140-480 s; this is only the new 2-pass encode noise, no content change.
+- janet_long_v3_1080p.mp4 removed from the working tree (still in git history, commit 232f5a8). Shorts unchanged (v3).
+Not uploaded or scheduled. Listen-checks still open: 'Damita Jo', 'Reliant', Viacom 'owned' (3:56-4:02).

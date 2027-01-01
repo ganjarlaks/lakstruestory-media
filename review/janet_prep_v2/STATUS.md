@@ -1,1 +1,1 @@
-v3 built 1 Jan 2027 night: janet_long_v3_1080p.mp4 + shorts *_v3_*. See BUILD_REPORT_V2_2027-01-01.md (v3 section). Not uploaded/scheduled. Awaiting QA then owner approval.
+v4 built 2 Jan 2027: janet_long_v4_1080p.mp4 (only the Houston caption mask at 2:12.5-2:15 changed vs v3; audio identical to v3; frames in frames_v4_fix/). Shorts remain *_v3_*. See BUILD_REPORT_V2_2027-01-01.md (v4 section). Not uploaded/scheduled. Awaiting re-QA then owner approval.
