@@ -3,3 +3,7 @@ Loudness -16.2 LUFS integrated. Narrator: locked Fraser clone. Music: Chris Zabr
 Sources: about 14 distinct originators (target 20 not reachable in public domain: owner waiver needed).
 Weaknesses: 1953 classroom film (black and white) stands in for school years, disclosed in description; SD 4:3 sources pillarboxed; no Feynman hearing footage available in PD sources; title keeps lowercase "in" as typed by owner? (currently capital-free "First Teacher in Space").
 Nothing uploaded.
+
+v2 (1 Jan): mcauliffe_long_v2_1080p.mp4 (same 8:50.0, audio untouched). Fixes: burned-in third-party caption removed at 507.1-508.2 (clean ice-ball panel held), 0.7 s black gap at 452.0-452.7 replaced by hold of preceding shot, thumbnail now "in Space" (matches title). See SHOT_LEDGER.txt. Sources: 12 listed (11 on card); target 20 not reachable in public domain, owner waiver needed. Strict visual match about 62% (below 70%), no further PD footage reachable.
+Shorts v2 (mcauliffe_SHORT_*_new_v2_*): rebuilt from long v2; caption blanks under 0.8 s closed; Short D no burned-in caption; Short B description states no Feynman footage used; Prelinger line removed from Shorts descriptions. v1 files kept.
+Nothing uploaded.

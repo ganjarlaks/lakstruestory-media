@@ -1,0 +1,50 @@
+McAuliffe long v2 - SHOT LEDGER (time in long | block | source reel | narrated subject)
+Source keys: ND=NASA "Challenger Disaster" film, BR=NASA McAuliffe B-roll reel, TC=NARA 51-L teacher training films, TS=51-L station briefing, VT=NASA VTV-26, CD=NASA Challenger Accident and Investigation doc, RG=Reagan address (NARA), RS=Return to Space STS-26, L118/M118=STS-118 film, LE=Christa's Lost Lessons, LL=Lost Lessons (McAuliffe lesson footage), PR=Prelinger 1953 classroom film.
+Loose stretches flagged by producer QA (footage is generic/illustrative, not the exact event narrated): 1:13-2:20 (classroom film stands in for school years, disclosed), 3:22-4:10 (launch-prep/hardware shots), 6:32-7:25 (commission section: booster joint/test shots, no hearing footage exists), part of 7:25-8:00.
+Estimated strict match after v2: about 62% of footage time (producer estimate 60-65%). Below the 70% standard: no further public-domain footage reachable (searched NASA image library and Internet Archive; only already-used reels).
+v2 fixes: burned-in "TOTAL TIME ELAPSED 32/40 SECONDS" caption removed (ice-ball shot re-framed from the clean right-hand panel, held 1.0 s, 507.1-508.2); 0.7 s black gap at 452.0-452.7 replaced by a hold of the preceding shot; audio, duration (8:50.0), cards and all other frames unchanged from v1.
+
+5.0-13.9 H1 [('ND', 460), ('ND', 346)] :: On the morning of the twenty-eighth of January, nineteen eighty-six, a high school teacher from Concord, 
+13.9-20.4 H2 [('BR', 144), ('BR', 222)] :: Students across America were watching, many of them in their classrooms, because she was going to teach a
+20.4-58.8 HOOK [('CD', 6.0)] :: 
+58.8-61.9 H3 [('CD', 85.5)] :: Seventy-three seconds later, it was over.
+61.9-68.4 H4 [('BR', 84), ('TC', 103)] :: This is the story of Christa McAuliffe: who she was, why she was on that shuttle, and what the investigat
+73.4-84.4 A1 [('PR', 29), ('PR', 257)] :: Christa McAuliffe was born in nineteen forty-eight and grew up in Framingham, Massachusetts. She graduate
+84.4-98.9 A2 [('PR', 300), ('PR', 440), ('PR', 362)] :: They moved to Maryland, where she taught, and in nineteen seventy-eight to New Hampshire. From nineteen e
+98.9-110.2 A4 [('BR', 110), ('BR', 150)] :: On the twenty-seventh of August, nineteen eighty-four, President Ronald Reagan announced that NASA would 
+110.2-121.2 A5 [('BR', 20), ('BR', 44)] :: On the nineteenth of July, nineteen eighty-five, Vice President George Bush announced the winner at the W
+121.2-131.0 A6 [('TC', 100), ('BR', 95)] :: Christa took a year away from her classroom to prepare. She said she wanted to bring space into the class
+131.0-140.0 CHRISTA [('TC', 119.4)] :: 
+145.0-152.2 B1 [('TS', 22)] :: On the ninth of September, nineteen eighty-five, McAuliffe and Morgan reported to the Johnson Space Cente
+152.2-165.1 B2 [('BR', 8), ('BR', 36), ('TC', 240), ('TC', 330)] :: She flew on NASA's weightless-training aircraft, which climbs and dives in arcs so that everyone aboard f
+165.1-178.4 B3 [('TC', 18), ('TC', 30)] :: She met the crew she would fly with: commander Dick Scobee, pilot Michael Smith, mission specialists Elli
+178.4-192.3 B4 [('BR', 139), ('BR', 232), ('BR', 330), ('BR', 345)] :: Her mission came with a teaching plan. Two live lessons from orbit, called The Ultimate Field Trip, and W
+192.3-202.1 B5 [('CD', 0.5), ('ND', 26), ('ND', 44)] :: Launch was first planned for the twenty-second of January. Bad weather, and a stuck hatch handle, pushed 
+207.1-215.0 C1 [('VT', 60), ('VT', 70), ('VT', 80)] :: On the night of the twenty-seventh, engineers at Morton Thiokol, the company that built the booster rocke
+215.0-226.8 C2 [('VT', 552), ('VT', 616), ('RS', 160)] :: The forecast was colder than for any earlier shuttle launch. The engineers warned that the rubber O-ring 
+226.8-234.4 C3 [('VT', 90), ('RS', 172)] :: NASA managers pushed back. After a break, the company's management reversed the recommendation, and the l
+234.4-243.2 C3b [('VT', 196), ('VT', 181)] :: Engineers at Rockwell, which built the orbiter, also warned that ice on the launch tower might break loos
+243.2-249.6 C4 [('VT', 186), ('VT', 202), ('VT', 128)] :: Overnight, the temperature at the Cape fell into the low twenties. By morning, ice hung from the launch t
+249.6-260.9 APPLE [('ND', 366.3)] :: 
+260.9-270.0 C5 [('CD', 0.5)] :: Liftoff of the twenty-fifth space shuttle mission, and Challenger's tenth flight, came at eleven thirty-e
+270.0-279.8 C6 [('VT', 632), ('CD', 15), ('VT', 664)] :: Less than a second after ignition, a puff of gray smoke came from a joint on the right booster. At fifty-
+279.8-299.6 PAO1 [('CD', 79.5)] :: 
+299.6-310.1 C7 [('CD', 91.2), ('CD', 100)] :: At seventy-three seconds, forty-six thousand feet up and traveling at almost twice the speed of sound, th
+310.1-318.6 C8 [('CD', 108), ('CD', 118)] :: All seven crew members were lost. The crew compartment survived the breakup, and fell for about two minut
+318.6-333.2 PAO2 [('CD', 127.6)] :: 
+333.2-339.9 C9 [('RG', 16)] :: That evening, President Reagan postponed his State of the Union address, and spoke to the nation from the
+339.9-365.7 RG1 [('RG', 40.0)] :: 
+365.7-391.2 RG2 [('RG', 119.0)] :: 
+396.2-411.5 D1 [('VT', 1344), ('VT', 1424)] :: Within a week, Reagan created a commission, led by William Rogers, a former secretary of state. Its membe
+411.5-420.8 D2 [('VT', 552), ('RS', 170)] :: At a public hearing on the eleventh of February, Feynman took a piece of the rubber used in the booster's
+420.8-426.8 D3 [('VT', 616)] :: When he took it out, the rubber did not spring back. In the cold, the seal had lost its resilience.
+426.8-432.3 D3b [('VT', 1400)] :: Investigators estimated that the joint itself had been only about twenty-eight degrees that morning.
+432.3-446.3 D4 [('VT', 1410), ('VT', 1432)] :: The commission's report, on the sixth of June, nineteen eighty-six, found the immediate cause to be a fai
+446.3-455.5 D5 [('RS', 196)] :: Feynman added a personal note. For a successful technology, he wrote, reality must take precedence over p
+455.5-466.8 D6 [('RS', 212), ('RS', 620), ('RS', 686), ('RS', 708)] :: The shuttle fleet stayed on the ground for two years and eight months. The joint was redesigned, with a t
+466.8-476.9 D7 [('L118', 14), ('L118', 36)] :: Barbara Morgan went back to teaching, and in nineteen ninety-eight NASA selected her as a full astronaut.
+476.9-484.5 D7b [('M118', 142)] :: In nineteen eighty-six, families of the crew founded the Challenger Center, where students learn science 
+484.5-493.8 D8 [('LE', 125), ('LE', 150)] :: In two thousand eighteen, astronauts Ricky Arnold and Joe Acaba taught lessons on the International Space
+493.8-507.3 MCA [('LL', 4.0), ('LL', 7.5), ('BR', 84)] :: 
+507.3-517.1 ARNOLD [('LE', 118.0)] :: 
+517.1-520.0 D9 [('BR', 86)] :: Christa McAuliffe was thirty-seven years old.
