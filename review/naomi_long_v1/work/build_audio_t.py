@@ -29,7 +29,7 @@ for it in tl:
     s0=int(it['t0']*SR)
     if it['kind']=='nar':
         n=it['name']; x=load(f'tts/out/{n}.wav'); g=TV-lufs(x); x=fade(x*10**(g/20)); voice[s0:s0+len(x)]+=x; print(n,round(g,1),'dB')
-    elif False:
+    elif it['kind']=='clip':
         x=load(f"clips/{it['name']}.wav"); g=max(-18,min(28,TV-lufs(x))); x=limit(x*10**(g/20)); print('  clip LUFS after',round(lufs(x),1),'peak',round(20*np.log10(np.abs(x).max()),1))
         s1=s0+int(pre(it['name'])*SR); clipt[s1:s1+len(x)]+=x; win.append((s1/SR,(s1+len(x))/SR)); print(it['name'],round(g,1),'dB')
     elif it['name']=='close1':

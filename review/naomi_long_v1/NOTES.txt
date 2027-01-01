@@ -1,0 +1,6 @@
+Runtime 8:02 (481.97 s). 1080p H.264 2-pass 1250k. Loudness -16.2 LUFS integrated, true peak -1.8 dBFS (mix wav), -4.2 in final.
+Footage (of 482 s): strict-match moving 201 s (INA Naomi interview 72; Cry Freetown war footage 51; Journeyman Sierra Leone diamonds 47+20 clip; Taylor 11);
+related moving B-roll 207 s (blood-diamond documentary 121+80 clips; child-soldier doc 2.5; clip padding 4).
+Moving total 404 s = 83.8% of runtime. Photo stills 15 s (3.1%). Document stills 0. Graphics 24 s (5.0%). Cards 35 s (7.3%).
+Original-audio clips: 4 from the blood-diamond documentary (Kimberley, RUF, local leader, Moh) + 1 Journeyman (former British attache).
+Not verified shot by shot: which V10 scenes are Sierra Leone vs other diamond regions. Nothing uploaded or scheduled.
