@@ -158,6 +158,7 @@ def build(name,hook,parts,out):
     caps=[list(c) for c in caps]
     for j in range(len(caps)-1):
         if caps[j+1][0]-caps[j][1]<0.8: caps[j][1]=caps[j+1][0]
+    if caps and card_t-caps[-1][1]<0.8: caps[-1][1]=card_t
     for j,(a,b,ch) in enumerate(caps):
         p=f'sk/sh/{name}_cap{j}.png'; caption_png(ch,p); ins+=['-i',p]
         fc.append(f"[{prev}][{n}:v]overlay=0:1370:enable='between(t,{a:.3f},{b:.3f})'[c{j}]"); prev=f'c{j}'; n+=1
@@ -201,7 +202,7 @@ if __name__=='__main__':
      'A':(H('H2',0),[S('D5',0),S('D4',0)]),
      'B':(H('B6',0),[S('B7',0),S('B8',0),S('C1',0),S('C1',1)]),
      'C':(H('CL',0,'H2'),[S('CL',1,'D1b'),S('D11',0,'D10')]),
-     'D':(H('D13',0),[S('D14',0),S('D14',1)]),
+     'D':(dict(src=None,key='D13',i=0,shots=[(('blur','D13_0',0.0),.7),(('blur','D13_1',0.0),.3)]),[S('D14',0),S('D14',1)]),
     }
     KEYSETS={'A':{'nine-sixteenths','second','eight','years','complaints','ninety-one','twenty-two','house','voted'},
              'B':{'five-second','delay','audio','video','wardrobe','malfunction','planned','statement'},

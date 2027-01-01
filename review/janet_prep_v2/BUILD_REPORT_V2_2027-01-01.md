@@ -3,9 +3,9 @@ Nothing uploaded or scheduled. Slot: Sat 9 Jan 05:00. v2 replaces v1 (v1 files l
 Raw base: https://raw.githubusercontent.com/ganjarlaks/lakstruestory-media/main/review/janet_prep_v2/
 
 ## Files
-- Long: janet_long_v2_1080p.mp4 - 1920x1080, 486.4 s (8:06.4), -16.0 LUFS, TP -1.6 dBFS. Cards: opening 5.0, chapter cards 5.0 each, closing 5.0, references 5.0.
+- Long: janet_long_v3_1080p.mp4 (v3; supersedes v2) - 1920x1080, 486.4 s (8:06.4), -16.1 LUFS, true peak -4.3 dBFS (measured; the earlier -1.6 figure was wrong). Cards: opening 5.0, chapter cards 5.0 each, closing 5.0, references 5.0.
 - Thumbnail: thumbnail.png (1920x1080, text "Janet Jackson" / "Super Bowl [Controversy]"); also ../janet_thumb_v2/thumbnail.png
-- Shorts 1080x1920: shorts/janet_SHORT_A_v2 (25.8 s), B_v2 (28.2), C_v2 (16.9), D_v2 (18.9); all -16.2/-16.3 LUFS, TP -4.6/-4.7.
+- Shorts 1080x1920: shorts/janet_SHORT_A_v3 (25.8 s), B_v3 (28.2), C_v3 (16.9), D_v3 (18.9); all -16.2/-16.3 LUFS, TP -4.6/-4.7.
 - Chapters: 0:00 Opening, 0:25 The Singer, 1:59 The Halftime, 3:19 The Fallout, 4:17 The Fine, 7:56 Closing+refs (DESCRIPTION.txt updated).
 
 ## Ledger (sums to file length, crossfade overlap subtracted): 486.4 s
@@ -38,3 +38,11 @@ Sources on refs card/description: 20.
 - Excerpts from ARTE (about 80 s) and CBS halftime fan re-upload (about 68 s) are the higher claim risk.
 - Exposure moment never shown (HS clamp <= 348 s; ARTE 2100-2150 s excluded).
 - Producer QA on v2 not yet run.
+
+## v3 changes (after re-QA 812f366; only these)
+1. Long 2:12.5-2:15: burned-in 'Houston, Texas' caption removed with a mask on that shot only (frames 130.5-136 s checked, no caption left).
+2. Short D: quote card cut from 3.9 s to about 2.6 s; the Timberlake footage now covers the rest of the hook. Short D still 18.9 s.
+3. Short D closing line: it is the same audio file as A, B and C (vo_fraser.wav; the last 3.3 s of A and D correlate 0.98, the small difference is the music bed). The 'her channel' reading is an ASR mishear, so nothing was re-voiced. Needs a human ear to confirm.
+4. True peak corrected (-4.3 dBFS). SCRIPT-V1.md refreshed to the voiced text (1055 narrated words, chapter order as in the film).
+5. Optional: last caption held to the closing card in all four Shorts (no empty band). Not done: clipped C-SPAN card edges (D2), left-edge line (D3); the 2:51 'pixelated patch' was looked at and no patch is visible in the frame at 2:50.5.
+Listen-checks still open: 'Damita Jo', 'Reliant', Viacom 'owned' (3:56-4:02).
