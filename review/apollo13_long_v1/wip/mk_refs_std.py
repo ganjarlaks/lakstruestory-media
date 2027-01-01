@@ -21,8 +21,5 @@ mx=0
 for i,t in enumerate(lines):
     f=C.font('Poppins-Regular.ttf',fs); mx=max(mx,d.textlength(t,font=f))
     C.center(d,int(y0+i*step),t,f,(215,215,215))
-note=['Narration: AI voice. All footage and audio: U.S. government works, public domain.','Music: \u201cFloating Cities\u201d by Kevin MacLeod (incompetech.com), CC BY 4.0.']
-for j,nt in enumerate(note):
-    C.center(d,int(y0+n*step+40+35*j),nt,C.font('Poppins-Regular.ttf',22),(110,110,110))
 print('max line px',mx)
 im.save('refs_std.png')

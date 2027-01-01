@@ -30,3 +30,6 @@ REVISION 1 Jan 2027 (QA fixes): description chapter 4 now 6:56; NASA photographs
 
 ## Revision (1 Jan 2027 13:50, owner complaint on card layout)
 References card (last 5.0 s) rebuilt in the standard single-column layout (logo y=150, title y=300, Poppins 28 px lines from y=400, grey note), replacing the two-column refs2 layout. Card now lists Kranz press conference and NASA photographs, matching DESCRIPTION.txt. Only the last 5.4 s of video re-encoded (from keyframe 494.77 s); all earlier video and the entire audio stream copied unchanged. Duration 500.17 s (15005 frames), -16.0 LUFS, TP -4.5 dBFS. Closing card (490.2-495.2 s) verified identical in geometry to Cosby v4 (logo, rule, text rows).
+
+## Revision (1 Jan 2027 ~14:05, owner: remove grey note)
+References card: the grey note (narration / public-domain / music credit paragraph) removed at the owner's instruction; card is now title + source lines only, same positions, still 5.0 s. Tail re-encoded again from keyframe 494.77 s; rest of video and audio unchanged. 500.17 s, 15005 frames, -16.0 LUFS, decode clean. AI-voice and music CC BY credits remain in DESCRIPTION.txt (CREDITS section).
