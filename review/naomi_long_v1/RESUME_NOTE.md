@@ -1,0 +1,7 @@
+# Naomi Campbell : The Blood Diamond — resume note (1 Jan 2027, ~17:55 JKT)
+State: script V2 (1,012 words) done and verified against sources read today; cards and graphics rendered; footage downloaded (raw/ not committed, archive.org sources below); Fraser TTS running (CPU-bound, ~1.3 it/s under contention; flock /tmp/tts.lock, loop work/ttsloop.sh).
+Working dir on the cloud box: /home/claude/work_naomi (raw/, cuts/, tts/, cards/, gfx/, sheets/). Scripts mirrored in review/naomi_long_v1/work/.
+Resume order: (1) `cd /home/claude/work_naomi && ./ttsloop.sh` until tts/out has all blocks in lines.json; (2) `python3 mkclipwav.py` then `python3 cut2.py`; (3) `python3 build_video_t.py`; (4) `nice flock /tmp/heavy.lock python3 build_audio_t.py` then `./mixfinal.sh <preGain>`; (5) `python3 final_fdr.py` (rename output naomi_long_v1_1080p.mp4); (6) Shorts: `python3 shorts_naomi.py A B C D`; (7) description/title/ledger.
+Source crops: IN crop=645:363:105:30 (drops ina.fr), JM crop=1446:810:226:95 (drops JOURNEYMAN.TV and burned subtitles), CF crop=384:216:0:0 (drops subtitles), CS crop=1067:600:106:0, TH crop=264:148:70:30, V10 full frame (4:3, pillar-blurred).
+Raw sources (archive.org): ina_naomi = youtube-v2g9I_trwkk (INA interview, French), journeyman = journeyman-pictures-the-mercenaries-profiting-from-sierra-leones-civil-war-2000-i1dcxpnquze, cry_freetown = cry-freetown, videoplayback10 = Videoplayback10_201902, childsoldiers = the-child-soldiers-new-job, taylor_hague = youtube-AhcKnPYxkq8.
+Not uploaded. Nothing scheduled.
