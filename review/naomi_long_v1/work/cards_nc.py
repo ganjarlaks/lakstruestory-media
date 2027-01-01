@@ -11,7 +11,6 @@ L=['INA: Naomi Campbell interview on French television (Thierry Ardisson)',
 'The Global Report: Charles Taylor at the Special Court',
 'AP via Washington Times: the 1997 South Africa dinner (6 Aug 2010)',
 'Al Jazeera: Campbell, White and Farrow testimony (Aug 2010)',
-'Global Witness: The Charles Taylor Verdict (2012)',
 'Special Court for Sierra Leone: judgement press release (26 Apr 2012)',
 'Human Rights Watch: Prosecutor v. Charles Taylor chronology',
 'Open Society Justice Initiative and IJ Monitor: the Taylor trial',
@@ -23,7 +22,7 @@ L=['INA: Naomi Campbell interview on French television (Thierry Ardisson)',
 'The Irish Times: Ex-charity head cleared of diamond charge (16 Jun 2011)',
 'NZ Herald: The testimonies of Campbell, White and Farrow',
 'London Review of Books: Dirty-looking stones (Aug 2010)',
-'Wikipedia: Sierra Leone Civil War; Charles Taylor; Kimberley Process']
+'Wikipedia: Sierra Leone Civil War; Charles Taylor; Kimberley Process; Naomi Campbell']
 refs('cards/refs.png',L,[],nsize=22)
 # graphic cards (dateline / testimony / verdict), same palette as templates
 def gcard(out,label,big,sub,ws=96):

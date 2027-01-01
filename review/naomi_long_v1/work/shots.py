@@ -1,12 +1,13 @@
 R='raw/'
-SRC=dict(IN=R+'ina_naomi.mp4',JM=R+'journeyman.mp4',V10=R+'videoplayback10.mp4',CF=R+'cry_freetown.mp4',CS=R+'childsoldiers.mp4',JMC=R+'journeyman.mp4',TH=R+'taylor_hague.mp4')
+SRC=dict(IN=R+'ina_naomi.mp4',JM=R+'journeyman.mp4',V10=R+'videoplayback10.mp4',CF=R+'cry_freetown.mp4',CS=R+'childsoldiers.mp4',JMC=R+'journeyman.mp4',JMZ=R+'journeyman.mp4',TH=R+'taylor_hague.mp4')
 # per-source cleanup crop (removes third-party marks / burned-in subtitles) -> output 16:9 except V10 (4:3 kept, pillar-blurred in build)
 FLT={
  'IN':'crop=645:363:105:30',          # drops ina.fr mark (bottom) and pillarbox
  'JM':'crop=1446:810:226:95',          # drops JOURNEYMAN.TV mark (top-left), burned subtitles (bottom), pillarbox
  'CF':'crop=384:216:0:0',              # drops burned subtitles (bottom)
  'CS':'crop=1067:600:106:0',           # drops burned subtitles (bottom)
- 'V10':'crop=470:352:5:4',
+ 'V10':'crop=464:348:8:6',
+ 'JMZ':'crop=1227:690:335:95',
  'JMC':'crop=1446:670:226:95',
  'TH':'crop=264:148:70:30',
 }
@@ -27,17 +28,17 @@ BL={
 'B4':[('CF',1265,.34),('CF',1410,.33),('CF',1340,.33)],
 'B5':[('V10', 16, 0.34), ('V10', 168, 0.33), ('V10', 176, 0.33)],
 'B6':[('CF',270,.34),('CF',300,.33),('CF',420,.33)],
-'B7':[('JM',840,.25),('JM',1320,.25),('JM',960,.25),('JM',1640,.25)],
+'B7':[('JMZ',840,.25),('JM',1320,.25),('JM',960,.25),('JM',1640,.25)],
 'B8':[('TH',10.3,.6),('JM',335,.4)],
 'B9':[('CF',1200,.5),('CF',1170,.5)],
 'C1':[('PH2', 0, 0.5), ('IN', 389.3, 0.5)],
 'C2':[('PH1', 0, 0.6), ('IN', 394.88, 0.4)],
-'C3':[('IN', 427.3, 0.5), ('IN', 471.3, 0.5)],
-'C4':[('IN', 382.52, 0.5), ('IN', 495.3, 0.5)],
-'C5':[('IN', 539.3, 0.5), ('IN', 542.98, 0.5)],
+'C3':[('IN', 339.2, 0.5), ('IN', 762.2, 0.5)],
+'C4':[('IN', 766.9, 0.5), ('IN', 343.9, 0.5)],
+'C5':[('IN', 1299.5, 0.5), ('IN', 522.3, 0.5)],
 'C6':[('G_TEST', 0, 0.35), ('IN', 1275.3, 0.65)],
 'C7':[('IN', 546.67, 0.5), ('IN', 610.3, 0.5)],
-'C8':[('IN', 498.25, 0.5), ('IN', 614.28, 0.5)],
+'C8':[('IN', 1235.0, 0.5), ('IN', 1237.6, 0.5)],
 'D2b':[('V10', 280, 0.5), ('V10', 64, 0.5)],
 'D1':[('TH', 13.6, 0.5), ('V10', 288, 0.5)],
 'D2':[('V10', 272, 0.5), ('V10', 280, 0.5)],
@@ -48,7 +49,7 @@ BL={
 'D6':[('V10', 120, 0.5), ('IN', 1285.3, 0.5)],
 'D7':[('G_VERD', 0, 0.4), ('TH', 10.3, 0.3), ('V10', 40, 0.3)],
 'D8':[('V10', 24, 0.5), ('V10', 40, 0.5)],
-'D10b':[('V10',420,.5),('JM',345,.5)],
+'D10b':[('V10',408.3,.5),('JM',345,.5)],
 'D10':[('G_SENT', 0, 0.4), ('V10', 168, 0.3), ('V10', 176, 0.3)],
 'D11':[('V10', 200, 0.5), ('V10', 352, 0.5)],
 'D12':[('CF',1410,.34),('CF',1440,.33),('CF',1500,.33)],

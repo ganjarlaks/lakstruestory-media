@@ -1,3 +1,26 @@
+NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V3 (2 Jan 2027, after producer QA review/naomi_qa_v2/QA.md). Not uploaded, not scheduled.
+File: naomi_long_v3_1080p.mp4, 1920x1080 30 fps H.264 2-pass 1250k + AAC, 483.47 s (8:03). Loudness -16.1 LUFS, LRA 3.9, true peak -4.2 dBFS (same as v2). Narration, music bed, mix and length unchanged (mix_final.wav reused; no line re-voiced).
+Shorts: naomi_SHORT_{A,B,C,D}_v3_1080x1920.mp4, 22.4 / 23.1 / 25.9 / 27.1 s, -16.2 / -16.2 / -16.2 / -16.1 LUFS, true peak -4.8 / -4.7 / -4.9 / -4.6 dBFS (limit -2.0). blackdetect: no black frames in any Short.
+
+v3 CHANGES (only these):
+ 1 Long 2:26.5-2:28.7: Jetley lower third "Maj-Gen. Vijay Kumar Jetley / UNAMSIL Commander" removed by a zoom crop of that shot (crop 1227x690 of the Journeyman frame, bottom 15% removed, same footage and time).
+ 2 Short D: the 2 s black before the closing card is gone. The last line (sentence and appeal) now runs over Sierra Leone diamond mining footage (EuropeAid V10 at 0:38 and 0:18, no delegates); the Kimberley meeting shot is gone; no black frames; the last caption ("two thousand thirteen.") is held until the closing card.
+ 3 Long 6:27: the yellow SECURITY / FINAL CHECK sign is replaced by a wet Freetown street (V10 at 408 s, no sign, no text). NOTES is now true: envelope, SECURITY sign, rings, loupe and green-stone shots are all absent.
+ 4 V10 (EuropeAid) edge stripes: source crop changed from 470x352 at (5,4) to 464x348 at (8,6). Measured on the output: no dark band at the picture edges (only the normal 1 px soft transition to the blurred side panel). All V10 shots in the long and the Shorts were re-cut.
+ 5 Tone: Naomi laughing/smirking/eye-rolling under testimony lines replaced by serious or neutral speaking frames from the same INA interview (no laughter, smirk, or eye-roll in the checked frames): long C3, C4, C5 (3:51-4:10) and C8 (4:29-4:34); Short B 13.5-14.5 s; Short C 0-4 s (frame 0 is Naomi in a serious, speaking frame). Other shots left as in v2.
+ 6 This NOTES file, SHOT_LEDGER.txt and DESCRIPTION.txt now report the honest match figures (below). Naomi is on screen only in the first 3.5-4 s of Shorts C and D (A: 0-8.5 s, B: throughout).
+ 7 Global Witness removed from the sources (refs card, DESCRIPTION, Shorts "Facts" lines): no sentence of the film rests on it (D9 was cut in v2; conviction 26 Apr 2012 and sentence 30 May 2012 are supported by the SCSL press release, HRW chronology/statement and TheJournal.ie, which stay listed). Refs card: 19 lines in a single centred column, no grey note, 5.0 s. The Wikipedia line now names all four articles (it named three on the card in v2, four in the description). COUNT: 19 source lines (v2: 20), 22 items if the four Wikipedia articles are counted separately (v2: 23), plus the archive.org items are named inside the footage lines. The 20-source standard is therefore NOT met by line count (19); it is met only if each Wikipedia article counts as a source. No source was invented to fill the gap.
+ 8 Pretoria vs Cape Town: kept Pretoria, nothing re-voiced, no script change. AP via Washington Times (6 Aug 2010) places Campbell's guest villas at "Mandela's presidential complex in Pretoria" and the dinner at the presidential mansion on 26 Sept 1997; the Daily Maverick (10 Aug 2010) says "a warm Pretoria evening in September 1997" and "Tata's dinner table in Pretoria". The Wikipedia Naomi Campbell page says "in Cape Town, South Africa, in 1997" (one passing phrase, cited to a source I could not identify). NPR and the Irish Times (fetched) name no city. Wikipedia is the outlier; the owner may want to know it disagrees.
+
+HONEST MATCH FIGURES (same rule as the QA):
+ strict narration-exact: 167.1 s = 34.6 % (the v2 figure of 50.3 % counted the 1990s chat show under testimony lines)
+ same subject (includes 77.1 s of the chat-show interview under the testimony/trial lines): 244.2 s = 50.5 %
+ related illustration (EuropeAid 2004 film, 90.8 s pictures + 83.0 s in original-audio clips): 173.8 s = 36.0 %
+ Description ABOUT THE PICTURES now says so.
+
+Other unchanged QA notes not in this round: the CIA graphic second at about 4:50 and "according to the documentary" for the USD 400 million clip were not part of this fix list and are unchanged. The closing-then-refs card order is unchanged (owner confirmation still open). AP, Al Jazeera, NZ Herald, Irish Times wording was not re-verified in this round.
+
+----- v2 NOTES (kept for history, with three wrong statements corrected inline) -----
 NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V2 (1 Jan 2027, after producer QA review/naomi_qa_v1/QA.md). Not uploaded, not scheduled.
 
 File: naomi_long_v2_1080p.mp4, 1920x1080 30 fps H.264 2-pass 1250k + AAC, 88 MB, 8:03 (483.47 s).
@@ -6,7 +29,7 @@ Card order: opening warning, 4 chapter cards, closing card, references card (sam
 Chapters: 0:31 The Supermodel, 1:09 The War, 3:28 The Dinner, 4:34 The Verdict, 7:53 closing + references.
 
 Footage (of 483.5 s):
- strict = same subject or event: INA interview, Naomi on screen only (host shots removed, checked frame by frame) 116.9 s; Cry Freetown war footage 47.3 s; Journeyman Sierra Leone report 46.4 s + 20.1 s original-audio clip (McKinley); Taylor at The Hague 12.7 s  => 243.4 s (50.3%)
+ v2 label "strict" (this was overstated; see v3 figures above: same subject 50.3% in v2, strict narration-exact about 34%): INA interview, Naomi on screen only (host shots removed, checked frame by frame) 116.9 s; Cry Freetown war footage 47.3 s; Journeyman Sierra Leone report 46.4 s + 20.1 s original-audio clip (McKinley); Taylor at The Hague 12.7 s  => 243.4 s (50.3%)
  related B-roll = EuropeAid 2004 film "Blood diamonds: the international response" (Sierra Leone post-war illustration) 90.8 s + 79.8 s in four original-audio clips, + 4.0 s clip padding => 174.6 s (36.1%). v1 used about 200 s of this film.
  moving total 418.0 s = 86.5% (SOP about 80%)
  photo stills 13.6 s (2.8%), document stills 0, graphics (dateline, testimony, verdict and sentence cards) 16.9 s (3.5%, v1 24.1 s), cards 35.0 s (7.2%). Sum 483.5 s.
@@ -15,11 +38,11 @@ Footage (of 483.5 s):
 QA fixes applied:
  1 Wrong person on screen: no Sierra Leone official or meeting delegate is shown over the Ractliffe lines any more. C3-C8, D3b-D6 now show only Naomi on the INA interview, Taylor footage, neutral landscapes/mining, or cards. Checked on 5 s contact sheets of the final file.
  2 Spelling "Ractliffe" (Wikipedia, Irish Times) in script, captions, refs card and descriptions. C5, D5, D6 re-voiced (Fraser, seed 7, tts lock), plus C3, C6, C7, D3b, D4 (text changes below).
- 3 Short hooks: all four Shorts open on Naomi (INA) on frame 0, and all four have Naomi on screen in the body.
+ 3 Short hooks: all four Shorts open on Naomi (INA) on frame 0. (v2 NOTES said Naomi is in the body of all four: wrong for C and D, see v3.)
  4 Captions: yellow key words on all four Shorts.
  5 Journeyman lower third (McKinley) cropped out (clip crop removes the bottom 17% of the frame).
  6 Freetown crowd (Jan 1999) no longer used for Taylor's Aug 2003 exit; D1 now Taylor footage plus a river scene; the crowd appears once (B6).
- 7 Envelope and SECURITY shots removed from D10; diamond ring, jewellery and green-stone shots removed everywhere. Stones are never pictured; H2-H3, D10 use mining and landscape.
+ 7 Envelope removed from D10; (v2 NOTES wrongly said the SECURITY/FINAL CHECK sign was gone too: it was still at 6:27, fixed in v3); diamond ring, jewellery and green-stone shots removed everywhere. Stones are never pictured; H2-H3, D10 use mining and landscape.
  8 V10 black edge stripes: 5 px side crop (470x352) before the blurred pillarbox.
  9 Refs card: last line now ends at y=990 (8.3% bottom margin), 20 lines, single column; Wikipedia merged into one line. 
  10 Graphics 16.9 s (3.5%), headroom under the 5% ceiling.

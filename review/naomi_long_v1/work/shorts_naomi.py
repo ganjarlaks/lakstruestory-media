@@ -56,8 +56,22 @@ def align_words(x,text):
     print('ALIGN',text[:40],[(w,round(a,2),round(b,2)) for w,a,b in zip(tw,st,en)])
     return tw,st,en
 def sent(key,i):
-    x=load(f'tts/out/{key}.wav'); t=json.load(open(f'tts/out/{key}.json'))[i]
-    return trim_speech(x[int(t[0]*SR):int(t[1]*SR)]),t[2]
+    import re
+    x=load(f'tts/out/{key}.wav'); J=json.load(open(f'tts/out/{key}.json'))
+    if len(J)>i: t=J[i]; return trim_speech(x[int(t[0]*SR):int(t[1]*SR)]),t[2]
+    txt=J[0][2]; ss_=re.split(r'(?<=[.!?])\s+',txt.strip()); n=len(ss_)
+    w=int(0.01*SR); m=len(x)//w
+    e=20*np.log10(np.sqrt(np.mean(x[:m*w].reshape(m,w)**2,axis=1))+1e-9)
+    sil=e<-42; gaps=[];j=0
+    while j<m:
+        if sil[j]:
+            k=j
+            while k<m and sil[k]: k+=1
+            if j>20 and k<m-20: gaps.append((k-j,(j+k)//2))
+            j=k
+        else: j+=1
+    cuts=sorted(c for _,c in sorted(gaps,reverse=True)[:n-1]); b=[0]+[c*w for c in cuts]+[len(x)]
+    return trim_speech(x[b[i]:b[i+1]]),ss_[i]
 pf=lambda n,s:ImageFont.truetype(FD+n,s)
 def wrap(d,text,f,mw):
     lines=[];c=''
@@ -66,11 +80,16 @@ def wrap(d,text,f,mw):
         if d.textlength(x,font=f)<=mw: c=x
         else: lines.append(c); c=w
     lines.append(c); return lines
+KEY={'witness','defendant','diamonds','diamond','stones','war','children','convicted','sentenced','fifty','eleven','court','rebels','testified','taylor','campbell','accused','guilty','verdict','fight','1997','2010','2012','400','million','years','thousand','prison','counts'}
 def caption_png(text,out):
     im=Image.new('RGBA',(1080,300),(0,0,0,0)); d=ImageDraw.Draw(im); f=pf('Poppins-Bold.ttf',58)
-    lines=wrap(d,text,f,900); y=150-len(lines)*35
+    lines=wrap(d,text,f,900); y=150-len(lines)*35; sp=d.textlength(' ',font=f)
     for ln in lines:
-        d.text((540,y),ln,font=f,fill=(255,255,255),anchor='mt',stroke_width=3,stroke_fill=(0,0,0)); y+=72
+        ws=ln.split(); wd=[d.textlength(w,font=f) for w in ws]; tot=sum(wd)+sp*(len(ws)-1); x=540-tot/2
+        for w,wl in zip(ws,wd):
+            k=w.strip('.,;:!?"\'').lower(); col=(255,212,0) if k in KEY else (255,255,255)
+            d.text((x,y),w,font=f,fill=col,anchor='lt',stroke_width=3,stroke_fill=(0,0,0)); x+=wl+sp
+        y+=72
     im.save(out)
 def static_png(out):
     im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im)
@@ -128,7 +147,7 @@ def build(name,hook,parts,out):
             al=s['d']*w/tot; a,f=shotchain(n,sh,al); ins+=a; fc.append(f); labs.append(f'[s{n}]'); n+=1
             if len(sh)>3 and sh[3]: slab.append((ts,ts+al,sh[3]))
             ts+=al
-    fc.append(''.join(labs)+f"concat=n={n}:v=1:a=0[cc]")
+    fc.append(''.join(labs)+f"concat=n={n}:v=1:a=0[cc0];[cc0]tpad=stop_mode=clone:stop_duration=1[cc]")
     fc.append(f"color=c=black:s=1080x1920:r=30:d={T:.3f}[bk];[bk][cc]overlay=0:0:eof_action=pass,format=yuv420p[base0]")
     ins+=['-loop','1','-framerate','30','-t',f'{T:.3f}','-i','sk/sh/title.png','-loop','1','-framerate','30','-t',f'{T:.3f}','-i','sk/sh/close.png']
     fc.append(f"[{n}:v]fps=30,setsar=1,format=yuv420p[tv];[{n+1}:v]fps=30,setsar=1,format=yuv420p[cardv];[base0][tv]overlay=0:0:enable='between(t,{card_t:.3f},{close_t:.3f})'[bt];[bt][cardv]overlay=0:0:enable='gte(t,{close_t:.3f})'[base]"); n+=2
@@ -153,6 +172,7 @@ def build(name,hook,parts,out):
     caps=[list(c) for c in caps]
     for j in range(len(caps)-1):
         if caps[j+1][0]-caps[j][1]<0.45: caps[j][1]=caps[j+1][0]
+    if caps: caps[-1][1]=max(caps[-1][1],card_t-0.04)  # v3: hold last caption to the closing card
     for j,(a,b,ch) in enumerate(caps):
         p=f'sk/sh/{name}_cap{j}.png'; caption_png(ch,p); ins+=['-i',p]
         fc.append(f"[{prev}][{n}:v]overlay=0:1370:enable='between(t,{a:.3f},{b:.3f})'[c{j}]"); prev=f'c{j}'; n+=1
@@ -190,11 +210,12 @@ if __name__=='__main__':
     import sys as _s; _s.path.insert(0,'/home/claude/lakstruestory-media/tools'); from shorts_closing_card import closing_card; closing_card(TITLE,'sk/sh/close.png'); title_card('sk/sh/title.png')
     def S(key,i,*shots): return dict(key=key,i=i,shots=[(('blur',f'{k}_{j}',0.0),1) for k,j in shots])
     H=lambda key,i,*shots: dict(src=None,key=key,i=i,shots=[(('blur',f'{k}_{j}',0.0),1) for k,j in shots])
+    TAY=('blur','TAY6',0.0)
     PLANS={
      'A':(H('H1',0,('H1',0),('H1',1)),[S('H2',0,('H2',0),('H2',1)),S('H3',0,('H3',0),('H3',1),('H3',2))]),
      'B':(H('C3',0,('C3',0),('C3',1)),[S('C4',0,('C4',0),('C4',1)),S('C5',0,('C5',0),('C5',1)),S('C8',1,('C8',0),('C8',1))]),
-     'C':(H('B4',1,('B4',0),('B4',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The rebels seized control of the diamond fields and earned as much as 400 million dollars.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
-     'D':(H('D7',0,('D7',0),('D7',1),('D7',2)),[S('D10',0,('D10',0),('D10',1),('D10',2))]),
+     'C':(H('C8',0,('C8',0),('C8',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The documentary says the rebels earned as much as 400 million dollars from diamonds.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
+     'D':(H('D4',0,('D4',1)),[dict(key='D7',i=0,shots=[(TAY,2),(('blur','D8_0',0.0),1)]),S('D10',0,('D10s',0),('D10s',1))]),
     }
     for w in sys.argv[1:]:
-        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v1_1080x1920.mp4')
+        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v3_1080x1920.mp4')
