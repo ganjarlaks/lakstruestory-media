@@ -1,0 +1,29 @@
+FDR LONG v4 - NOTES (built 2 Jan 2027 against SOP-MASTER-LONGS-AND-SHORTS 2027-01-01, updated 2 Jan)
+
+FILE: fdr_long_v4_1080p.mp4  1920x1080 30fps h264+aac, 528.3 s (8:48.3), 95.9 MB. Narration/mix audio unchanged from v3.
+LOUDNESS: -16.1 LUFS, LRA 4.1, true peak -4.8 dBFS. Decode errors: 0. Black frames only at the 5 template cards (4.8 s chapter cards, 3.6 s end card).
+
+MIX (SHOT_LEDGER, sums to 528.3 s): real moving footage 93.4% (493.3 s; includes 11 s of moving source-film map/document pages, disclosed), stills 0%, motion graphics/cards 6.6% (35.0 s of unchanged template cards). Meets 60/30/10 target (>=60% footage, <=10% graphics, stills not needed).
+STRUCTURE: 4-chapter mini-biography, cards unchanged.
+KEY MOMENT: real "date which will live in infamy" address is in the hook and in the WAR block.
+STRICT MATCH (builder's own judgement, not line-by-line audited): S 44%, R 46%, G 4%, cards 7%.
+
+WHAT CHANGED vs v3 (QA.md defects):
+- 2:35-2:47 blue/purple FDR face: replaced by medium shot (AR 120), natural skin tones.
+- 1:47-1:53 blown-out faces: replaced (LS 195/165).
+- B1_0 mono: re-colourised. C1_1 narrow crop: now fill crop.
+- 5:28-5:46 burned-in "UNIVERSAL NEWSREEL / ALL NATIONS SHAKEN" captions and violet shots: replaced (UN 360 / AN 13.5 / UN 270).
+- WAR_0 re-colourised. LL reuse reduced (C8_1, D3_1 replaced); hook/C1/C4 Pearl Harbor reuse now uses different offsets.
+- ARSEN glitch frame at 2:35.5 removed (shot timings 18.5/7.1).
+- Thumbnail: v3 art with stronger portrait colour (saturation ramp).
+
+STILL IMPERFECT (honest list):
+- Pale sepia/mauve, low-chroma colourisation: A5_1 (2:01), A5_3 (2:07), WAR_0 (6:06-6:11), REGRET_0 (4:56-5:10, washed-out home movie), B2 pink/pale.
+- 0:12 capsized hull is near-monochrome grey; B4_0 first ~1 s grey at 3:21.
+- 2:28-2:34 FDR closeups still carry a teal/purple background cast (skin is acceptable).
+- Oath 1:27-1:43 is real footage but low motion (long holds).
+- Lend-Lease footage trio reused in A7, C6, C7.
+- Many shots are 4:3 with blurred side bars.
+- Strict-match is mostly R; letters are unaudited judgement.
+- Thumbnail portrait source is unconfirmed (flagged in RIGHTS_LOG).
+- Not uploaded, not scheduled.

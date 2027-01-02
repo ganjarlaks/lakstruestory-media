@@ -1,0 +1,7 @@
+FDR SHORTS v4 - NOTES (built 2 Jan 2027 to the 2 Jan caption standard)
+A = fdr_SHORT_A (hook: real address) 27.5 s | B = fdr_SHORT_B (Hopkins / Tully / "infamy") 26.3 s | C = fdr_SHORT_C (attack numbers, real regret line) 23.2 s | D = fdr_SHORT_D (inquiries / conspiracy claim) 26.8 s
+All 1080x1920 30fps, <=30 s, 3.4 s closing card voiced "our channel", hook on frame 0, footer unchanged.
+Loudness (I / TP dBFS): A -16.3/-4.8, B -16.2/-4.6, C -16.2/-4.6, D -16.3/-4.8. Decode errors 0. Black frames: none (B had 1.4 s black before the card in the first build; fixed by holding last frame, rebuilt and re-checked).
+CAPTIONS: Poppins Bold, ALL WHITE (no yellow), black outline, lowercase/sentence case as narrated, one fixed position (first line y~1400, MarginV 1380), same size every frame, max 2 lines growing downward, word-aligned with faster-whisper, hook captions aligned too, last caption held to the closing card. Checked on 0.5 s contact sheets of every Short. The yellow "A TRUE STORY" footer line is the unchanged template, not a caption.
+IMPERFECT: Short D's last two shots (storefront "To Lease" / "Buy Now Save" signs, Relocation film) are only loosely related to the line about warnings. Several shots pale/low-chroma as in the long. Captions are sentence case as narrated (capital first letter after a full stop), not forced all-lowercase.
+Not uploaded, not scheduled.
