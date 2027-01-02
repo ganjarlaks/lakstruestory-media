@@ -1,0 +1,5 @@
+FDR SHORTS v5 (2 Jan 2027). A and B are byte-identical copies of v4 video (renamed v5). C and D rebuilt.
+C (23.2 s): 5-10 s grey hull replaced by coloured capsized-hull cut (C3_0); 0.27 s black flash before closing card removed (last shot held to the card; blackdetect clean). Closing card 3.4 s.
+D (26.8 s): 19-23 s shop-front Relocation shots replaced by Navy Pearl Harbor wreck footage (US Navy Hawaii film) and Castle Films damaged-ship shot.
+B and D descriptions no longer claim the real address (it is in A and C only).
+Loudness I/TP: C -16.1/-4.6, D -16.3/-4.8. Decode 0 errors. Captions unchanged (all white, fixed position). Not uploaded.

@@ -1,0 +1,118 @@
+SHOT LEDGER - Franklin D. Roosevelt : The Pearl Harbor Story (v5 long)
+File: fdr_long_v5_1080p.mp4  length 528.3 s (8:48.3)
+Columns: # | start | end | dur | shot | source | treatment | type | strict-match (S=strict same event/person, R=related period/place, G=generic stand-in) | what it shows
+Strict-match letters are the builder's own judgement, not line-by-line audited.
+Note: shots are listed in timeline order; crossfades (0.2 s) overlap cuts slightly.
+
+  1 |     0.0 |     5.0 |   5.0 | open | - @0s | template card | graphic card | - | 
+  2 |     5.0 |    10.1 |   5.1 | HOOK_0 | Castle Films, News Parade (1942), Pearl Harbor damage @40s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor 7 Dec 1941 damage/smoke (Castle Films)
+  3 |    10.1 |    15.2 |   5.1 | HOOK_1 | Castle Films, News Parade (1942), Pearl Harbor damage @124s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor 7 Dec 1941 damage/smoke (Castle Films)
+  4 |    15.2 |    20.3 |   5.1 | HOOK_2 | Castle Films, News Parade (1942), Pearl Harbor damage @220s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor 7 Dec 1941 damage/smoke (Castle Films)
+  5 |    20.3 |    25.4 |   5.1 | HOOK_3 | Castle Films, News Parade (1942), Pearl Harbor damage @260s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor 7 Dec 1941 damage/smoke (Castle Films)
+  6 |    25.4 |    30.5 |   5.1 | HOOK_4 | Castle Films, News Parade (1942), Pearl Harbor damage @280s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor 7 Dec 1941 damage/smoke (Castle Films)
+  7 |    30.5 |    34.2 |   3.7 | H1_0 | United News: Franklin D. Roosevelt (1945) @405s | colourised (DDColor) + grade | moving, real footage | R | Congress in session (not verified as 8 Dec 1941)
+  8 |    34.2 |    37.5 |   3.3 | H1_1 | Universal Newsreel: Roosevelt Warns of Danger If Nazis Win War (31 Dec 1940) @45s | colourised (DDColor) + grade | moving, real footage | R | FDR at microphone, 1940 address
+  9 |    37.5 |    44.6 |   7.1 | H2_0 | FDR Library film (gov.fdr.214) @756s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | presidential ceremony and crowd, braces not visible
+ 10 |    44.6 |    47.2 |   2.5 | H3_0 | United News: Franklin D. Roosevelt (1945) @144s | colourised (DDColor) + grade | moving, real footage | R | FDR-era street / Navy flying boat at Oahu
+ 11 |    47.2 |    49.7 |   2.5 | H3_1 | US Navy, Hawaii film (US National Archives) @120s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | FDR-era street / Navy flying boat at Oahu
+ 12 |    49.7 |    54.7 |   5.0 | ch1 | - @0s | template card | graphic card | - | 
+ 13 |    54.7 |    59.9 |   5.2 | A1_0 | United News: Franklin D. Roosevelt (1945) @72s | colourised (DDColor) + grade | moving, real footage | R | Roosevelt-era family/porch/car films, not verified as Hyde Park 1882 or the polio summer
+ 14 |    59.9 |    64.6 |   4.7 | A1_1 | FDR Library: Warm Springs home movies @240s | colourised (DDColor) + grade | moving, real footage | R | Roosevelt-era family/porch/car films, not verified as Hyde Park 1882 or the polio summer
+ 15 |    64.6 |    68.7 |   4.2 | A1_2 | FDR Library: Hyde Park family film @56s | colourised (DDColor) + grade | moving, real footage | R | Roosevelt-era family/porch/car films, not verified as Hyde Park 1882 or the polio summer
+ 16 |    68.7 |    72.8 |   4.0 | A2_0 | United News: Franklin D. Roosevelt (1945) @156s | colourised (DDColor) + grade | moving, real footage | R | 1932 convention and election crowds
+ 17 |    72.8 |    76.3 |   3.5 | A2_1 | United News: Franklin D. Roosevelt (1945) @168s | colourised (DDColor) + grade | moving, real footage | R | 1932 convention and election crowds
+ 18 |    76.3 |    80.3 |   4.0 | A2_2 | United News: Franklin D. Roosevelt (1945) @180s | colourised (DDColor) + grade | moving, real footage | R | 1932 convention and election crowds
+ 19 |    80.3 |    83.9 |   3.6 | A3_0 | Universal Newsreel: Roosevelt Inaugurated (1933) @95s | colourised (DDColor) + grade | moving, real footage | S | 1933 inauguration and oath
+ 20 |    83.9 |    87.5 |   3.6 | OATH_0 | Universal Newsreel: Roosevelt Inaugurated (1933) @105s | colourised (DDColor) + grade | moving, real footage | S | 1933 inauguration and oath
+ 21 |    87.5 |    92.7 |   5.2 | OATH_1 | Universal Newsreel: Roosevelt Inaugurated (1933) @135s | colourised (DDColor) + grade | moving, real footage | S | 1933 inauguration and oath
+ 22 |    92.7 |    97.9 |   5.2 | OATH_2 | Universal Newsreel: Roosevelt Inaugurated (1933) @285s | colourised (DDColor) + grade | moving, real footage | S | 1933 inauguration and oath
+ 23 |    97.9 |   103.7 |   5.7 | OATH_3 | Universal Newsreel: Roosevelt Inaugurated (1933) @195s | colourised (DDColor) + grade | moving, real footage | S | 1933 inauguration and oath
+ 24 |   103.7 |   106.9 |   3.2 | A3b_0 | Universal Newsreel: Roosevelt Inaugurated (1933) @45s | colourised (DDColor) + grade | moving, real footage | G | aeroplane landing, generic 1933 news
+ 25 |   106.9 |   110.4 |   3.6 | A4_0 | Universal Newsreel: Roosevelt Landslide (1936) @195s | colourised (DDColor) + grade | moving, real footage | R | FDR at desk, 1936
+ 26 |   110.4 |   114.0 |   3.6 | A4_1 | Universal Newsreel: Roosevelt Landslide (1936) @165s | colourised (DDColor) + grade | moving, real footage | G | 1936 election-night street
+ 27 |   114.0 |   118.5 |   4.6 | A4_2 | FDR Library: Europe and total war @528s | colourised (DDColor) + grade | moving, real footage | R | 1940 draft lottery draw
+ 28 |   118.5 |   121.1 |   2.6 | A5_0 | OWI: The World at War (1942) @240s | colourised (DDColor) + grade | moving, real footage | R | wartime Europe, related
+ 29 |   121.1 |   124.1 |   3.0 | A5_1 | FDR Library: Europe and total war @100s | colourised (DDColor) + grade | moving, real footage | S | French surrender railcar and Germans in Paris, 1940
+ 30 |   124.1 |   126.7 |   2.6 | A5_2 | OWI: The World at War (1942) @280s | colourised (DDColor) + grade | moving, real footage | S | French surrender railcar and Germans in Paris, 1940
+ 31 |   126.7 |   128.8 |   2.1 | A5_3 | FDR Library: Europe and total war @150s | colourised (DDColor) + grade | moving, real footage | R | wartime Europe, related
+ 32 |   128.8 |   132.3 |   3.5 | A6_0 | Universal Newsreel: Roosevelt Warns of Danger If Nazis Win War (31 Dec 1940) @30s | colourised (DDColor) + grade | moving, real footage | S | FDR radio address 29 Dec 1940 (newsreel of the speech)
+ 33 |   132.3 |   136.1 |   3.8 | A6_1 | Universal Newsreel: Roosevelt Warns of Danger If Nazis Win War (31 Dec 1940) @60s | colourised (DDColor) + grade | moving, real footage | S | FDR radio address 29 Dec 1940 (newsreel of the speech)
+ 34 |   136.1 |   156.2 |  20.1 | ARSEN_0 | Universal Newsreel: Roosevelt Warns of Danger If Nazis Win War (31 Dec 1940) @142.4s | colourised (DDColor) + grade | moving, real footage | S | FDR radio address 29 Dec 1940 (newsreel of the speech)
+ 35 |   156.2 |   162.5 |   6.3 | ARSEN_1 | Universal Newsreel: Roosevelt Warns of Danger If Nazis Win War (31 Dec 1940) @120s | colourised (DDColor) + grade | moving, real footage | S | FDR radio address 29 Dec 1940 (newsreel of the speech)
+ 36 |   162.5 |   165.9 |   3.4 | A7_0 | Universal Newsreel: Lend-Lease Bill Passed (1941) @4s | colourised (DDColor) + grade | moving, real footage | S | Lend-Lease passing in Congress
+ 37 |   165.9 |   170.2 |   4.3 | A7_1 | Universal Newsreel: Lend-Lease Bill Passed (1941) @12s | colourised (DDColor) + grade | moving, real footage | S | Lend-Lease passing in Congress
+ 38 |   170.2 |   175.2 |   5.0 | ch2 | - @0s | template card | graphic card | - | 
+ 39 |   175.2 |   178.6 |   3.4 | B1_0 | US War Department: The Battle of China (1944) @455s | colourised (DDColor) + grade | moving, real footage | S | Japanese army in China (Battle of China)
+ 40 |   178.6 |   182.0 |   3.4 | B1_1 | US War Department: The Battle of China (1944) @430s | colourised (DDColor) + grade | moving, real footage | R | Japanese troops parade, related
+ 41 |   182.0 |   185.4 |   3.3 | B2_0 | Universal Newsreel: Bombing of USS Panay (1937) @40s | colourised (DDColor) + grade | moving, real footage | S | Panay bombing newsreel
+ 42 |   185.4 |   189.6 |   4.2 | B2_1 | Universal Newsreel: Bombing of USS Panay (1937) @64s | colourised (DDColor) + grade | moving, real footage | S | Panay bombing newsreel
+ 43 |   189.6 |   192.1 |   2.5 | B2_2 | Universal Newsreel: Bombing of USS Panay (1937) @280s | colourised (DDColor) + grade | moving, real footage | S | Panay bombing newsreel
+ 44 |   192.1 |   196.7 |   4.7 | B3_0 | US War Department: Know Your Enemy: Japan (1945) @780s | colourised (DDColor) + grade | moving, source-film map | R | map of Manchuria / oil tanks, related
+ 45 |   196.7 |   201.4 |   4.7 | B3_1 | US War Department: The Battle of China (1944) @490s | colourised (DDColor) + grade | moving, real footage | R | map of Manchuria / oil tanks, related
+ 46 |   201.4 |   206.0 |   4.7 | B4_0 | US War Department: Know Your Enemy: Japan (1945) @840s | colourised (DDColor) + grade | moving, real footage | R | Japanese leaders in conference, related
+ 47 |   206.0 |   212.5 |   6.4 | B4_1 | US War Department: The Battle of China (1944) @445s | colourised (DDColor) + grade | moving, real footage | R | Japanese leaders in conference, related
+ 48 |   212.5 |   218.9 |   6.4 | B5_0 | US War Department: Know Your Enemy: Japan (1945) @900s | colourised (DDColor) + grade | moving, source-film document page | S | Japanese plan document text (Know Your Enemy)
+ 49 |   218.9 |   225.9 |   7.0 | B5_1 | US War Department: The Battle of China (1944) @480s | colourised (DDColor) + grade | moving, real footage | G | Japanese navy launch and docks
+ 50 |   225.9 |   232.7 |   6.8 | B6_0 | OWI: The World at War (1942) @780s | colourised (DDColor) + grade | moving, real footage | R | FDR addressing the nation (1940s)
+ 51 |   232.7 |   235.8 |   3.1 | B7_0 | US War Department: Know Your Enemy: Japan (1945) @390s | colourised (DDColor) + grade | moving, real footage | R | Japanese officials at a ceremony
+ 52 |   235.8 |   243.6 |   7.8 | B7_1 | US War Department: Know Your Enemy: Japan (1945) @120s | colourised (DDColor) + grade | moving, real footage | G | Japanese rally crowd
+ 53 |   243.6 |   249.6 |   5.9 | B8_0 | US Navy, Hawaii film (US National Archives) @90s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | Navy flying boats at Oahu; Ward and radar post not shown
+ 54 |   249.6 |   255.5 |   5.9 | B8_1 | US Navy, Hawaii film (US National Archives) @120s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | Navy flying boats at Oahu; Ward and radar post not shown
+ 55 |   255.5 |   260.9 |   5.4 | B8_2 | US Navy, Hawaii film (US National Archives) @150s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | Navy flying boats at Oahu; Ward and radar post not shown
+ 56 |   260.9 |   265.9 |   5.0 | ch3 | - @0s | template card | graphic card | - | 
+ 57 |   265.9 |   270.6 |   4.7 | C1_0 | Castle Films, News Parade (1942), Pearl Harbor damage @60s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 58 |   270.6 |   275.4 |   4.7 | C1_1 | Castle Films, News Parade (1942), Pearl Harbor damage @72s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 59 |   275.4 |   283.0 |   7.6 | C2_0 | Castle Films, News Parade (1942), Pearl Harbor damage @208s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 60 |   283.0 |   289.7 |   6.7 | C2_1 | Castle Films, News Parade (1942), Pearl Harbor damage @104s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 61 |   289.7 |   295.8 |   6.1 | C3_0 | Castle Films, News Parade (1942), Pearl Harbor damage @124s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 62 |   295.8 |   311.2 |  15.4 | REGRET_0 | Universal Newsreel: Big News of 1941 (24 Dec 1941) @346s | colourised (DDColor) + grade | moving, real footage | R | Hawaii home-movie civilians on 7 Dec
+ 63 |   311.2 |   317.3 |   6.1 | C4_0 | Castle Films, News Parade (1942), Pearl Harbor damage @300s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 64 |   317.3 |   323.4 |   6.1 | C4_1 | Castle Films, News Parade (1942), Pearl Harbor damage @240s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 65 |   323.4 |   330.0 |   6.6 | C4_2 | US Navy, Hawaii film (US National Archives) @360s | native colour (denoise, sharpen, upscale only) | moving, real footage | S | Pearl Harbor attack damage
+ 66 |   330.0 |   335.5 |   5.5 | C5_0 | United News: Franklin D. Roosevelt (1945) @360s | colourised (DDColor) + grade | moving, real footage | S | White House exterior
+ 67 |   335.5 |   341.0 |   5.5 | C5_1 | FDR Library compilation (gov.fdr.19, Universal Newsreel items) @13.5s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 68 |   341.0 |   346.0 |   5.0 | C5_2 | United News: Franklin D. Roosevelt (1945) @270s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 69 |   346.0 |   352.0 |   6.1 | C6_0 | United News: Franklin D. Roosevelt (1945) @45s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 70 |   352.0 |   358.0 |   6.0 | C6_1 | Universal Newsreel: Lend-Lease Bill Passed (1941) @20s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 71 |   358.0 |   362.1 |   4.1 | C7_0 | United News: Franklin D. Roosevelt (1945) @372s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 72 |   362.1 |   366.3 |   4.1 | C7_1 | Universal Newsreel: Lend-Lease Bill Passed (1941) @13s | colourised (DDColor) + grade | moving, real footage | R | Washington/FDR related
+ 73 |   366.3 |   374.5 |   8.2 | WAR_0 | Universal Newsreel: Big News of 1941 (24 Dec 1941) @22s | colourised (DDColor) + grade | moving, real footage | S | Congress and FDR rostrum, 8 Dec 1941 newsreel
+ 74 |   374.5 |   385.8 |  11.3 | WAR_1 | Universal Newsreel: Big News of 1941 (24 Dec 1941) @30.5s | colourised (DDColor) + grade | moving, real footage | S | Congress and FDR rostrum, 8 Dec 1941 newsreel
+ 75 |   385.8 |   396.9 |  11.1 | WAR_2 | United News: Franklin D. Roosevelt (1945) @420s | colourised (DDColor) + grade | moving, real footage | R | FDR close-up speaking
+ 76 |   396.9 |   403.0 |   6.1 | C8_0 | United News: Franklin D. Roosevelt (1945) @255s | colourised (DDColor) + grade | moving, real footage | R | related
+ 77 |   403.0 |   408.5 |   5.5 | C8_1 | United News: Franklin D. Roosevelt (1945) @165s | colourised (DDColor) + grade | moving, real footage | R | related
+ 78 |   408.5 |   413.5 |   5.0 | ch4 | - @0s | template card | graphic card | - | 
+ 79 |   413.5 |   418.6 |   5.0 | D1_0 | FDR Library: Europe and total war @325s | colourised (DDColor) + grade | moving, real footage | R | related
+ 80 |   418.6 |   424.1 |   5.5 | D1_1 | OWI: The World at War (1942) @320s | colourised (DDColor) + grade | moving, real footage | R | related
+ 81 |   424.1 |   430.6 |   6.5 | D2_0 | Castle Films, News Parade (1942), Pearl Harbor damage @300s | colourised (DDColor) + grade | moving, real footage | S | Pearl Harbor attack damage
+ 82 |   430.6 |   438.3 |   7.7 | D3_0 | US Navy, Hawaii film (US National Archives) @200s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | related
+ 83 |   438.3 |   444.8 |   6.4 | D3_1 | United News: Franklin D. Roosevelt (1945) @225s | colourised (DDColor) + grade | moving, real footage | R | related
+ 84 |   444.8 |   452.7 |   7.9 | D4_0 | Castle Films, News Parade (1942), Pearl Harbor damage @330s | colourised (DDColor) + grade | moving, real footage | R | related
+ 85 |   452.7 |   460.7 |   7.9 | D4_1 | Castle Films, News Parade (1942), Pearl Harbor damage @345s | colourised (DDColor) + grade | moving, real footage | R | related
+ 86 |   460.7 |   464.5 |   3.9 | D5_0 | FDR Library / OWI: Japanese Relocation @275s | colourised (DDColor) + grade | moving, real footage | S | Japanese relocation (FDR Library/OWI film)
+ 87 |   464.5 |   468.4 |   3.9 | D5_1 | FDR Library / OWI: Japanese Relocation @170s | colourised (DDColor) + grade | moving, real footage | S | Japanese relocation (FDR Library/OWI film)
+ 88 |   468.4 |   472.2 |   3.9 | D5_2 | FDR Library / OWI: Japanese Relocation @240s | colourised (DDColor) + grade | moving, real footage | S | Japanese relocation (FDR Library/OWI film)
+ 89 |   472.2 |   476.1 |   3.9 | D5_3 | FDR Library / OWI: Japanese Relocation @300s | colourised (DDColor) + grade | moving, real footage | S | Japanese relocation (FDR Library/OWI film)
+ 90 |   476.1 |   479.7 |   3.6 | D6_0 | FDR Library: Doolittle raid film @224s | colourised (DDColor) + grade | moving, real footage | S | Doolittle raid / Midway dive bomber
+ 91 |   479.7 |   482.7 |   3.1 | D6_1 | FDR Library: Doolittle raid film @258s | colourised (DDColor) + grade | moving, real footage | S | Doolittle raid / Midway dive bomber
+ 92 |   482.7 |   486.5 |   3.8 | D6_2 | US Navy: The Battle of Midway (US National Archives) @504s | native colour (denoise, sharpen, upscale only) | moving, real footage | R | Midway burning oil tank (Japanese raid)
+ 93 |   486.5 |   489.8 |   3.3 | D6_3 | US Navy: The Battle of Midway (US National Archives) @672s | native colour (denoise, sharpen, upscale only) | moving, real footage | S | Doolittle raid / Midway dive bomber
+ 94 |   489.8 |   492.9 |   3.1 | D7_0 | United News: Franklin D. Roosevelt (1945) @240s | colourised (DDColor) + grade | moving, real footage | S | FDR with Churchill, Stalin (Tehran/Yalta era)
+ 95 |   492.9 |   496.0 |   3.1 | D7_1 | United News: Franklin D. Roosevelt (1945) @312s | colourised (DDColor) + grade | moving, real footage | S | FDR with Churchill, Stalin (Tehran/Yalta era)
+ 96 |   496.0 |   499.1 |   3.1 | D7_2 | United News: Franklin D. Roosevelt (1945) @384s | colourised (DDColor) + grade | moving, real footage | S | FDR with Churchill, Stalin (Tehran/Yalta era)
+ 97 |   499.1 |   503.4 |   4.2 | D8_0 | FDR Library: Warm Springs home movies @420s | colourised (DDColor) + grade | moving, real footage | R | Warm Springs / funeral, related
+ 98 |   503.4 |   506.6 |   3.2 | D8_1 | United News: Franklin D. Roosevelt (1945) @36s | colourised (DDColor) + grade | moving, real footage | R | Warm Springs / funeral, related
+ 99 |   506.6 |   510.8 |   4.2 | D8_2 | United News: Funeral of President Roosevelt (US National Archives) @120s | colourised (DDColor) + grade | moving, real footage | R | Warm Springs / funeral, related
+100 |   510.8 |   514.8 |   4.0 | D9_0 | United News: Funeral of President Roosevelt (US National Archives) @288s | colourised (DDColor) + grade | moving, real footage | R | Warm Springs / funeral, related
+101 |   514.8 |   518.3 |   3.5 | D9_1 | United News: Funeral of President Roosevelt (US National Archives) @330s | colourised (DDColor) + grade | moving, real footage | R | Warm Springs / funeral, related
+102 |   518.3 |   523.3 |   5.0 | close1 | - @0s | template card | graphic card | - | 
+103 |   523.3 |   528.3 |   5.0 | refs | - @0s | template card | graphic card | - | 
+
+TOTAL 528.3 s (file 528.3 s)
+By type (s): graphic card: 35.0 (6.6%); moving, real footage: 482.2 (91.3%); moving, source-film map: 4.7 (0.9%); moving, source-film document page: 6.4 (1.2%)
+By treatment (s): template card: 35.0; colourised (DDColor): 445.0; native colour: 48.3
+By strict-match (s): -: 35.0 (7%); G: 21.6 (4%); R: 241.1 (46%); S: 230.6 (44%)
+
+COLOUR HONESTY: shots marked 'colourised (DDColor)' are black-and-white film colourised by computer; colours are approximate. Native colour originals: H2_0, H3_1, B8_0-2, C4_2, D3_0, D6_2, D6_3. Some colourised shots remain pale/low-chroma (see NOTES).
+
+V5 CHANGE: shot 3 (HOOK_1, 10.1-15.2 s) is now the better-coloured cut of the capsized hull at source @124s (same Castle Films reel; replaces the near-grey @180s cut). The same cut (C3_0) is shown again at 4:50-4:56 (shot 61) in chapter 3 - a deliberate reuse, listed here. All other rows, timings and totals are unchanged from v4.

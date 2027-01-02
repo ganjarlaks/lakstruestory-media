@@ -1,0 +1,8 @@
+FDR LONG v5 - NOTES (2 Jan 2027). Built from v4 blocks; only the HOOK block re-rendered, full re-encode (2-pass), narration/mix unchanged.
+FILE: fdr_long_v5_1080p.mp4 1920x1080 30fps, 528.3 s. Loudness -16.1 LUFS, true peak -4.8 dBFS. Decode errors 0. Black only at the 5 template cards (4.8 s chapter cards / end card), same as v4.
+CHANGES vs v4:
+1. Thumbnail: no web portrait. thumbnail.jpg = colourised frame from the long itself (ARSEN_0, ~2:34, Universal Newsreel "Roosevelt Warns of Danger", 1940), template text unchanged.
+2. Hook 0:10-0:15: near-grey capsized hull replaced by the better-coloured cut of the same Castle Films reel (source @124s). It is the same cut used at 4:50 in chapter 3 (deliberate reuse, noted in SHOT_LEDGER).
+3. DESCRIPTION: removed National Defense Week, Kaneohe, "Navy film on 7 December", "White House and allied leaders" (none in ledger); FDR Library list now matches ledger.
+4. RIGHTS_LOG: per-source seconds now computed from SHOT_LEDGER; key-clip times corrected (6:06-6:37, regret line 4:56-5:11); address audio listed in Shorts A and C only; Photos row rewritten.
+Unchanged imperfections from v4 list still apply (pale colourisation in places, B4_0 grey start, reuse of Lend-Lease trio). Not uploaded.
