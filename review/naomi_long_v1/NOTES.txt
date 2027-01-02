@@ -6,7 +6,7 @@ v5 CHANGES (only these; per block in SHOT_LEDGER.txt):
  3 Unnamed older chat-show woman removed from the three wide shots: 0:55.6 (A3 third shot now starts IN 167.45), 3:49.5-3:50.9 (gone with the C2 rebuild, the old IN 394.88 shot ran into it), 4:18.73-4:18.97 (C6 third shot now starts IN 400.3). Frames at those times checked at full size (review/naomi_long_v1/qa_v5/).
  4 RIGHTS_LOG.txt corrected from 'long v2' to v5 figures. DESCRIPTION: match percentages and photo sentence updated. Thumbnail NOT changed (owner decides).
  Candidate smiling/smirking passages found while choosing replacements (IN 354.4-354.9, 361.5-362.0, 1245.6-1246.0) were not used.
-HONEST MATCH FIGURES v5: strict 164.4 s = 34.0 %; same subject 255.9 s = 52.9 % (A5 now counted with the testimony lines); related illustration 174.6 s = 36.1 %; moving 430.5 s = 89.0 %; stills 0 %; graphics 17.9 s = 3.7 %; cards 35.0 s = 7.2 %.
+HONEST MATCH FIGURES v5: strict 164.4 s = 34.0 %; same subject 255.9 s = 52.9 % (this INCLUDES the strict 34 %; A5 now counted with the testimony lines); related illustration 174.6 s = 36.1 %; moving 430.5 s = 89.0 %; stills 0 %; graphics 17.9 s = 3.7 %; cards 35.0 s = 7.2 %.
 
 ----- v4 NOTES (kept for history) -----
 NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V4 (2 Jan 2027, after producer QA review/naomi_qa_v3/QA.md, commit 335ffda). Not uploaded, not scheduled.
