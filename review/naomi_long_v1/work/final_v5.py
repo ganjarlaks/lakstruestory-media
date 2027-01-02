@@ -14,7 +14,7 @@ def base(a=False):
     if a: c+=['-i','mix_final.wav']
     return c+['-filter_complex',';'.join(fc),'-map','[o]']
 V=['-c:v','libx264','-preset','medium','-b:v','1250k','-maxrate','2500k','-bufsize','5000k','-g','60','-bf','2','-pix_fmt','yuv420p','-r','30','-threads','2','-x264-params','keyint=60']
-if not os.path.exists('pl4-0.log'): subprocess.run(base()+V+['-pass','1','-passlogfile','pl4','-an','-f','null','/dev/null'],check=True)
-c=base(True)+['-map',f'{len(files)}:a']+V+['-pass','2','-passlogfile','pl4','-c:a','aac','-b:a','192k','-ar','48000','-ac','2','-movflags','+faststart','-t',f'{T:.3f}','naomi_long_v4_1080p.mp4']
+if not os.path.exists('pl5-0.log'): subprocess.run(base()+V+['-pass','1','-passlogfile','pl5','-an','-f','null','/dev/null'],check=True)
+c=base(True)+['-map',f'{len(files)}:a']+V+['-pass','2','-passlogfile','pl5','-c:a','aac','-b:a','192k','-ar','48000','-ac','2','-movflags','+faststart','-t',f'{T:.3f}','naomi_long_v5_1080p.mp4']
 subprocess.run(c,check=True)
 print('DONE',T)

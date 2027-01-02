@@ -172,7 +172,7 @@ def build(name,hook,parts,out):
                 caps.append((s_['t0']+st[c[0]],s_['t0']+en[c[-1]]+0.12,' '.join(tw[q] for q in c))); c=[]
     caps=[list(c) for c in caps]
     for j in range(len(caps)-1):
-        if caps[j+1][0]-caps[j][1]<0.45: caps[j][1]=caps[j+1][0]
+        caps[j][1]=caps[j+1][0]  # v6: hold the previous caption through every pause (band never empty)
     if caps: caps[-1][1]=max(caps[-1][1],card_t-0.04)  # v3: hold last caption to the closing card
     write_ass(caps,f'sk/sh/{name}.ass'); json.dump([[round(a,3),round(b,3),c] for a,b,c in caps],open(f'sk/sh/{name}_caps.json','w'))
     FNT=FD+'Poppins-Medium.ttf'
@@ -214,8 +214,8 @@ if __name__=='__main__':
     PLANS={
      'A':(H('H1',0,('H1',0),('H1',1)),[S('H2',0,('H2',0),('H2',1)),S('H3',0,('H3',0),('H3',1),('H3',2))]),
      'B':(H('C3',0,('C3',0),('C3',1)),[S('C4',0,('C4',0),('C4',1)),S('C5',0,('C5',0),('C5',1)),S('C8',1,('C8',0),('C8',1))]),
-     'C':(H('C8',0,('C8',0),('C8',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The documentary says the rebels earned as much as 400 million dollars from diamonds.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
+     'C':(H('C8',0,('C8',0),('C8s',1)),[S('B3',0,('B3',0),('B3',1)),dict(real=('RUFW',0.0,9.0),text="The documentary says the rebels earned as much as 400 million dollars from diamonds.",shots=[(('blur','CK_RUF_0',0.4),1)])]),
      'D':(H('D4',0,('D4',1)),[dict(key='D7',i=0,shots=[(TAY,2),(('blur','D8_0',0.0),1)]),S('D10',0,('D10s',0),('D10s',1))]),
     }
     for w in sys.argv[1:]:
-        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v5_1080x1920.mp4')
+        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v6_1080x1920.mp4')

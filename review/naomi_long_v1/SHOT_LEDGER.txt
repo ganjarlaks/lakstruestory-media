@@ -1,25 +1,20 @@
-SHOT LEDGER v4 (2 Jan 2027). Times are block starts in the final film (block = one narration line; shot weights in brackets, (source, start s in source, share)).
-Sources: IN = INA chat-show interview (Naomi only), JM/JMZ = Journeyman report (JMZ = zoomed crop, removes the UNAMSIL lower third), JMC = Journeyman original-audio clip, CF = Cry Freetown, TH = Taylor at The Hague (window limited to source 10.0-15.9 s so the CIA-seal graphic of the host shots never appears), V10 = EuropeAid 2004 film, PH = owner photo, G_ = graphic cards.
+SHOT LEDGER v5 (2 Jan 2027). Times are block starts in the final film (block = one narration line; shot weights in brackets, (source, start s in source, share)).
+Sources: IN = INA chat-show interview (Naomi only), JM/JMZ = Journeyman report (JMZ = zoomed crop, removes the UNAMSIL lower third), JMC = Journeyman original-audio clip, CF = Cry Freetown, TH = Taylor at The Hague (window limited to source 10.0-15.9 s so the CIA-seal graphic of the host shots never appears), V10 = EuropeAid 2004 film, G_ = graphic cards. PH (owner photo) is no longer used anywhere in the film.
 
-v4 changes to the v3 ledger (shots only; block start times and lengths are identical to v3):
- H1  IN 355.3/359.0 -> IN 356.6 (share 0.6) + IN 856.3 (0.4)      (smile/smirk replaced by serious speaking frames)
- H2  IN 375.3 -> IN 1234.5                                        (pursed-lip smirk and sideways glance under "She was not accused of anything")
- H4  IN 379.17 -> IN 844.0                                        (smirk/smile replaced)
- A4  IN 170.93 share 0.5 -> 0.3 (G_PRET 0.5 -> 0.7)               (pursed-lip smirk at the end of the shot trimmed; dateline card now about 3.9 s)
- A5  IN 107.5 -> IN 1238.3                                        (broad smile under "describe what happened ... under oath" replaced)
- B8  TH 10.3 share 0.6 -> TH 10.1 share 0.5 (JM 0.4 -> 0.5)       (CIA-seal host shot at 3:18 no longer appears)
- C5  second shot IN 522.3 -> IN 392.0                             (last 1.5 s pursed-lip sideways glance replaced)
- C6  IN 1275.3 (0.65) -> IN 1275.3 (0.33) + IN 400.0 (0.32)      (laugh / eye-roll at 4:20-4:22.5 replaced by a serious profile shot)
- C7  second shot IN 610.3 -> IN 356.6                             (smirk / smile at the start of the shot replaced)
- D1  TH 13.6 -> TH 12.0                                           (CIA-seal host shot at 4:50 no longer appears)
- D6  IN share 0.5 -> 0.4                                          (eyes-up glance in the last 0.5 s trimmed)
- Refs card: 20 lines (Kimberley Process official website added).
+v5 changes to the v4 ledger (producer QA review/naomi_qa_v4/QA.md; shots only; block start times and lengths are identical to v4, narration and audio untouched):
+ A3  third shot IN 167.3 -> IN 167.45 (share 0.33)                 (0.17 s wide studio shot with an unnamed older woman at 0:55.6 removed)
+ A5  PH1 photo (share 0.7) -> IN 1271.4 (0.7)                      (broad-smile owner photo under 'describe what happened ... under oath, in a courtroom' 1:05.5-1:09.2 replaced by serious speaking footage of the INA interview, 3.85 s, no re-voicing; source 1271.4-1275.25)
+ C1  PH2 photo + IN 389.3 -> IN 336.0 (0.30) + IN 1315.6 (0.19) + IN 389.3 (0.51)   (smiling photo under the Mandela dinner line replaced by serious footage)
+ C2  PH1 photo + IN 394.88 -> IN 756.0 (0.36) + IN 406.5 (0.26) + IN 1284.0 (0.38)  (smiling photo replaced; the old second shot IN 394.88 ran into a 1.4 s wide shot with the unnamed older woman at 3:49.5-3:50.9 under the guest-list line naming Mia Farrow, so it is gone)
+ C6  third shot IN 400.0 -> IN 400.3 (0.32)                       (first 0.23 s of the shot was a wide shot with the unnamed older woman at 4:18.73-4:18.97 under the Carole White line)
+ Every replacement shot was checked at full size frame by frame (10 fps at the cuts): Naomi only, speaking, no smile or smirk, no wide shot, no host. Note: the INA source has a few unavoidable smiling passages; none is used under a testimony, court or victim line.
+ A5 is now counted under the testimony lines in the figures below (it used to count about 1.6 s of INA as strict match; that strict figure is now 1.6 s lower).
 
-HONEST MATCH FIGURES (same rule as the producer QA: INA footage under the testimony and trial lines C1-C8 and D3-D6 is a 1990s chat show that is unrelated to the events, so it is not counted as strict):
- strict narration-exact footage: 166.0 s = 34.3 % (INA under career/opening lines H1-H4, A1-A5, Cry Freetown, Journeyman incl. McKinley clip, Taylor at The Hague)
- same subject (Naomi, counting the chat-show footage under testimony lines, 76.3 s): 242.3 s = 50.1 %
+HONEST MATCH FIGURES v5 (same rule as the producer QA: INA footage under the testimony and trial lines A5, C1-C8, D3-D6 is a 1990s chat show that is unrelated to the events, so it is not counted as strict):
+ strict narration-exact footage: 164.4 s = 34.0 % (INA under career/opening lines H1-H4, A1-A4, Cry Freetown, Journeyman incl. McKinley clip, Taylor at The Hague)
+ same subject (Naomi, counting the chat-show footage under testimony lines, 91.5 s): 255.9 s = 52.9 %
  related / illustration (EuropeAid V10 pictures 91.6 s + 83.0 s in original-audio clips): 174.6 s = 36.1 %
- moving footage 416.9 s = 86.2 %, photo stills 13.6 s = 2.8 %, graphics 17.9 s = 3.7 %, cards 35.0 s = 7.2 %. Total 483.47 s.
+ moving footage 430.5 s = 89.0 %, photo stills 0.0 s = 0.0 % (v4: 13.6 s = 2.8 %), graphics 17.9 s = 3.7 %, cards 35.0 s = 7.2 %. Total 483.47 s.
 
     0.0 card open d=5.0
     5.0 nar  H1 d=6.7: [('IN', 356.6, 0.6), ('IN', 856.3, 0.4)]
@@ -29,9 +24,9 @@ HONEST MATCH FIGURES (same rule as the producer QA: INA footage under the testim
    30.6 card ch1 d=5.0
    35.6 nar  A1 d=5.1: [('IN', 56.3, 1)]
    40.7 nar  A2 d=9.0: [('IN', 102.3, 0.5), ('IN', 142.3, 0.5)]
-   49.7 nar  A3 d=8.9: [('IN', 147.5, 0.34), ('IN', 151.21, 0.33), ('IN', 167.3, 0.33)]
+   49.7 nar  A3 d=8.9: [('IN', 147.5, 0.34), ('IN', 151.21, 0.33), ('IN', 167.45, 0.33)]
    58.6 nar  A4 d=5.3: [('IN', 170.93, 0.3), ('G_PRET', 0, 0.7)]
-   63.9 nar  A5 d=5.3: [('IN', 1238.3, 0.3), ('PH1', 0, 0.7)]
+   63.9 nar  A5 d=5.3: [('IN', 1238.3, 0.3), ('IN', 1271.4, 0.7)]
    69.2 card ch2 d=5.0
    74.2 nar  B1 d=5.6: [('JM', 290, 0.5), ('JM', 325, 0.5)]
    79.8 nar  B2 d=8.7: [('CF', 390, 0.34), ('CF', 420, 0.33), ('JM', 300, 0.33)]
@@ -45,12 +40,12 @@ HONEST MATCH FIGURES (same rule as the producer QA: INA footage under the testim
   192.3 nar  B8 d=10.9: [('TH', 10.1, 0.5), ('JM', 335, 0.5)]
   203.2 nar  B9 d=4.9: [('CF', 1200, 0.5), ('CF', 1170, 0.5)]
   208.0 card ch3 d=5.0
-  213.0 nar  C1 d=9.8: [('PH2', 0, 0.5), ('IN', 389.3, 0.5)]
-  222.8 nar  C2 d=8.3: [('PH1', 0, 0.6), ('IN', 394.88, 0.4)]
+  213.0 nar  C1 d=9.8: [('IN', 336.0, 0.3), ('IN', 1315.6, 0.19), ('IN', 389.3, 0.51)]
+  222.8 nar  C2 d=8.3: [('IN', 756.0, 0.36), ('IN', 406.5, 0.26), ('IN', 1284.0, 0.38)]
   231.1 nar  C3 d=8.6: [('IN', 339.2, 0.5), ('IN', 762.2, 0.5)]
   239.7 nar  C4 d=4.5: [('IN', 766.9, 0.5), ('IN', 343.9, 0.5)]
   244.2 nar  C5 d=6.0: [('IN', 1299.5, 0.5), ('IN', 392.0, 0.5)]
-  250.1 nar  C6 d=12.8: [('G_TEST', 0, 0.35), ('IN', 1275.3, 0.33), ('IN', 400.0, 0.32)]
+  250.1 nar  C6 d=12.8: [('G_TEST', 0, 0.35), ('IN', 1275.3, 0.33), ('IN', 400.3, 0.32)]
   262.9 nar  C7 d=6.6: [('IN', 546.67, 0.5), ('IN', 356.6, 0.5)]
   269.5 nar  C8 d=4.5: [('IN', 1235.0, 0.5), ('IN', 1237.6, 0.5)]
   274.0 card ch4 d=5.0
@@ -73,3 +68,27 @@ HONEST MATCH FIGURES (same rule as the producer QA: INA footage under the testim
   457.2 clip CK_MOH d=16.3: [('V10', 80.9, 1)]
   473.5 card close1 d=5.0
   478.5 card refs d=5.0
+
+----- v4 ledger header (kept for history) -----
+Sources: IN = INA chat-show interview (Naomi only), JM/JMZ = Journeyman report (JMZ = zoomed crop, removes the UNAMSIL lower third), JMC = Journeyman original-audio clip, CF = Cry Freetown, TH = Taylor at The Hague (window limited to source 10.0-15.9 s so the CIA-seal graphic of the host shots never appears), V10 = EuropeAid 2004 film, PH = owner photo, G_ = graphic cards.
+
+v4 changes to the v3 ledger (shots only; block start times and lengths are identical to v3):
+ H1  IN 355.3/359.0 -> IN 356.6 (share 0.6) + IN 856.3 (0.4)      (smile/smirk replaced by serious speaking frames)
+ H2  IN 375.3 -> IN 1234.5                                        (pursed-lip smirk and sideways glance under "She was not accused of anything")
+ H4  IN 379.17 -> IN 844.0                                        (smirk/smile replaced)
+ A4  IN 170.93 share 0.5 -> 0.3 (G_PRET 0.5 -> 0.7)               (pursed-lip smirk at the end of the shot trimmed; dateline card now about 3.9 s)
+ A5  IN 107.5 -> IN 1238.3                                        (broad smile under "describe what happened ... under oath" replaced)
+ B8  TH 10.3 share 0.6 -> TH 10.1 share 0.5 (JM 0.4 -> 0.5)       (CIA-seal host shot at 3:18 no longer appears)
+ C5  second shot IN 522.3 -> IN 392.0                             (last 1.5 s pursed-lip sideways glance replaced)
+ C6  IN 1275.3 (0.65) -> IN 1275.3 (0.33) + IN 400.0 (0.32)      (laugh / eye-roll at 4:20-4:22.5 replaced by a serious profile shot)
+ C7  second shot IN 610.3 -> IN 356.6                             (smirk / smile at the start of the shot replaced)
+ D1  TH 13.6 -> TH 12.0                                           (CIA-seal host shot at 4:50 no longer appears)
+ D6  IN share 0.5 -> 0.4                                          (eyes-up glance in the last 0.5 s trimmed)
+ Refs card: 20 lines (Kimberley Process official website added).
+
+HONEST MATCH FIGURES v4 (same rule as the producer QA: INA footage under the testimony and trial lines C1-C8 and D3-D6 is a 1990s chat show that is unrelated to the events, so it is not counted as strict):
+ strict narration-exact footage: 166.0 s = 34.3 % (INA under career/opening lines H1-H4, A1-A5, Cry Freetown, Journeyman incl. McKinley clip, Taylor at The Hague)
+ same subject (Naomi, counting the chat-show footage under testimony lines, 76.3 s): 242.3 s = 50.1 %
+ related / illustration (EuropeAid V10 pictures 91.6 s + 83.0 s in original-audio clips): 174.6 s = 36.1 %
+ moving footage 416.9 s = 86.2 %, photo stills 13.6 s = 2.8 %, graphics 17.9 s = 3.7 %, cards 35.0 s = 7.2 %. Total 483.47 s.
+
