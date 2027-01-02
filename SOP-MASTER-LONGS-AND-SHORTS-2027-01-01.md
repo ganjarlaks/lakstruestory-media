@@ -4,7 +4,7 @@ This file is the single reference every builder, researcher and QA agent reads f
 
 ## 1. Footage mix (owner 1 Jan 2027, 17:02 and 17:08)
 - Mix (changed by the owner on 2 Jan 2027 09:58 JKT, replaces 80/15/5): real moving footage at least 60% of the runtime (strict matches first, then related moving B-roll).
-- Still images (photos and document stills, reported separately): at most 15%.
+- Still images (photos and document stills, reported separately): up to 30%.
 - Motion graphics: up to 10%, used as illustrations, timelines and specific explanations only.
 - If moving footage cannot reach the mix, stop and report the shortfall with numbers; never pad with graphics. Report honestly: real moving %, photo-still seconds, document-still seconds, graphic seconds, true source count.
 - Stills are used before graphics when footage runs short; graphics only where nothing real exists to show the sentence.
