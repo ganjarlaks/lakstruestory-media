@@ -66,6 +66,17 @@ def wrap(d,text,f,mw):
         else: lines.append(c); c=w
     lines.append(c); return lines
 KEYS=set()
+
+def ass_write(caps,path):
+    # CAPTION STANDARD (owner 2 Jan 10:03): lowercase/sentence case as narrated, all white, black outline, Poppins Bold,
+    # ONE fixed position (top of first line at MarginV 1380 = same numbers as approved St Helens v5), max 2 lines, grow downward only.
+    f=ImageFont.truetype(FD+'Poppins-Bold.ttf',68); d=ImageDraw.Draw(Image.new('RGB',(10,10)))
+    def ts(t): return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
+    h="[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\nStyle: Default,Poppins,95.3,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,40,40,1380,1\n\n[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n"
+    for a,b,ch in caps:
+        lines=wrap(d,ch,f,960); assert len(lines)<=2,ch
+        h+=f"Dialogue: 0,{ts(a)},{ts(b)},Default,,0,0,0,,{(chr(92)+'N').join(lines)}\n"
+    open(path,'w').write(h)
 def caption_png(text,out):
     im=Image.new('RGBA',(1080,300),(0,0,0,0)); d=ImageDraw.Draw(im); f=pf('Poppins-Bold.ttf',58)
     lines=wrap(d,text,f,900); y=150-len(lines)*35
@@ -116,7 +127,10 @@ def shotchain(i,sh,al):
         g0=sh[2] if len(sh)>2 else 0.0
         return ['-ss',f'{g0:.3f}','-t',f'{al+0.05:.3f}','-i',f'gfx/{sh[1]}.mp4'],f"[{i}:v]{bf},tpad=stop_mode=clone:stop_duration=3,trim=duration={al:.3f},setpts=PTS-STARTPTS[s{i}]"
 def build(name,hook,parts,out):
-    segs=[]; hx,htxt=sent(hook['key'],hook['i']); g=TV-lufs(hx); hx=fade(hx*10**(g/20),0.01,0.06); hd=len(hx)/SR; segs.append(dict(t0=0.0,d=hd+GAP,shots=hook['shots'],audio=hx,cap=htxt,sd=hd)); t=hd+GAP
+    segs=[]; hx,htxt=sent(hook['key'],hook['i']); g=TV-lufs(hx); hx=fade(hx*10**(g/20),0.01,0.06); hd=len(hx)/SR; hs_=hook['shots']
+    if hook.get('keyclip'):
+        kk,dk=hook['keyclip']; rest=hd+GAP-dk; sw=sum(w for _,w in hs_); hs_=[(('blur',kk,0.0),dk)]+[(sh,w*rest/sw) for sh,w in hs_]
+    segs.append(dict(t0=0.0,d=hd+GAP,shots=hs_,audio=hx,cap=htxt,sd=hd)); t=hd+GAP
     for p in parts:
         if 'real' in p:
             rk,rs,rd=p['real']; x=load(SRC[rk]['p'],rs,rd); gg=TV-lufs(x); x=fade(x*10**(gg/20),0.02,0.08); d=len(x)/SR
@@ -159,9 +173,8 @@ def build(name,hook,parts,out):
     for j in range(len(caps)-1):
         if caps[j+1][0]-caps[j][1]<0.8: caps[j][1]=caps[j+1][0]
     if caps and card_t-caps[-1][1]<0.8: caps[-1][1]=card_t
-    for j,(a,b,ch) in enumerate(caps):
-        p=f'sk/sh/{name}_cap{j}.png'; caption_png(ch,p); ins+=['-i',p]
-        fc.append(f"[{prev}][{n}:v]overlay=0:1370:enable='between(t,{a:.3f},{b:.3f})'[c{j}]"); prev=f'c{j}'; n+=1
+    ass_write(caps,f'sk/sh/{name}.ass')
+    fc.append(f"[{prev}]subtitles=sk/sh/{name}.ass:fontsdir={FD}[capd]"); prev='capd'
     FNT=FD+'Poppins-Medium.ttf'
     for j,(a,b,lb) in enumerate(slab):
         fn=f'sk/sh/{name}_lab{j}.txt'; open(fn,'w').write(lb)
@@ -199,7 +212,7 @@ if __name__=='__main__':
     def S(key,i,b=None): return dict(key=key,i=i,shots=bl(b or key))
     H=lambda key,i,b=None: dict(src=None,key=key,i=i,shots=bl(b or key))
     PLANS={
-     'A':(H('H2',0),[S('D5',0),S('D4',0)]),
+     'A':(dict(H('H2',0),keyclip=('KEYA_0',2.3)),[S('D5',0),S('D4',0)]),
      'B':(H('B6',0),[S('B7',0),S('B8',0),S('C1',0),S('C1',1)]),
      'C':(H('CL',0,'H2'),[S('CL',1,'D1b'),S('D11',0,'D10')]),
      'D':(dict(src=None,key='D13',i=0,shots=[(('blur','D13_0',0.0),.7),(('blur','D13_1',0.0),.3)]),[S('D14',0),S('D14',1)]),
@@ -209,4 +222,4 @@ if __name__=='__main__':
              'C':{'nine-sixteenths','eight','years','second','supreme','declined','gone'},
              'D':{'ten','percent','blame','apologized','accident','oprah','regretted'}}
     for w in sys.argv[1:]:
-        KEYS.clear(); KEYS.update(KEYSETS[w]); hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/janet_SHORT_{w}_v2_1080x1920.mp4')
+        KEYS.clear(); KEYS.update(KEYSETS[w]); hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/janet_SHORT_{w}_v4_1080x1920.mp4')

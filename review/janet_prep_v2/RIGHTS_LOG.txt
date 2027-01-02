@@ -1,0 +1,12 @@
+RIGHTS LOG - Janet Jackson : Super Bowl Controversy (long v5 and Shorts v4), 2 Jan 2027. Claim risk is our own assessment, not legal advice.
+Item | Owner (as identified) | Use in film | Claim risk | Action
+KEY CLIP: Super Bowl XXXVIII halftime show, CBS broadcast, finale "Rock Your Body" (Internet Archive item janet-jackson-super-bowl-xxxviii-halftime-show-2004-full-hd-60fps-1080-p, a fan re-upload, 720p; source time 669.99-672.74 s, plus a 2.6 s wide cut-away 673.40-676.0 s) | CBS / Viacom (broadcaster), NFL, MTV (producer of the show); performers' rights | long v5: block B5 (long 171.5-184 s): 2.7 s key clip (about 2.05 s lead-in, 0.67 s blurred), picture only, narration over; Short A: first 2.3 s (1.6 s lead-in, 0.7 s blurred), picture only | HIGH (Content ID claim likely; CBS/NFL/MTV actively claim this footage). Age-restriction risk handled by blurring the frames where the exposure is visible (source 672.00-672.74 s; 20 frames in the long) | short credited excerpt used for commentary and criticism; keep private first, read Copyright results; fallback if claimed or age-restricted: replace the clip by the wide stage shot (already in the film) and keep the narration
+Super Bowl XXXVIII halftime show, other excerpts (same fan upload; about 60 s before the finale, CBS eye bug delogo'd) | CBS / NFL | long and Shorts B, C | HIGH (same claim family) | short credited excerpts; remove on claim
+ARTE documentary on the 2004 controversy (archive.org item janet-jacksons-nipplegate-die-geschichte-eines-skandals-hd-arte) | ARTE / producers; embeds clips from ET/ABC, Fox News, CNN, CBS | about 80 s picture only | HIGH | short excerpts; remove on claim
+"Hey Hey It's Saturday" 1995 interview (archive.org) | Australian broadcaster (Nine Network / production) | picture and one short clip | MEDIUM | remove on claim
+"The Rhythm Nation Compilation" (archive.org) | Janet Jackson / A&M, Universal | music-video excerpts, picture only | MEDIUM-HIGH | short excerpts; remove on claim
+Janet Jackson "Damita Jo" era clips (archive.org) | Virgin / label, broadcasters | short excerpts | MEDIUM | remove on claim
+C-SPAN hearings and court-argument recordings (Internet Archive org.c-span.*) | C-SPAN (published CC0 on the Internet Archive) | hearing footage, court audio and caption cards | LOW | credited
+Photos | none used (no web photos) | n/a | n/a | none
+Music: Chris Zabriskie, "There's a Special Place for Some People" | Chris Zabriskie | music bed | LOW (CC BY 4.0 credited) | credited
+Narration | AI voice clone (Fraser) | narration | n/a | disclosed
