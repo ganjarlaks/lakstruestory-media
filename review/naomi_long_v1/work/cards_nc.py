@@ -22,6 +22,7 @@ L=['INA: Naomi Campbell interview on French television (Thierry Ardisson)',
 'The Irish Times: Ex-charity head cleared of diamond charge (16 Jun 2011)',
 'NZ Herald: The testimonies of Campbell, White and Farrow',
 'London Review of Books: Dirty-looking stones (Aug 2010)',
+'Kimberley Process: official website (kimberleyprocess.com)',
 'Wikipedia: Sierra Leone Civil War; Charles Taylor; Kimberley Process; Naomi Campbell']
 refs('cards/refs.png',L,[],nsize=22)
 # graphic cards (dateline / testimony / verdict), same palette as templates

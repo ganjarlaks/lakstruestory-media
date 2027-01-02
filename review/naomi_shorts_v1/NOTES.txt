@@ -1,3 +1,7 @@
+Shorts v4 (2 Jan 2027, after producer QA v3). CURRENT FILES: A = naomi_SHORT_A_v4_1080x1920.mp4 (22.37 s), B = naomi_SHORT_B_v4_1080x1920.mp4 (23.07 s); C and D are unchanged and stay v3: naomi_SHORT_C_v3_1080x1920.mp4 (25.9 s), naomi_SHORT_D_v3_1080x1920.mp4 (27.1 s). Not uploaded, not scheduled.
+v4 changes: A 5.5-7.5 s ('She was not accused of anything') pursed-lip smirk replaced by a serious INA frame (IN 1234.5); A still opens on Naomi at frame 0. B second Naomi shot (15-17.5 s, pursed sideways glance) replaced by IN 392.0. All four Shorts re-checked at 0.5 s: no smile/smirk/eye-roll under testimony lines (C and D show Naomi only in the first 3-4 s, serious).
+Measured v4: A -16.2 LUFS, LRA 2.3, TP -4.8 dBFS; B -16.2 LUFS, LRA 2.1, TP -4.7 dBFS (limit -2.0). blackdetect: no black in A or B. Closing card 3.4 s in both. 9:16, 1080x1920, both <= 30 s.
+--- v3 notes ---
 Four Shorts v3 (2 Jan 2027, after producer QA v2): A 22.4 s, B 23.1 s, C 25.9 s, D 27.1 s. -16.1 to -16.2 LUFS, true peak -4.6 to -4.9 dBFS (limit -2.0). Not uploaded, not scheduled.
 v3 changes: D no black picture (mining footage under the sentence and appeal lines, last caption held to the closing card, Kimberley meeting shot removed); B and C use serious/neutral Naomi frames under the testimony lines (C still opens on Naomi on frame 0); V10 edge stripes cropped; Global Witness removed from the Facts lines.
 Correction to v2 NOTES: Naomi is on screen only in the first 3.5-4 s of C and D (A 0-8.5 s, B throughout). blackdetect: no black in A-D.

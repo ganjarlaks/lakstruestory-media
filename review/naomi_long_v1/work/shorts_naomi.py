@@ -218,4 +218,4 @@ if __name__=='__main__':
      'D':(H('D4',0,('D4',1)),[dict(key='D7',i=0,shots=[(TAY,2),(('blur','D8_0',0.0),1)]),S('D10',0,('D10s',0),('D10s',1))]),
     }
     for w in sys.argv[1:]:
-        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v3_1080x1920.mp4')
+        hook,parts=PLANS[w]; build(w,hook,parts,f'sk/sh/naomi_SHORT_{w}_v4_1080x1920.mp4')

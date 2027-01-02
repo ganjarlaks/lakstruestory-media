@@ -1,3 +1,19 @@
+NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V4 (2 Jan 2027, after producer QA review/naomi_qa_v3/QA.md, commit 335ffda). Not uploaded, not scheduled.
+File: naomi_long_v4_1080p.mp4, 1920x1080 30 fps H.264 2-pass 1250k + AAC, 483.47 s (8:03). Measured: -16.1 LUFS integrated, LRA 3.9, true peak -4.2 dBFS (same as v3). Narration, music bed, mix and length unchanged (mix_final.wav reused; nothing re-voiced).
+
+v4 CHANGES (only these; details per block in SHOT_LEDGER.txt):
+ 1 C6 (4:19-4:23, Carole White line): laugh/eye-roll frames replaced by serious speaking frames from the same INA interview (IN 1275.3 shortened, plus IN 400.0 profile shot). C5 last 1.5 s (pursed-lip glance) replaced (IN 392.0).
+ 2 Full re-scan of every Naomi piece of the long at 2 fps. Besides the QA items, also fixed: H1, H2 (Short A's 'not accused' shot), H4 (smirk/smile), A5 (broad smile under 'under oath'), C7 second half (smirk/smile), D6 end (eyes-up glance), A4 end (pursed-lip smirk; dateline card now longer). A1-A3 (laughing under career lines), A4 start (speaking with a smile, dinner set-up line) and C1-C4, C8, D3-D5 (serious) left as they are. Re-checked at 2 fps after the rebuild: no smile, smirk or eye-roll under testimony, court or victim lines.
+ 3 CIA graphic: the Taylor source window is now limited to 10.0-15.9 s (Taylor alone). B8 (3:18) and D1 (4:50) no longer show the host shot with the CIA seal; checked at 2 fps and at full size.
+ 4 DESCRIPTION: one sentence attributes the 400 million dollars figure to the 2004 EuropeAid film (1:53-2:12).
+ 5 Pretoria vs Cape Town: audio unchanged (Pretoria). DESCRIPTION now says AP (via the Washington Times, 6 Aug 2010) reported the dinner at Mandela's presidential mansion / guest villas at his presidential complex in Pretoria, while Al Jazeera's account of the testimony says Cape Town, and that the film follows AP. I re-read the AP text (Washington Times copy); I did not re-fetch Al Jazeera or the Daily Maverick in this round (Al Jazeera's wording is from the QA re-fetch).
+ 6 20th source: kimberleyprocess.com was fetched and read (initiative/forum to keep conflict diamonds out of legitimate trade; 60 participants representing 86 states, 99.8 % of global trade; UN-backed). It supports the film's Kimberley line (D11) and the Kimberley shots, so it is added as source 20 in DESCRIPTION and the refs card (20 lines, single centred column, no grey note, 5.0 s). The page itself does not detail the certificate mechanics, only links to the Certification Scheme.
+ 7 Scripts: work/shots.py, cards_nc.py, final_v4.py (assembler, 2-pass, output v4), build_video_t.py (block builder), ledger3.py. Superseded v3 mp4s removed from the working tree (in git history).
+
+HONEST MATCH FIGURES (same rule as the QA): strict narration-exact 166.0 s = 34.3 %; same subject 242.3 s = 50.1 % (includes 76.3 s of the 1990s chat show under testimony lines); related illustration 174.6 s = 36.1 %. Graphics 17.9 s = 3.7 % (limit 5 %). Description states this.
+Still open / unchanged: thumbnail.jpg is a smiling portrait of Naomi (owner photo, not footage under a testimony line), unchanged; closing-then-refs card order unchanged.
+
+----- v3 NOTES (kept for history) -----
 NAOMI CAMPBELL : THE BLOOD DIAMOND - LONG V3 (2 Jan 2027, after producer QA review/naomi_qa_v2/QA.md). Not uploaded, not scheduled.
 File: naomi_long_v3_1080p.mp4, 1920x1080 30 fps H.264 2-pass 1250k + AAC, 483.47 s (8:03). Loudness -16.1 LUFS, LRA 3.9, true peak -4.2 dBFS (same as v2). Narration, music bed, mix and length unchanged (mix_final.wav reused; no line re-voiced).
 Shorts: naomi_SHORT_{A,B,C,D}_v3_1080x1920.mp4, 22.4 / 23.1 / 25.9 / 27.1 s, -16.2 / -16.2 / -16.2 / -16.1 LUFS, true peak -4.8 / -4.7 / -4.9 / -4.6 dBFS (limit -2.0). blackdetect: no black frames in any Short.
